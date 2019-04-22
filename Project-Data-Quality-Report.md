@@ -21,11 +21,43 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 
 ### Using the Report
 
+### Data Quality 
+
 _Project Descriptors_
+
 This section lists the project descriptors required for the LSA and the HIC and their values for the selected project. If the project is missing descriptors, they will appear blank here and be listed in the _Data Quality Summary_ section. Providers should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
 
 _Overview_
-This section lists the clients that are enrolled, active, entering, and exiting during the reporting period. For night-by-night projects, active refers to clients with a service or a bed night. For entry-exit projects, enrolled and active clients are the same.
+
+This section lists the clients that are enrolled, active, entering, and exiting during the reporting period. For night-by-night projects, active refers to clients with a service or a bed night. For entry-exit projects, enrolled and active clients are the same. Clicking on the numbers provides a client-level drilldown.
+
+_Data Quality Summary_
+
+This section itemizes the project's data quality issues for the reporting period. 
+
+_Bed Utilization_
+
+This section lists the bed inventory closest to the reporting end date, the average nightly clients seen by the program, and divides the two to give the average bed utilization for the reporting period. Programs with significantly low utilization may not be entering all of their clients into HMIS. Programs with significantly high utilization may not be exiting their clients from HMIS. Programs with 0% utilization have likely not completed their bed inventory. 
+
+_Unit Utilization_
+
+This section lists the unit inventory closest to the reporting end date, the average nightly households seen by the program, and divides the two to give the average unit utilization for the reporting period. Programs with significantly low utilization may not be entering all of their clients into HMIS. Programs with significantly high utilization may not be exiting their clients from HMIS. Programs with 0% utilization have likely not completed their unit inventory. 
+
+_Completeness_
+
+This section shows how complete select client-level and enrollment-level data elements are. When a bar is clicked, the list of clients with incomplete values for that data field will be displayed. Users can use this list to find these clients in the front-end system and correct their data where it is applicable and possible. Completeness is calculated only for the populations that each field is collected for, as detailed in the Data Completeness section of the Data Quality Standards and Improvement Plan linked above. For example, income at exit is calculated only for heads of household that exited during the reporting period.
+
+### Outcomes
+
+This section provides a quick look at the project's performance during the reporting period.
+
+_Time In Program_
+
+This section gives the average length of time clients spend in the program, and the distribution. When a bar in the distribution is clicked, the list of clients whose time in the program falls in that bucket will be displayed. 
+
+_Percentage of Clients increasing or retaining income_
+
+_Percentage of clients exiting to permanent housing_
 
 ## Status
 
