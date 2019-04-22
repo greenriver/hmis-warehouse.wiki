@@ -8,8 +8,8 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 * April 2019: single-project redesign in production
 
 ## Contacts
-* Content: Lubov McKone (lubov.mckone@boston.gov)
-* Product: Green River
+* **Content:** Lubov McKone (lubov.mckone@boston.gov)
+* **Product:** Green River
 
 ## Documentation
 ### Running the Report
