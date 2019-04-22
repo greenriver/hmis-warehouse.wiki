@@ -57,7 +57,10 @@ This section gives the average length of time clients spend in the program, and 
 
 _Percentage of Clients increasing or retaining income_
 
+This chart show the percentage of clients who have retained or increased their income (cash or non-cash), or increased their income (cash or non-cash) by 20% or more. 
+
 _Percentage of clients exiting to permanent housing_
+This chart show the percentage of clients who have exited to permanent housing during the reporting period.
 
 ## Status
 
