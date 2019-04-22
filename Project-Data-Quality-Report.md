@@ -65,4 +65,4 @@ This chart show the percentage of clients who have exited to permanent housing d
 ## Status
 
 ### 4/22/2019
-Report in production for single projects. Currently editing the report for project groups.
+Report in production for single projects. Currently editing the report for project groups. Data Quality benchmarks need to be updated to reflect the project-specific Data Quality Standards. Performance benchmarks are currently placeholders that require further discussion with the HMIS Working Group.
