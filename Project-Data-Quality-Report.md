@@ -25,7 +25,7 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 
 _Project Descriptors_
 
-This section lists the project descriptors required for the LSA and the HIC and their values for the selected project. If the project is missing descriptors, they will appear blank here and be listed in the _Data Quality Summary_ section. Providers should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
+This section lists the project descriptors required for the LSA and the HIC and their values for the selected project. If the project is missing descriptors, they will appear blank here and be listed in the _Data Quality Summary_ section. Users should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
 
 _Overview_
 
@@ -37,7 +37,7 @@ This section itemizes the project's data quality issues for the reporting period
 * **Percent of Enrolled Clients active** If a low percentage of enrolled clients are active, this indicates that the program needs to exit enrollments that are no longer active.
 * **Bed Utilization** Programs with significantly low utilization may not be entering all of their clients into HMIS. Programs with significantly high utilization may not be exiting their clients from HMIS. Programs with 0% utilization have likely not completed their bed inventory.
 * **Unit Utilization** Programs with significantly low utilization may not be entering all of their households into HMIS. Programs with significantly high utilization may not be exiting their households from HMIS. Programs with 0% utilization have likely not completed their unit inventory. 
-* **Project Descriptor Completeness** This section lists the project descriptors that the project is missing. Providers should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
+* **Project Descriptor Completeness** This section lists the project descriptors that the project is missing. Users should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
 * **Data Completeness** This section lists the fields that have high missing rate. Users can dig deeper into who these fields are missing for in the Data Completeness section of the report.
 * **Timeliness** This section shows whether data is being entered into the front-end system in a timely fashion. The CoC's goal is that enrollments are entered into the front-end system within 14 days, and that exit assessments are completed in the front-end system within 14 days of a client's last service. 
 * **DOB on or after entry date** This section will display a list of clients with invalid Dates of Birth. These Dates of Birth should be corrected in the front-end system.
