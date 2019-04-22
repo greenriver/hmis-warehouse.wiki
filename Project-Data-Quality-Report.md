@@ -5,7 +5,7 @@ The project data quality report serves as a comprehensive view of how an HMIS pr
 The project data quality report acts as a tool that the CoC and HMIS Lead Agency can use to communicate to providers how they are contributing to the overall data quality of the HMIS System. This report can be used for HMIS data quality monitoring, CoC project monitoring, and for project rating and ranking during the NOFA scoring process.
 
 ## Milestones
-* April 2019: single-project redesign in production
+* **April 2019:** single-project redesign in production
 
 ## Contacts
 * **Content:** Lubov McKone (lubov.mckone@boston.gov)
