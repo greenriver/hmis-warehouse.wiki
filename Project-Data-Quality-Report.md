@@ -34,14 +34,25 @@ This section lists the clients that are enrolled, active, entering, and exiting 
 _Data Quality Summary_
 
 This section itemizes the project's data quality issues for the reporting period. 
+* **Percent of Enrolled Clients active** If a low percentage of enrolled clients are active, this indicates that the program needs to exit enrollments that are no longer active.
+* **Bed Utilization** Programs with significantly low utilization may not be entering all of their clients into HMIS. Programs with significantly high utilization may not be exiting their clients from HMIS. Programs with 0% utilization have likely not completed their bed inventory.
+* **Unit Utilization** Programs with significantly low utilization may not be entering all of their households into HMIS. Programs with significantly high utilization may not be exiting their households from HMIS. Programs with 0% utilization have likely not completed their unit inventory. 
+* **Project Descriptor Completeness** This section lists the project descriptors that the project is missing. Providers should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
+* **Data Completeness** This section lists the fields that have high missing rate. Users can dig deeper into who these fields are missing for in the Data Completeness section of the report.
+* **Timeliness** This section shows whether data is being entered into the front-end system in a timely fashion. The CoC's goal is that enrollments are entered into the front-end system within 14 days, and that exit assessments are completed in the front-end system within 14 days of a client's last service. 
+* **DOB on or after entry date** This section will display a list of clients with invalid Dates of Birth. These Dates of Birth should be corrected in the front-end system.
+* **No service in the final month of enrollment** This section will display a list of clients who have not had a service within the last month. These clients should be exited from the program.
+* **Service after exit** This section will display a list of clients who have had a service after they have been exited from the program. These clients need to be enrolled into the program again so that their services can be associated with an enrollment.
+* **Incorrect Household Type** This section will display a list of clients who have a household type that is incompatible with the type of household served by the program. The information should be corrected in the front-end system. This section is not relevant for CoCs where families and individuals utilize the same program.
+* **Enrollments with No Service** This section will display a list of clients who have enrollments with no service. Users should verify this information in the front-end system and contact the HMIS Lead with potential issues. 
 
 _Bed Utilization_
 
-This section lists the bed inventory closest to the reporting end date, the average nightly clients seen by the program, and divides the two to give the average bed utilization for the reporting period. Programs with significantly low utilization may not be entering all of their clients into HMIS. Programs with significantly high utilization may not be exiting their clients from HMIS. Programs with 0% utilization have likely not completed their bed inventory. 
+This section lists the bed inventory closest to the reporting end date, the average nightly clients seen by the program, and divides the two to give the average bed utilization for the reporting period. 
 
 _Unit Utilization_
 
-This section lists the unit inventory closest to the reporting end date, the average nightly households seen by the program, and divides the two to give the average unit utilization for the reporting period. Programs with significantly low utilization may not be entering all of their clients into HMIS. Programs with significantly high utilization may not be exiting their clients from HMIS. Programs with 0% utilization have likely not completed their unit inventory. 
+This section lists the unit inventory closest to the reporting end date, the average nightly households seen by the program, and divides the two to give the average unit utilization for the reporting period. 
 
 _Completeness_
 
@@ -60,6 +71,7 @@ _Percentage of Clients increasing or retaining income_
 This chart show the percentage of clients who have retained or increased their income (cash or non-cash), or increased their income (cash or non-cash) by 20% or more. 
 
 _Percentage of clients exiting to permanent housing_
+
 This chart show the percentage of clients who have exited to permanent housing during the reporting period.
 
 ## Status
