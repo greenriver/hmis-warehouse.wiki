@@ -43,7 +43,7 @@ This section itemizes the project's data quality issues for the reporting period
 * **DOB on or after entry date** This section will display a list of clients with invalid Dates of Birth. These Dates of Birth should be corrected in the front-end system.
 * **No service in the final month of enrollment** This section will display a list of clients who have not had a service within the last month. These clients should be exited from the program.
 * **Service after exit** This section will display a list of clients who have had a service after they have been exited from the program. These clients need to be enrolled into the program again so that their services can be associated with an enrollment.
-* **Incorrect Household Type** This section will display a list of clients who have a household type that is incompatible with the type of household served by the program. The information should be corrected in the front-end system. This section is not relevant for CoCs where families and individuals utilize the same program.
+* **Incorrect Household Type** This section will display a list of clients who have a household type that is incompatible with the type of household served by the program. The information should be corrected in the front-end system. This section is not relevant for CoCs where families and individuals can utilize the same programs.
 * **Enrollments with No Service** This section will display a list of clients who have enrollments with no service. Users should verify this information in the front-end system and contact the HMIS Lead with potential issues. 
 
 _Bed Utilization_
