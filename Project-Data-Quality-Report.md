@@ -19,7 +19,13 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 4. Scroll all the way to the bottom of the page. Select the date range you wish to run the report for and check the **Generate** box. Hit **Run selected reports.**
 5. Right now, you won’t get an email when the report finishes. To access the completed report, repeat steps 1 and 2, find the program you ran the report for, and click the reporting period you ran the report for. These should take a few minutes to run. In the future, you will be auto-emailed when they are complete.
 
-### Interpreting the Report
+### Using the Report
+
+_Project Descriptors_
+This section lists the project descriptors required for the LSA and the HIC and their values for the selected project. If the project is missing descriptors, they will appear blank here and be listed in the _Data Quality Summary_ section. Providers should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
+
+_Overview_
+This section lists the clients that are enrolled, active, entering, and exiting during the reporting period. For night-by-night projects, active refers to clients with a service or a bed night. For entry-exit projects, enrolled and active clients are the same.
 
 ## Status
 
