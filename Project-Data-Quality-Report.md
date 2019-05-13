@@ -17,7 +17,7 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 2. Go to the **Data Quality** tab and click on **Project Data Quality Report**
 3. Select the agency you want to run a report for and select the checkbox next to the program(s) you wish to run the report for
 4. Scroll all the way to the bottom of the page. Select the date range you wish to run the report for and check the **Generate** box. Hit **Run selected reports.**
-5. Right now, you won’t get an email when the report finishes. To access the completed report, repeat steps 1 and 2, find the program you ran the report for, and click the reporting period you ran the report for. These should take a few minutes to run. In the future, you will be auto-emailed when they are complete.
+5. You will be auto-emailed when your report is complete.
 
 ### Using the Report
 
