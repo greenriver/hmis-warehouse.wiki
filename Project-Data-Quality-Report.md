@@ -23,15 +23,15 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 
 ### Data Quality 
 
-_Project Descriptors_
+**Project Descriptors**
 
 This section lists the project descriptors required for the LSA and the HIC and their values for the selected project. If the project is missing descriptors, they will appear blank here and be listed in the _Data Quality Summary_ section. Users should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
 
-_Overview_
+**Overview**
 
 This section lists the clients that are enrolled, active, entering, and exiting during the reporting period. For night-by-night projects, active refers to clients with a service or a bed night. For entry-exit projects, enrolled and active clients are the same. Clicking on the numbers provides a client-level drilldown.
 
-_Data Quality Summary_
+**Data Quality Summary**
 
 This section itemizes the project's data quality issues for the reporting period. 
 * **Percent of Enrolled Clients active** If a low percentage of enrolled clients are active, this indicates that the program needs to exit enrollments that are no longer active.
@@ -46,15 +46,15 @@ This section itemizes the project's data quality issues for the reporting period
 * **Incorrect Household Type** This section will display a list of clients who have a household type that is incompatible with the type of household served by the program. The information should be corrected in the front-end system. This section is not relevant for CoCs where families and individuals can utilize the same programs.
 * **Enrollments with No Service** This section will display a list of clients who have enrollments with no service. Users should verify this information in the front-end system and contact the HMIS Lead with potential issues. 
 
-_Bed Utilization_
+**Bed Utilization**
 
 This section lists the bed inventory closest to the reporting end date, the average nightly clients seen by the program, and divides the two to give the average bed utilization for the reporting period. 
 
-_Unit Utilization_
+**Unit Utilization**
 
 This section lists the unit inventory closest to the reporting end date, the average nightly households seen by the program, and divides the two to give the average unit utilization for the reporting period. 
 
-_Completeness_
+**Completeness**
 
 This section shows how complete select client-level and enrollment-level data elements are. When a bar is clicked, the list of clients with incomplete values for that data field will be displayed. Users can use this list to find these clients in the front-end system and correct their data where it is applicable and possible. Completeness is calculated only for the populations that each field is collected for, as detailed in the Data Completeness section of the Data Quality Standards and Improvement Plan linked above. For example, income at exit is calculated only for heads of household that exited during the reporting period.
 
@@ -62,15 +62,15 @@ This section shows how complete select client-level and enrollment-level data el
 
 This section provides a quick look at the project's performance during the reporting period.
 
-_Time In Program_
+**Time In Program**
 
 This section gives the average length of time clients spend in the program, and the distribution. When a bar in the distribution is clicked, the list of clients whose time in the program falls in that bucket will be displayed. 
 
-_Percentage of Clients increasing or retaining income_
+**Percentage of Clients increasing or retaining income**
 
 This chart show the percentage of clients who have retained or increased their income (cash or non-cash), or increased their income (cash or non-cash) by 20% or more. 
 
-_Percentage of clients exiting to permanent housing_
+**Percentage of clients exiting to permanent housing**
 
 This chart show the percentage of clients who have exited to permanent housing during the reporting period.
 
