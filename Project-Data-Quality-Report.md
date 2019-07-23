@@ -6,6 +6,7 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 
 ## Milestones
 * **April 2019:** single-project redesign in production
+* **June 2019:** Project group redesign in production
 
 ## Contacts
 * **Content:** Lubov McKone (lubov.mckone@boston.gov)
@@ -16,7 +17,7 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 1. Click on **Reports** on the right navbar
 2. Go to the **Data Quality** tab and click on **Project Data Quality Report**
 3. Select the agency you want to run a report for and select the checkbox next to the program(s) you wish to run the report for
-4. Scroll all the way to the bottom of the page. Select the date range you wish to run the report for and check the **Generate** box. Hit **Run selected reports.**
+4. At the bottom of the page, select the date range you wish to run the report for and check the **Generate** box. Hit **Run selected reports.**
 5. You will be auto-emailed when your report is complete.
 
 ### Using the Report
