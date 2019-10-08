@@ -41,7 +41,7 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 
 **Project Descriptors**
 
-This section lists the project descriptors required for the LSA and the HIC and their values for the selected project. If the project is missing descriptors, they will appear blank here and be listed in the _Data Quality Summary_ section. Users should contact the HMIS Lead Agency if they require assistance completing missing project descriptors.
+This section lists the project descriptors required for the LSA and the HIC and their values for the selected project. If the project is missing descriptors, they will appear blank here and be listed in the _Data Quality Summary_ section. Users should refer to [this guide](https://docs.google.com/document/d/1MeVbRpyagYaqOBYSMR5sOwHf9JKnphtXyfmk-I0n1mk/edit?usp=sharing) for assistance completing missing project descriptors.
 
 **Overview**
 
