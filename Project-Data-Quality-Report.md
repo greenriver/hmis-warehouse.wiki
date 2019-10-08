@@ -25,7 +25,7 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 **Method One:**
 1. Click on **Reports** on the right navbar
 2. Go to the **Data Quality** tab and click on **Project Data Quality Report**
-3. Expand the agency, and next to the program  you want to view old reports for, click the blue linked reporting period of the most recently run report.
+3. Expand the agency, and click the name of the program  you want to view old reports for
 4. This will bring you to to a page listing all previous reports run for this program. You can access these reports by clicking the linked reporting periods. 
 
 **Method Two:**
