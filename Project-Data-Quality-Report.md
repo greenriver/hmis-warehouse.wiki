@@ -16,7 +16,8 @@ The project data quality report acts as a tool that the CoC and HMIS Lead Agency
 ### Running the Report
 1. Click on **Reports** on the right navbar
 2. Go to the **Data Quality** tab and click on **Project Data Quality Report**
-3. Select the agency you want to run a report for and select the checkbox next to the program(s) you wish to run the report for
+3a. To run a report for a single project, select the agency you want to run a report for and select the checkbox next to the program(s) you wish to run the report for
+3b. To run a report for a Project Group, expand the "Project Groups" section and select the group(s) you wish to run the report for.
 4. At the bottom of the page, select the date range you wish to run the report for and check the **Generate** box. Hit **Run selected reports.**
 5. You will be auto-emailed when your report is complete.
 
@@ -92,5 +93,6 @@ This chart show the percentage of clients who have exited to permanent housing d
 
 ## Status
 
-### 4/22/2019
-Report in production for single projects. Currently editing the report for project groups. Data Quality benchmarks need to be updated to reflect the project-specific Data Quality Standards. Performance benchmarks are currently placeholders that require further discussion with the HMIS Working Group.
+### 1/7/2020
+Report in production for single projects and project groups
+
