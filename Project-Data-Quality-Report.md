@@ -94,7 +94,7 @@ _Figure 10.  Example of Bed Utilization_
   * **Average Unit Utilization**:The Average Daily/Nightly heads of households divided by the unit inventory. A low or high percent utilization should be reviewed for data quality errors as this may indicate clients are missing a start or exit from a project.
   * **Nightly Household Census:** The number of service entries for the head of households on each day of the reporting period.
 
-![alt_text](report-guide-images/figure-11.png "Figure 11.  Example of Unit Utilization")
+![alt_text](report-guide-images/pdq/figure-11.png "Figure 11.  Example of Unit Utilization")
 _Figure 11.  Example of Unit Utilization_
 
 8. **Data Completeness**
