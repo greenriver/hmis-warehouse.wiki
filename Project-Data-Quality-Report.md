@@ -83,7 +83,7 @@ _Figure 9.  Example of Data Quality Summary_
   * **Average Bed Utilization:** The Average Daily/Nightly Clients divided by the bed inventory. A low or high percent utilization should be reviewed for data quality errors as this may indicate clients are missing a start or exit from a project.
   * **Nightly Client Census:** The number of persons in project on each day of the reporting period.
 
-![alt_text](report-guide-images/pdq/figure10.png "Figure 10.  Example of Bed Utilization")
+![alt_text](report-guide-images/pdq/figure-10.png "Figure 10.  Example of Bed Utilization")
 _Figure 10.  Example of Bed Utilization_
 
 7. **Unit Utilization**
@@ -94,8 +94,8 @@ _Figure 10.  Example of Bed Utilization_
   * **Average Unit Utilization**:The Average Daily/Nightly heads of households divided by the unit inventory. A low or high percent utilization should be reviewed for data quality errors as this may indicate clients are missing a start or exit from a project.
   * **Nightly Household Census:** The number of service entries for the head of households on each day of the reporting period.
 
-![alt_text](report-guide-images/image11.png "Figure 11.  Example of Bed Utilization")
-_Figure 11.  Example of Bed Utilization_
+![alt_text](report-guide-images/figure-11.png "Figure 11.  Example of Unit Utilization")
+_Figure 11.  Example of Unit Utilization_
 
 8. **Data Completeness**
   The Data Completeness section identifies the **Goal** and the total completeness percentage for **This Project.** The chart identifies the completeness percentage of each data element. Data is considered incomplete if information is Missing/Null, Don’t Know/Refused, Not Collected or Partial. Click on each bar in the chart to see the client detail by data element and response. Copies of the client details can also be downloaded to your local device.
