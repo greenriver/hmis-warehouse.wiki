@@ -10,3 +10,6 @@ There are a few important considerations to keep in mind while running reports:
 
 Please contact Green River if you have any questions regarding the contents of this document or the reports available in Open Path. 
 
+## Table of Contents
+* Data Quality
+  * [Project Data Quality Report](Project-Data-Quality-Report.md)
