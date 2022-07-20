@@ -1,15 +1,15 @@
 **Please Note: This is a work in progress**
 
-The Green River Warehouse Report Guide highlights popular reports available in the Open Path Warehouse and serves as a comprehensive overview of each report’s description, universe, and results. Updates to this guide are made regularly to align with updates made to the reports themselves. 
+The Green River Warehouse Report Guide highlights popular reports available in the Open Path Warehouse and serves as a comprehensive overview of each report’s description, universe, and results. Updates to this guide are made regularly to align with updates made to the reports themselves.
 
-Images displayed in this document are examples from our staging site and do not include real client or project information. 
+Images displayed in this document are examples from our staging site and do not include real client or project information.
 
 There are a few important considerations to keep in mind while running reports:
 * Available filters and the format will vary by report.
-* Projects, project groups, organizations, CoCs, and data source filters may vary depending on your permission settings and user role. 
+* Projects, project groups, organizations, CoCs, and data source filters may vary depending on your permission settings and user role.
 
-Please contact Green River if you have any questions regarding the contents of this document or the reports available in Open Path. 
+Please contact Green River if you have any questions regarding the contents of this document or the reports available in Open Path.
 
 ## Table of Contents
 * Data Quality
-  * [Project Data Quality Report](Project-Data-Quality-Report)
+  * [Project Data Quality Report](Report-Guides/Project-Data-Quality-Report)
