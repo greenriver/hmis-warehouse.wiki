@@ -101,7 +101,7 @@ _Figure 11.  Example of Bed Utilization_
   The Data Completeness section identifies the **Goal** and the total completeness percentage for **This Project.** The chart identifies the completeness percentage of each data element. Data is considered incomplete if information is Missing/Null, Don’t Know/Refused, Not Collected or Partial. Click on each bar in the chart to see the client detail by data element and response. Copies of the client details can also be downloaded to your local device.
 
   * **Goal:** The completeness goal is established locally. The Goal is displayed as a dotted line within the chart so fields falling below the threshold can be easily identified.
-  * **This Project: **The completeness percentage for the project. This is calculated by the total number of metrics (the number of enrollments * the number of completeness metrics) minus the number of metrics not marked _complete_ divided by the total number of metrics.
+  * **This Project:** The completeness percentage for the project. This is calculated by the total number of metrics (the number of enrollments * the number of completeness metrics) minus the number of metrics not marked _complete_ divided by the total number of metrics.
   * **Name:** Computed for all enrollments using NameDataQuality. Name is missing if the FirstName or LastName are blank.
   * **SSN:** Computed for all enrollments using SSNDataQuality. SSN is missing if it is blank, or is not a valid SSN:
     * Cannot contain a non-numeric character
