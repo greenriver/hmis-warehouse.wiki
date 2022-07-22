@@ -28,7 +28,7 @@ Add the desired **Start** and **End** date for the report and click **Run Select
 ![alt_text](report-guide-images/pdq/figure-3.png "Figure 3. Screenshot of Generate and Email Actions Selected for a Timeframe")
 _Figure 3. Screenshot of Generate and Email Actions Selected for a Timeframe_
 
-**Results**
+**Results
 1. **Viewing Reports**
   A report will be generated for each project selected with the filters. A list of generated reports can be found by clicking on **View Previous Reports** in the top right corner. To view the report click on the **Date Range** associated with the project. **Project Group** reports are located at the bottom of the screen.
 
