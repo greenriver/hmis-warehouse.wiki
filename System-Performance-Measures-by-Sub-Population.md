@@ -4,7 +4,7 @@ The System Performance Measures by Sub-Population Report provides a summary of S
 
 ## Universe
 
-This report can be run by CoC Codes, Projects, Data Sources, Project Types, and Project Groups. Reports can be run for up to a one-year timeframe..  When selecting the Projects to Include, keep in mind that Projects, Data Sources, Project Types, and Project Groups are additive.
+This report can be run by CoC Codes, Projects, Data Sources, Project Types, and Project Groups. Reports can be run for up to a one-year timeframe.  When selecting the Projects to Include, keep in mind that Projects, Data Sources, Project Types, and Project Groups are additive.
 
 Included projects in the report are limited to those in the SPM (ES, SO, SH, TH, PH), selected CoCs, and selected Funding Sources. Note that unless you include all homeless project types (ES, SO, SH, TH) return to homelessness calculations may not work as expected.
 
