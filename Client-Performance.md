@@ -4,7 +4,7 @@ The Client Performance report allows you to examine the aggregated data within t
 
 ## Universe
 
-Description of where the data is sourced and how the prompts are selected.
+The report can be run by a variety prompts including:
 
 * **General** - Population by Project Type, Including CA homeless at entry?, Including CA Current Living Situation Homeless, Reporting Period, Comparison Period
 * **Projects & Funding** - Funding Sources, Data Sources, Organizations, Projects, Project Groups.
