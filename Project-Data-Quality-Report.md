@@ -1,5 +1,3 @@
-# Project Data Quality Report
-
 ## Description
 The Project Data Quality Report provides information related to Project Descriptors, Enrollments, Bed Utilization, Unit Utilization, Data Completeness, Timeliness, and Outcomes for each project selected in the filters.
 
