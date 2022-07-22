@@ -1,16 +1,14 @@
-## **System Performance Measures by Sub-Population**
-
-**Description**
+## Description
 
 The System Performance Measures by Sub-Population Report provides a summary of SPMs 1, 2, and 7 with sub-population and demographic details. This report was developed to identify groups of persons that have different SPM results compared to the overall population.
 
-**Universe**
+## Universe
 
 This report can be run by CoC Codes, Projects, Data Sources, Project Types, and Project Groups. Reports can be run for up to a one-year timeframe..  When selecting the Projects to Include, keep in mind that Projects, Data Sources, Project Types, and Project Groups are additive.
 
 Included projects in the report are limited to those in the SPM (ES, SO, SH, TH, PH), selected CoCs, and selected Funding Sources. Note that unless you include all homeless project types (ES, SO, SH, TH) return to homelessness calculations may not work as expected.
 
-**Results**
+## Results
 1. **Viewing Reports**
 
     A report will be generated below the report prompts. After the report has completed, there is a blue hyperlink that will take you to the report. Completed reports are also available through a direct link sent via email.
