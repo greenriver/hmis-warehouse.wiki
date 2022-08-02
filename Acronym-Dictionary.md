@@ -1,5 +1,7 @@
 CoC - Continuum of Care
+
 ES - Emergency Shelter
+
 HoH - Head of Household 
 HUD - U.S. Department of Housing Urban Development
 PATH - Projects for Assistance in Transition from Homelessness
