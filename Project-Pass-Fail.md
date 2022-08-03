@@ -24,7 +24,7 @@ Results will display an overall summary of each measure; as well as a summary fo
 
     A report will be generated below the report prompts. After the report is marked as complete, there is a blue hyperlink that will take you to the report. Completed reports are also available through a direct link sent via email.
 
-2. **Report Parameters**
+2. **Selected Universe**
 
     The report parameters display the results of the selected universe.
 
