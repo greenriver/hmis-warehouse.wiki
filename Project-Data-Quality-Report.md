@@ -31,7 +31,8 @@ _Figure 3. Screenshot of Generate and Email Actions Selected for a Timeframe_
 ## Results
 
 1. **Viewing Reports**
-  A report will be generated for each project selected with the filters. A list of generated reports can be found by clicking on **View Previous Reports** in the top right corner. To view the report click on the **Date Range** associated with the project. **Project Group** reports are located at the bottom of the screen.
+
+    A report will be generated for each project selected with the filters. A list of generated reports can be found by clicking on **View Previous Reports** in the top right corner. To view the report click on the **Date Range** associated with the project. **Project Group** reports are located at the bottom of the screen.
 
 ![alt_text](report-guide-images/pdq/figure-4.png "Figure 4. Screenshot of List of Previous Reports")
 _Figure 4. Screenshot of List of Previous Reports_
@@ -42,19 +43,22 @@ Completed reports are also available through a direct link sent via email. This 
 _Figure 5.  Example of Email Sent for Completed Reports_
 
 2. **Report Parameters**
-  The Report Parameters display the Reporting Period, Projects, Run Date and the Person completing the report.
+
+    The Report Parameters display the Reporting Period, Projects, Run Date and the Person completing the report.
 
 ![alt_text](report-guide-images/pdq/figure-6.png "Figure 6.  Example of Report Parameters")
 _Figure 6.  Example of Report Parameters_
 
 3. **Project Descriptor Completeness**
-  The Project Descriptors display the project’s Operating Start Date, CoC Code, Funder, Inventory Information Date, Geocode, Geography Type, Unit Inventory, Bed Inventory, Housing Type and Project Types.
+
+    The Project Descriptors display the project’s Operating Start Date, CoC Code, Funder, Inventory Information Date, Geocode, Geography Type, Unit Inventory, Bed Inventory, Housing Type and Project Types.
 
 ![alt_text](report-guide-images/pdq/figure-7.png "Figure 7.  Example of Project Descriptor Completeness")
 _Figure 7.  Example of Project Descriptor Completeness_
 
 4. **Overview**
-  The Overview section includes the number of clients and households Enrolled, Active, Entering, and Exiting the project during the reporting period.
+
+    The Overview section includes the number of clients and households Enrolled, Active, Entering, and Exiting the project during the reporting period.
 
     * **Enrolled Clients** - The number of enrollments for the project during the reporting period.
     * **Enrolled Households** - The number of enrollments with RelationshipToHoH blank or '1' for the project during the reporting period.
@@ -69,13 +73,15 @@ _Figure 7.  Example of Project Descriptor Completeness_
 _Figure 8.  Example of Client and Household Activity in the Project_
 
 5. **Data Quality Summary**
-  The Data Quality Summary indicates areas where the data quality is not meeting established thresholds. Thresholds can be adjusted on the Admin Dashboard under Site Configuration. Users will need permission to access this feature. A detailed breakdown of most topics are available in separate sections of this report.
+
+    The Data Quality Summary indicates areas where the data quality is not meeting established thresholds. Thresholds can be adjusted on the Admin Dashboard under Site Configuration. Users will need permission to access this feature. A detailed breakdown of most topics are available in separate sections of this report.
 
 ![alt_text](report-guide-images/pdq/figure-9.png "Figure 9.  Example of Data Quality Summary")
 _Figure 9.  Example of Data Quality Summary_
 
 6. **Bed Utilization**
-  The Bed Utilization is calculated from computed service records and does not include extrapolated Street Outreach data. The Bed Utilization displays the following:
+
+    The Bed Utilization is calculated from computed service records and does not include extrapolated Street Outreach data. The Bed Utilization displays the following:
 
     * **Bed Inventory:** The sum of the BedInventory fields for project inventories with inventory covering any part of the reporting period.
     * **Average Daily/Nightly Clients:** The sum of the number of service entries on each day of the reporting period divided by the number of days.
@@ -86,7 +92,8 @@ _Figure 9.  Example of Data Quality Summary_
 _Figure 10.  Example of Bed Utilization_
 
 7. **Unit Utilization**
-  The Bed Utilization is calculated from computed service records and does not include extrapolated Street Outreach data.The Bed Utilization displays the following:
+
+    The Bed Utilization is calculated from computed service records and does not include extrapolated Street Outreach data.The Bed Utilization displays the following:
 
     * **Unit Inventory:** The sum of the UnitInventory fields for project inventories with inventory covering any part of the reporting period.
     * **Average Daily/Nightly Clients:** The sum of the number of service entries for heads of households on each day of the reporting period divided by the number of days.
@@ -97,25 +104,26 @@ _Figure 10.  Example of Bed Utilization_
 _Figure 11.  Example of Unit Utilization_
 
 8. **Data Completeness**
-  The Data Completeness section identifies the **Goal** and the total completeness percentage for **This Project.** The chart identifies the completeness percentage of each data element. Data is considered incomplete if information is Missing/Null, Don’t Know/Refused, Not Collected or Partial. Click on each bar in the chart to see the client detail by data element and response. Copies of the client details can also be downloaded to your local device.
+
+    The Data Completeness section identifies the **Goal** and the total completeness percentage for **This Project.** The chart identifies the completeness percentage of each data element. Data is considered incomplete if information is Missing/Null, Don’t Know/Refused, Not Collected or Partial. Click on each bar in the chart to see the client detail by data element and response. Copies of the client details can also be downloaded to your local device.
 
     * **Goal:** The completeness goal is established locally. The Goal is displayed as a dotted line within the chart so fields falling below the threshold can be easily identified.
     * **This Project:** The completeness percentage for the project. This is calculated by the total number of metrics (the number of enrollments * the number of completeness metrics) minus the number of metrics not marked _complete_ divided by the total number of metrics.
     * **Name:** Computed for all enrollments using NameDataQuality. Name is missing if the FirstName or LastName are blank.
     * **SSN:** Computed for all enrollments using SSNDataQuality. SSN is missing if it is blank, or is not a valid SSN:
-    * Cannot contain a non-numeric character
-    * Must be 9 digits long
-    * First three digits cannot be "000," "666," or in the 900 series
-    * The second group / 5th and 6th digits cannot be "00"
-    * The third group / last four digits cannot be "0000"
-    * Cannot be repetitive (e.g. "333333333")
-    * Cannot be one of '219099999', '078051120', or '123456789'
+        * Cannot contain a non-numeric character
+        * Must be 9 digits long
+        * First three digits cannot be "000," "666," or in the 900 series
+        * The second group / 5th and 6th digits cannot be "00"
+        * The third group / last four digits cannot be "0000"
+        * Cannot be repetitive (e.g. "333333333")
+        * Cannot be one of '219099999', '078051120', or '123456789'
     * **DOB:** Computed for all enrollments using DOBDataQuality. DOB is missing if it is:
-    * Blank
-    * Incomplete (which implies that DOB's will never be reported as partial)
-    * Is before Jan 1, 1915
-    * Is after the DateCreated of the associated enrollment
-    * If the client is an adult on the on the date the report was generated or head of household, and the DOB is on or after the EntryDate
+        * Blank
+        * Incomplete (which implies that DOB's will never be reported as partial)
+        * Is before Jan 1, 1915
+        * Is after the DateCreated of the associated enrollment
+        * If the client is an adult on the on the date the report was generated or head of household, and the DOB is on or after the EntryDate
     * **Gender:** Computed for all enrollments using Gender. Gender is missing if it is blank.
     * **Veteran Status:** Only computed for enrollments using VeteranStatus if the client is an adult on the EntryDate. Veteran Status is missing if it is blank.
     * **Ethnicity:** Computed for all enrollments using Ethnicity. Ethnicity is missing if it is blank.
@@ -134,6 +142,7 @@ _Figure 12.  Example of Data Completeness Bar Chart_
 _Figure 13.  Example of Client Detail by Name and Data Not Collected_
 
 9. **Timeliness**
+
   The **Timeliness** section indicates how quickly it takes for users to enter and exit clients from a project. There are two separate charts to distinguish between **Time to Enter** and **Time to Exit**.
 
     * **Goal:** The **Timeliness** Goal is established locally. The Goal is displayed as a dotted line within the chart.
@@ -146,13 +155,14 @@ _Figure 13.  Example of Client Detail by Name and Data Not Collected_
 _Figure 14.  Example of Time to Enter and Time to Exit_
 
 10. **Time in Project**
+
   The time in project for an enrollment is calculated by one of the following methods:
 
     * The number of service days through the end of the reporting period for a night-by-night project.
     * The number of days enrolled if the enrollment has an exit during the reporting period.
     * The number of days enrolled through the last day of the reporting period for an entry/exit program
 
-  The count of persons by time in project is displayed in the chart
+  The count of persons by time in project is displayed in the chart:
 
     * **Average Time in Project:** The sum of the times-in-project as described above divided by the number of enrollments in the reporting period.
     * **Percent in Project Over One Year**: The number of enrollments with 356+ days of service as described above, divided by the number of enrollments in the reporting period.
@@ -161,24 +171,26 @@ _Figure 14.  Example of Time to Enter and Time to Exit_
 _Figure 15.  Example of the Number of Enrollments per Time in the Project._
 
 11. **Percentage of Clients Increasing or Retaining Income**
-  Computed for clients that were adults at EntryDate or head of household, using the last two income assessments at or before the report end for each enrollment with _at least_ two.
 
-  Non-employment cash income is defined as any of unemployment, SSI, SSDI, VA or private disability, workers comp, TANF, GA, Social Security retirement, pensions, child support, alimony, or other unclassified income.
+    Computed for clients that were adults at EntryDate or head of household, using the last two income assessments at or before the report end for each enrollment with _at least_ two.
+
+    Non-employment cash income is defined as any of unemployment, SSI, SSDI, VA or private disability, workers comp, TANF, GA, Social Security retirement, pensions, child support, alimony, or other unclassified income.
 
 ![alt_text](report-guide-images/pdq/figure-16.png "Figure 16. Percentage of Clients Increasing or Retaining Income")
 _Figure 16. Percentage of Clients Increasing or Retaining Income_
 
 12. **Percentage of Clients with No Income**
-  Computed for clients that were adults at EntryDate or head of household, using the most recent available income assessment at or before the report end.
 
-  Non-employment cash income is defined as any of unemployment, SSI, SSDI, VA or private disability, workers comp, TANF, GA, Social Security retirement, pensions, child support, alimony, or other unclassified income.
+    Computed for clients that were adults at EntryDate or head of household, using the most recent available income assessment at or before the report end.
+
+    Non-employment cash income is defined as any of unemployment, SSI, SSDI, VA or private disability, workers comp, TANF, GA, Social Security retirement, pensions, child support, alimony, or other unclassified income.
 
 ![alt_text](report-guide-images/pdq/figure-17.png "Figure 17. Percentage of Clients with No Income")
 _Figure 17. Percentage of Clients with No Income_
 
 13. **Percentage of Clients Exiting to Permanent Housing**
 
-The number of enrollments with an exit in the reporting period with a Destination of one of the HUD-defined permanent housing destinations divided by the number enrollments with an exit in the reporting period.
+    The number of enrollments with an exit in the reporting period with a Destination of one of the HUD-defined permanent housing destinations divided by the number enrollments with an exit in the reporting period.
 
 ![alt_text](report-guide-images/pdq/figure-18.png "Figure 18. Percentage of Clients Exiting to Permanent Housing")
 _Figure 18. Percentage of Clients Exiting to Permanent Housing_
