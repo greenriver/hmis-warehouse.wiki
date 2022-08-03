@@ -34,10 +34,10 @@ _Figure 2. Example of thresholds displayed at the top of the report_
 
     The result of each measure is displayed by project and the overall universe selection. An icon and result is associated with each measure. Based on the selected thresholds, measures in green pass and measures in red fail.
 
-* **Bed Utilization Rate** - The average number of clients per day divided by the average bed inventory during the timeframe. The utilization rate must be between the minimum and maximum thresholds in order to pass.
-* **Unit Utilization Rate** - The average number of households per day divided by the average unit inventory during the timeframe. The average unit  inventory is the sum of unit inventory available during the timeframe, prorated for the time the inventory was available. The utilization rate must be between the minimum and maximum thresholds in order to pass.
-* **All Universal Data Element Error Rates Within Threshold?** - A yes/no calculation determines if any of the UDEs exceed the error rate threshold. This measure displays a red ‘X’ if there are any UDEs with an error rate greater than the threshold. The measure displays a green checkmark if all the UDEs with an error rate are below the threshold. To identify which UDEs have a high error rate, click on the **Details** dropdown.
-* **Average Days to Enter Enrollments** - The average time between EntryDate and DateCreated.
+    * **Bed Utilization Rate** - The average number of clients per day divided by the average bed inventory during the timeframe. The utilization rate must be between the minimum and maximum thresholds in order to pass.
+    * **Unit Utilization Rate** - The average number of households per day divided by the average unit inventory during the timeframe. The average unit  inventory is the sum of unit inventory available during the timeframe, prorated for the time the inventory was available. The utilization rate must be between the minimum and maximum thresholds in order to pass.
+    * **All Universal Data Element Error Rates Within Threshold?** - A yes/no calculation determines if any of the UDEs exceed the error rate threshold. This measure displays a red ‘X’ if there are any UDEs with an error rate greater than the threshold. The measure displays a green checkmark if all the UDEs with an error rate are below the threshold. To identify which UDEs have a high error rate, click on the **Details** dropdown.
+    * **Average Days to Enter Enrollments** - The average time between EntryDate and DateCreated.
 
 ![alt_text](report-guide-images/pass-fail/figure-3.png "Figure 3. Example of Pass/Fail Measures")
 _Figure 3. Example of Pass/Fail Measures_
