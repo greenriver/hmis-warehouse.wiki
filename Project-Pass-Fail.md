@@ -43,24 +43,24 @@ _Figure 2. Example of thresholds displayed at the top of the report_
 _Figure 3. Example of Pass/Fail Measures_
 
 5. **Details**
-* **Clients Served** - The number of clients with an active enrollment during the time period.
-* **Clients Entering** - The number of clients entering into the project.
-* **Days of Service** - A sum of the all client services.
-* **Days in Range** - The number of days within the reporting period.
-* **Average Available Beds per Day** - The sum of bed inventory available during the timeframe, prorated for the time the inventory was available.
-* **Name** - Errors as calculated in the APR Question 6 for the project in question.
-* **SSN** -  Errors as calculated in the APR Question 6 for the project in question.
-* **DOB** -  Errors as calculated in the APR Question 6 for the project in question.
-* **Race** - Errors as calculated in the APR Question 6 for the project in question.
-* **Ethnicity** - Errors as calculated in the APR Question 6 for the project in question.
-* **Gender** - Errors as calculated in the APR Question 6 for the project in question.
-* **Veteran** - Errors as calculated in the APR Question 6 for the project in question.
-* **Entry Date** - Errors as calculated in the APR Question 6 for the project in question.
-* **Relationship to HoH** - Errors as calculated in the APR Question 6 for the project in question.
-* **Location** - Errors as calculated in the APR Question 6 for the project in question.
-* **Disabling Condition** - Errors as calculated in the APR Question 6 for the project in question.
-* **Minimum Days to Enter** - The minimum days to enter data for clients entering a project.
-* **Maximum Days to Enter** - The maximum days to enter data for clients entering a project.
+    * **Clients Served** - The number of clients with an active enrollment during the time period.
+    * **Clients Entering** - The number of clients entering into the project.
+    * **Days of Service** - A sum of the all client services.
+    * **Days in Range** - The number of days within the reporting period.
+    * **Average Available Beds per Day** - The sum of bed inventory available during the timeframe, prorated for the time the inventory was available.
+    * **Name** - Errors as calculated in the APR Question 6 for the project in question.
+    * **SSN** -  Errors as calculated in the APR Question 6 for the project in question.
+    * **DOB** -  Errors as calculated in the APR Question 6 for the project in question.
+    * **Race** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Ethnicity** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Gender** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Veteran** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Entry Date** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Relationship to HoH** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Location** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Disabling Condition** - Errors as calculated in the APR Question 6 for the project in question.
+    * **Minimum Days to Enter** - The minimum days to enter data for clients entering a project.
+    * **Maximum Days to Enter** - The maximum days to enter data for clients entering a project.
 
 ![alt_text](report-guide-images/pass-fail/figure-4.png "Figure 4. Example of Pass/Fail Details")
 _Figure 4. Example of Pass/Fail Details_
