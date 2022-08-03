@@ -8,7 +8,15 @@ The thresholds will display at the top of the report. The name of the measure it
 
 ## Universe
 
-This report can be run by Project Types, CoCs, Data Sources, Organizations, Projects, and Project Groups. Results will display an overall summary of each measure; as well as a summary for each project selected based on the selected universe.
+This report can be run by:
+* Project Types
+* CoCs
+* Data Sources
+* Organizations
+* Projects
+* Project Groups 
+
+Results will display an overall summary of each measure; as well as a summary for each project selected based on the selected universe.
 
 ## Results
 
