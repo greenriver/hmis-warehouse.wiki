@@ -8,6 +8,7 @@
 * RRH - Rapid Rehousing
 * SH - Safe Haven
 * SO - Street Outreach
+* SPM - System Performance Measure
 * SSVF - Supportive Services for Veteran Families
 * VA - U.S. Department of Veterans Affairs
-YHDP - Youth Homelessness Demonstration Program
+* YHDP - Youth Homelessness Demonstration Program
