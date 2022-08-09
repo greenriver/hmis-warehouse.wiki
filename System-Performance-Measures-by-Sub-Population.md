@@ -4,7 +4,7 @@ The System Performance Measures by Sub-Population Report provides a summary of S
 
 ## Universe
 
-The report can be run by a variety prompts including:
+The report can be run by the following prompts:
 * CoC Codes
 * Projects 
 * Data Sources 
