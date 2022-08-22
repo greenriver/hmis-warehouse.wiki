@@ -142,8 +142,3 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
 
 ![Number of Clients with Increased Income](report-guide-images/cocperformance/image15.png)
     _Figure 15. Number of Clients with Increased Income_
-
-
-
-
-![Expanded Table View](report-guide-images/cocperformance/image1.png)
