@@ -22,14 +22,14 @@ The chosen universe displays the results of the selected projects and timeframe.
 3. **Summary**
 The top of the CoC Performance Measurement Dashboard displays a table summarizing the targets, results, and outcomes for each measure. The target is displayed at the top of the chart and will vary depending on the measure and configured goal. The result is displayed below the chart and includes either a green check mark for **Passed** or a red x for **Failed**. Each measure also displays whether it applies to the system or project level, and if it references a specific SPM. To see an expanded view of each measure, click on the desired measure. 
 
-_Figure 1. Summary Table View_
+    _Figure 1. Summary Table View_
 
 4. **Expanded Table**
 Each measure on the summary table has an expanded view further down in the report. The tables in the expanded view include the description of the measure; results for this year and last year; and target. The result of each measure is displayed by either a green check mark for **Passed** or a red x for **Failed**.
 
     Additional subset measures can be found by clicking on **Show Breakdowns**. Calculation and project level details can be found by clicking on **View more details**.
 
-_Figure 2. Expanded Table View_
+    _Figure 2. Expanded Table View_
 
 5. **Project and System Details**
 Each measure has its own associated project and system details that can be viewed by clicking on the **View more details** in the expanded table view.  A new page will open for the measure and includes the Report Range, Comparison Range, Goal and Calculation at the top. The details are divided by System and Project Level; not all measures have Project Level details. 
