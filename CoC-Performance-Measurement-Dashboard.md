@@ -82,6 +82,7 @@ The Rare Capacity section includes one measure with a defined goal and calculati
       * **Goal** - The CoC will maintain utilization rates higher than x%.
       * **Calculation** - The average number of persons occupying a bed each night divided by the system’s total bed capacity during the reporting range. Subsets of this measure include average bed utilization by ES, SH, and TH.
 
+![Average Bed Utilization Overall](report-guide-images/cocperformance/image8.png)
      _Figure 8. Average Bed Utilization Overall_
 
 
@@ -91,24 +92,28 @@ The Brief Time section includes four separate measures with a defined goal and c
       * **Goal** - Persons in the CoC will have an average combined length of time homeless in ES, SH, and TH of no more than x days.
       * **Calculation** - The average number of days persons are homeless in ES, SH, and TH projects. A subset of this measure includes the median number of days persons are homeless.
 
+![Average Length of Time Homeless in ES, SH and TH (Average Days)](report-guide-images/cocperformance/image9.png)
    _Figure 9. Average Length of Time Homeless in ES, SH and TH (Average Days)_
 
     * **Length of Time Homeless in ES, SH, TH and PH (Average Days)**
       * **Goal**- Persons in the CoC will have an average combined length of time homeless in ES, SH, TH and PH prior to move-in of no more than x days.
       * **Calculation** - The average number of days persons report being homeless prior to entering ES, SH, TH and PH projects, plus the time spent in those projects prior to Housing Move-In Date (as applicable). A subset of this measure includes the median number of days persons report being homeless. 
 
+![Length of Time Homeless in ES, SH, TH, and PH (Average Days)](report-guide-images/cocperformance/image10.png)
     _Figure 10. Length of Time Homeless in ES, SH, TH, and PH (Average Days)_
 
     * **Length of Homeless Stay (Average Days)**
       * **Goal** - Persons in the CoC will have an average combined length of stay of no more than x days in a homeless project (SO, ES, SH, or TH).
       * **Calculation** - The average count of unique dates persons are homeless per enrollment. A subset of this measure includes the median count of unique dates persons are homeless per enrollment. 
 
+![Length of Homeless Stay (Average Days)](report-guide-images/cocperformance/image11.png)
     _Figure 11. Length of Homeless Stay (Average Days)_
 
     * **Length of Time to Move-In (Average Days)**
       * **Goal** - Persons in the CoC will have an average length of time in PH prior to move-in of no more than x days.
       * **Calculation**- The average number of days persons spend in PH between entry date and move-in. A subset of this measure includes the median number of days persons spend in PH.
 
+![Average Bed Utilization Overall](report-guide-images/cocperformance/image12.png)
     _Figure 12. Average Bed Utilization Overall_
 
 9. **Non-Recurring: Destination**
@@ -117,6 +122,7 @@ The Non-Recurring Destination section includes one measure with a defined goal a
       * **Goal** - At least x% of persons will exit to a “positive” destination (as defined by HUD) or will retain housing.
       * **Calculation**- Data is from all successful exits in SPM Measure 7. Subsets of this measure includes number of people exiting SO to a Positive Destination; number of people exiting from ES, SH, TH, RRH to a Positive Destination, or a PH with no move-in; and number of people in RRH or PH with Move-in or permanent exit.
 
+![Number of People with a Successful Placement or Retention of Housing](report-guide-images/cocperformance/image13.png)
     _Figure 13. Number of People with a Successful Placement or Retention of Housing_
 
 10. **Non-Recurring: Recidivism**
@@ -125,6 +131,7 @@ The No-Recurring Recidivism section includes one measure with a defined goal and
       * **Goal** - The CoC will have no more than x% of adults who exited to permanent destinations return to ES, SH, TH, or SO within two years of exit.
       * **Calculation** - The number of persons who returned to homelessness within two years of exit divided by the number of persons who exited SO, ES, TH, SH, or PH to permanent destinations within two years prior to the report end date.  A subset of this measure includes returns within six months. 
 
+![Number of People Who Returned to Homelessness Within Two Years](report-guide-images/cocperformance/image14.png)
     _Figure 14. Number of People Who Returned to Homelessness Within Two Years_
 
 11. **Non-Recurring: Income**
@@ -133,4 +140,5 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
       * **Goal** - CoC-funded projects will increase the percentage of adults who increase total income by x% annually
       * **Calculation** - The number of adults in CoC-funded projects with an increased total income divided by the number of adults in CoC-funded projects. Subsets of this measure include stayer with increased income; stayer with increased earned income; stayer with increased non-employment income; leaver with increased income; leaver with increased earned income; and leaver with increased non-employment income. 
 
+![Number of Clients with Increased Income](report-guide-images/cocperformance/image15.png)
     _Figure 15. Number of Clients with Increased Income_
