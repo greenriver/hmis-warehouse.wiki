@@ -34,4 +34,13 @@ _Figure 2. Expanded Table View_
 5. Project and System Details
 Each measure has its own associated project and system details that can be viewed by clicking on the **View more details** in the expanded table view.  A new page will open for the measure and includes the Report Range, Comparison Range, Goal and Calculation at the top. The details are divided by System and Project Level; not all measures have Project Level details. 
 
-    
+    System Level details include:
+    * A green check mark for **Passed** or a red x for **Failed**. 
+    * **Change Over Year** - The percentage change from the Comparison Range to the Report Range.
+    * **Result** - The outcome for the measure during the Report Range.
+    * **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar. 
+
+    Project Level details include:
+    * **Project Comparison Chart** - Displays each project as a single bar for the Report Period.
+    * **My Projects** - Displays each project with its own details and charts that are available to the user. The format of each project is the same as the System Level.
+    * **Other Projects** - Displays projects that are not assigned to the user. The format of each project is the same as the System Level.
