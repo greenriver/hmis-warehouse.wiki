@@ -1,9 +1,9 @@
-# Description
+## Description
 The CoC Performance Measurement Dashboard Report includes measures to track performance toward rare, brief, and non-recurring homelessness system-wide. 
 
 Goals are established for each measure of the report and can be adjusted per CoC. To update a goal, use the CoC Performance Measurement Goal Configurator found in Performance Reports. If a CoC does not have a goal configuration, the default option will be used. 
 
-# Universe
+## Universe
 This report covers the full year prior to the selected **End date of period** and provides a comparison period a year prior to that full year. The report is intended to be run by a single CoC and the selection of projects to include are filtered by:  
 * Projects
 * Data Sources
@@ -12,7 +12,7 @@ This report covers the full year prior to the selected **End date of period** an
 
 Included projects are limited to those in the SPM (ES, SO, SH, TH, PH) and the selected CoC. Selections under **Projects to Include** are additive. If you choose a single project and a project type, the report will run for all projects in the project type and the chosen project. If you choose a data source and project type, the report will run for all projects in the chosen data source and chosen project type.
 
-# Results
+## Results
 1. **Viewing Reports**
  A report will be generated below the report prompts. After the report has completed, there is a blue hyperlink that will take you to the report. Completed reports are also available through a direct link sent via email.
 
