@@ -42,7 +42,7 @@ Each measure has its own associated project and system details that can be viewe
     * **Result** - The outcome for the measure during the Report Range.
     * **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar. 
 
-![System Level Details for Average Bed Utilization Overall](report-guide-images/cocperformance/image3.png)
+    ![System Level Details for Average Bed Utilization Overall](report-guide-images/cocperformance/image3.png)
     _Figure 3. System Level Details for Average Bed Utilization Overall_
 
     Project Level details include:
