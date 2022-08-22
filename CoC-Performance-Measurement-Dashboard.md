@@ -27,7 +27,7 @@ _Figure 1. Summary Table View_
 4. Expanded Table
 Each measure on the summary table has an expanded view further down in the report. The tables in the expanded view include the description of the measure; results for this year and last year; and target. The result of each measure is displayed by either a green check mark for **Passed** or a red x for **Failed**.
 
-Additional subset measures can be found by clicking on **Show Breakdowns**. Calculation and project level details can be found by clicking on **View more details**.
+    Additional subset measures can be found by clicking on **Show Breakdowns**. Calculation and project level details can be found by clicking on **View more details**.
 
 _Figure 2. Expanded Table View_
 
@@ -40,7 +40,90 @@ Each measure has its own associated project and system details that can be viewe
     * **Result** - The outcome for the measure during the Report Range.
     * **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar. 
 
+    _Figure 3. System Level Details for Average Bed Utilization Overall_
+
     Project Level details include:
     * **Project Comparison Chart** - Displays each project as a single bar for the Report Period.
     * **My Projects** - Displays each project with its own details and charts that are available to the user. The format of each project is the same as the System Level.
     * **Other Projects** - Displays projects that are not assigned to the user. The format of each project is the same as the System Level.
+
+    _Figure 4. Project Comparison Table_
+
+6. Rare: Homelessness
+The Rare Homelessness section includes three separate measures with a defined goal and calculation for each one.
+    * **Number of Homeless People Seen on Last Wednesday of January 27, 2021** 
+      * **Goal** - The CoC will reduce total homelessness by x% annually (as reported during a single Point in Time).
+      * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen by ES, TH and SO on the last Wednesday of January within the report range and the last Wednesday of January in the comparison range. This measure will be different from what is submitted during the PIT in HDX.
+
+    _Figure 5. Number of Homeless People Seen on Jan 29, 2020_
+
+    * **Number of Homeless People Seen Throughout the Year**
+      * **Goal** - The CoC will reduce total homelessness by x% annually.
+      * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen within the report range and comparison range. Subsets of this measure include the number of sheltered homeless people as reported in HMIS (in ES and TH) and number of unsheltered homeless people as reported in HMIS (in SO).  
+
+     _Figure 6. Number of Homeless People Seen Throughout the Year_
+
+    * **Number of First-Time Homeless People**
+      * **Goal** - The CoC will reduce total counts of persons experiencing homelessness for the first time in HMIS by x%
+      * **Calculation** - The difference (as a percentage) between the number of persons who entered a homeless project with no prior enrollments in HMIS (via the CoC's ES, SH, TH, and PH projects) during the reporting range and comparison range.
+
+     _Figure 7. Number of First-Time Homeless People_
+
+7. **Rare: Capacity**
+The Rare Capacity section includes one measure with a defined goal and calculation.
+    * **Average Bed Utilization**
+      * **Goal** - The CoC will maintain utilization rates higher than x%.
+      * **Calculation** - The average number of persons occupying a bed each night divided by the system’s total bed capacity during the reporting range. Subsets of this measure include average bed utilization by ES, SH, and TH.
+
+     _Figure 8. Average Bed Utilization Overall_
+
+
+8. **Brief: Time**
+The Brief Time section includes four separate measures with a defined goal and calculation for each one.
+    * **Average Length of Time Homeless in ES, SH and TH (Average Days)**
+      * **Goal** - Persons in the CoC will have an average combined length of time homeless in ES, SH, and TH of no more than x days.
+      * **Calculation** - The average number of days persons are homeless in ES, SH, and TH projects. A subset of this measure includes the median number of days persons are homeless.
+
+   _Figure 9. Average Length of Time Homeless in ES, SH and TH (Average Days)_
+
+    * **Length of Time Homeless in ES, SH, TH and PH (Average Days)**
+      * **Goal**- Persons in the CoC will have an average combined length of time homeless in ES, SH, TH and PH prior to move-in of no more than x days.
+      * **Calculation** - The average number of days persons report being homeless prior to entering ES, SH, TH and PH projects, plus the time spent in those projects prior to Housing Move-In Date (as applicable). A subset of this measure includes the median number of days persons report being homeless. 
+
+    _Figure 10. Length of Time Homeless in ES, SH, TH, and PH (Average Days)_
+
+    * **Length of Homeless Stay (Average Days)**
+      * **Goal** - Persons in the CoC will have an average combined length of stay of no more than x days in a homeless project (SO, ES, SH, or TH).
+      * **Calculation** - The average count of unique dates persons are homeless per enrollment. A subset of this measure includes the median count of unique dates persons are homeless per enrollment. 
+
+    _Figure 11. Length of Homeless Stay (Average Days)_
+
+    * **Length of Time to Move-In (Average Days)**
+      * **Goal** - Persons in the CoC will have an average length of time in PH prior to move-in of no more than x days.
+      * **Calculation**- The average number of days persons spend in PH between entry date and move-in. A subset of this measure includes the median number of days persons spend in PH.
+
+    _Figure 12. Average Bed Utilization Overall_
+
+9. **Non-Recurring: Destination**
+The Non-Recurring Destination section includes one measure with a defined goal and calculation.
+    * **Number of People with a Successful Placement or Retention of Housing**
+      * **Goal** - At least x% of persons will exit to a “positive” destination (as defined by HUD) or will retain housing.
+      * **Calculation**- Data is from all successful exits in SPM Measure 7. Subsets of this measure includes number of people exiting SO to a Positive Destination; number of people exiting from ES, SH, TH, RRH to a Positive Destination, or a PH with no move-in; and number of people in RRH or PH with Move-in or permanent exit.
+
+    _Figure 13. Number of People with a Successful Placement or Retention of Housing_
+
+10. **Non-Recurring: Recidivism**
+The No-Recurring Recidivism section includes one measure with a defined goal and calculation.
+    * **Number of People Who Returned to Homelessness Within Two Years**
+      * **Goal** - The CoC will have no more than x% of adults who exited to permanent destinations return to ES, SH, TH, or SO within two years of exit.
+      * **Calculation** - The number of persons who returned to homelessness within two years of exit divided by the number of persons who exited SO, ES, TH, SH, or PH to permanent destinations within two years prior to the report end date.  A subset of this measure includes returns within six months. 
+
+    _Figure 14. Number of People Who Returned to Homelessness Within Two Years_
+
+11. **Non-Recurring: Income**
+The Non-Recurring Income section includes one measure with a defined goal and calculation.
+    * **Number of Clients with Increased Income**
+      * **Goal** - CoC-funded projects will increase the percentage of adults who increase total income by x% annually
+      * **Calculation** - The number of adults in CoC-funded projects with an increased total income divided by the number of adults in CoC-funded projects. Subsets of this measure include stayer with increased income; stayer with increased earned income; stayer with increased non-employment income; leaver with increased income; leaver with increased earned income; and leaver with increased non-employment income. 
+
+    _Figure 15. Number of Clients with Increased Income_
