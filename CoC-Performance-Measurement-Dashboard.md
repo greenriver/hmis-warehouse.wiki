@@ -30,7 +30,7 @@ Each measure on the summary table has an expanded view further down in the repor
 
     Additional subset measures can be found by clicking on **Show Breakdowns**. Calculation and project level details can be found by clicking on **View more details**.
 
-![Expanded Table View](report-guide-images/cocperformance/figure-2.png)
+![Expanded Table View](report-guide-images/cocperformance/image2.png)
     _Figure 2. Expanded Table View_
 
 5. **Project and System Details**
@@ -42,7 +42,7 @@ Each measure has its own associated project and system details that can be viewe
     * **Result** - The outcome for the measure during the Report Range.
     * **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar. 
 
-![System Level Details for Average Bed Utilization Overall](report-guide-images/cocperformance/figure-3.png)
+![System Level Details for Average Bed Utilization Overall](report-guide-images/cocperformance/image3.png)
     _Figure 3. System Level Details for Average Bed Utilization Overall_
 
     Project Level details include:
@@ -50,7 +50,7 @@ Each measure has its own associated project and system details that can be viewe
     * **My Projects** - Displays each project with its own details and charts that are available to the user. The format of each project is the same as the System Level.
     * **Other Projects** - Displays projects that are not assigned to the user. The format of each project is the same as the System Level.
 
-![Project Comparison Table](report-guide-images/cocperformance/figure-4.png)
+![Project Comparison Table](report-guide-images/cocperformance/image4.png)
     _Figure 4. Project Comparison Table_
 
 6. **Rare: Homelessness**
@@ -59,7 +59,7 @@ The Rare Homelessness section includes three separate measures with a defined go
       * **Goal** - The CoC will reduce total homelessness by x% annually (as reported during a single Point in Time).
       * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen by ES, TH and SO on the last Wednesday of January within the report range and the last Wednesday of January in the comparison range. This measure will be different from what is submitted during the PIT in HDX.
 
-![Number of Homeless People Seen on Jan 29, 2020](report-guide-images/cocperformance/figure-5.png)
+![Number of Homeless People Seen on Jan 29, 2020](report-guide-images/cocperformance/image5.png)
     _Figure 5. Number of Homeless People Seen on Jan 29, 2020_
 
     * **Number of Homeless People Seen Throughout the Year**
