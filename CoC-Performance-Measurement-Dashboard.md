@@ -66,14 +66,14 @@ The Rare Homelessness section includes three separate measures with a defined go
       * **Goal** - The CoC will reduce total homelessness by x% annually.
       * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen within the report range and comparison range. Subsets of this measure include the number of sheltered homeless people as reported in HMIS (in ES and TH) and number of unsheltered homeless people as reported in HMIS (in SO).  
 
-![Number of Homeless People Seen Throughout the Year](report-guide-images/cocperformance/figure-6.png)
+![Number of Homeless People Seen Throughout the Year](report-guide-images/cocperformance/image6.png)
      _Figure 6. Number of Homeless People Seen Throughout the Year_
 
     * **Number of First-Time Homeless People**
       * **Goal** - The CoC will reduce total counts of persons experiencing homelessness for the first time in HMIS by x%
       * **Calculation** - The difference (as a percentage) between the number of persons who entered a homeless project with no prior enrollments in HMIS (via the CoC's ES, SH, TH, and PH projects) during the reporting range and comparison range.
 
-![Number of First Time Homeless People](report-guide-images/cocperformance/figure-7.png)
+![Number of First Time Homeless People](report-guide-images/cocperformance/image7.png)
      _Figure 7. Number of First-Time Homeless People_
 
 7. **Rare: Capacity**
