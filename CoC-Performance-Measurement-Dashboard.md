@@ -22,7 +22,7 @@ The chosen universe displays the results of the selected projects and timeframe.
 3. **Summary**
 The top of the CoC Performance Measurement Dashboard displays a table summarizing the targets, results, and outcomes for each measure. The target is displayed at the top of the chart and will vary depending on the measure and configured goal. The result is displayed below the chart and includes either a green check mark for **Passed** or a red x for **Failed**. Each measure also displays whether it applies to the system or project level, and if it references a specific SPM. To see an expanded view of each measure, click on the desired measure. 
 
-
+![Expanded Table View](report-guide-images/cocperformance/image1.png)
     _Figure 1. Summary Table View_
 
 4. **Expanded Table**
@@ -142,3 +142,8 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
 
 ![Number of Clients with Increased Income](report-guide-images/cocperformance/image15.png)
     _Figure 15. Number of Clients with Increased Income_
+
+
+
+
+![Expanded Table View](report-guide-images/cocperformance/image1.png)
