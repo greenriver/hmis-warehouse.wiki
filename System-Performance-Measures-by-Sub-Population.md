@@ -47,8 +47,8 @@ Included projects in the report are limited to those in the SPM (ES, SO, SH, TH,
     * Returned to Homelessness from Permanent Destination
 
 
-![alt_text](report-guide-images/spm-by-pop/figure-1.png "Figure 1. Example of Toggled Demographics")
-_Figure 1. Example of Toggled Demographics_
+    ![alt_text](report-guide-images/spm-by-pop/figure-1.png "Figure 1. Example of Toggled Demographics")
+    _Figure 1. Example of Toggled Demographics_
 
 3. **View Details**
 
@@ -56,8 +56,8 @@ _Figure 1. Example of Toggled Demographics_
 
     Within the report’s details, there is also a link called **View related SPM report**, that directs you to the SPM reports from which the report is based.
 
-![alt_text](report-guide-images/spm-by-pop/figure-2.png "Figure 2. Example of View Details")
-_Figure 2. Example of View Details_
+    ![alt_text](report-guide-images/spm-by-pop/figure-2.png "Figure 2. Example of View Details")
+    _Figure 2. Example of View Details_
 
 4. **Sub-Populations**
 
@@ -81,8 +81,8 @@ _Figure 2. Example of View Details_
     The average and median days are displayed in bar charts for each cross-section of information. The limit on the y axis is the same on each chart and is extended to display the highest value without stretching beyond the chart itself.
 
 
-![alt_text](report-guide-images/spm-by-pop/figure-3.png "Figure 3. Example of Measure 1 Universe by All Client Sub-Population")
-_Figure 3. Example of Measure 1 Universe by All Client Sub-Population_
+    ![alt_text](report-guide-images/spm-by-pop/figure-3.png "Figure 3. Example of Measure 1 Universe by All Client Sub-Population")
+    _Figure 3. Example of Measure 1 Universe by All Client Sub-Population_
 
 6. **Measure 2**
 
@@ -114,11 +114,11 @@ _Figure 4. Example of Measure 2 Universe by All Client Sub-Population_
     * Unknown, doesn’t know, refused, or not collected
 
 
-![alt_text](report-guide-images/spm-by-pop/figure-5.png "Figure 5. Example of Measure 7 Universe by All Clients Sub-Population")
-_Figure 5. Example of Measure 7 Universe by All Clients Sub-Population_
+    ![alt_text](report-guide-images/spm-by-pop/figure-5.png "Figure 5. Example of Measure 7 Universe by All Clients Sub-Population")
+    _Figure 5. Example of Measure 7 Universe by All Clients Sub-Population_
 
 
 Destinations are displayed as percentages in a stacked bar chart for each cross-section of information. You can see the destination detail by hovering over the chart.
 
-![alt_text](report-guide-images/spm-by-pop/figure-6.png "Figure 6. Example of Measure 7 Destination Details")
-_Figure 6. Example of Measure 7 Destination Details_
+    ![alt_text](report-guide-images/spm-by-pop/figure-6.png "Figure 6. Example of Measure 7 Destination Details")
+    _Figure 6. Example of Measure 7 Destination Details_
