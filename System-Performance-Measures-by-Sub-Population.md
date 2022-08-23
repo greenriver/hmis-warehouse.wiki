@@ -95,8 +95,8 @@ Included projects in the report are limited to those in the SPM (ES, SO, SH, TH,
 
     Results are displayed as percentages in a bar chart for each cross-section of information.
 
-![alt_text](report-guide-images/spm-by-pop/figure-4.png "Figure 4. Example of Measure 2 Universe by All Client Sub-Population")
-_Figure 4. Example of Measure 2 Universe by All Client Sub-Population_
+    ![alt_text](report-guide-images/spm-by-pop/figure-4.png "Figure 4. Example of Measure 2 Universe by All Client Sub-Population")
+    _Figure 4. Example of Measure 2 Universe by All Client Sub-Population_
 
 7. **Measure 7**
 
@@ -118,7 +118,7 @@ _Figure 4. Example of Measure 2 Universe by All Client Sub-Population_
     _Figure 5. Example of Measure 7 Universe by All Clients Sub-Population_
 
 
-Destinations are displayed as percentages in a stacked bar chart for each cross-section of information. You can see the destination detail by hovering over the chart.
+    Destinations are displayed as percentages in a stacked bar chart for each cross-section of information. You can see the destination detail by hovering over the chart.
 
     ![alt_text](report-guide-images/spm-by-pop/figure-6.png "Figure 6. Example of Measure 7 Destination Details")
     _Figure 6. Example of Measure 7 Destination Details_
