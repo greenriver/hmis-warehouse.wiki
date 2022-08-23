@@ -14,8 +14,8 @@ The report runs with default prompts when first accessing the data. The universe
   * **Household**- Household Type and Only Head of Household.
   * **Demographics** - Sub-Population, Races, Ethnicities, Age Ranges, Genders, Veteran Statuses, Times Homeless in Last Three Years, Disability Type, Indefinite and Impairing, DV Status, and Chronically Homeless.
 
-![Universal Selection](report-guide-images/core-demographics/Figure1.png)
-_Figure 1. Universe Selection_
+    ![Universal Selection](report-guide-images/core-demographics/Figure1.png)
+    _Figure 1. Universe Selection_
 
 ## Results
 1. **Viewing Reports**
