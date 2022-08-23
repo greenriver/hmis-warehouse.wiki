@@ -121,4 +121,5 @@ Included projects in the report are limited to those in the SPM (ES, SO, SH, TH,
     Destinations are displayed as percentages in a stacked bar chart for each cross-section of information. You can see the destination detail by hovering over the chart.
 
     ![alt_text](report-guide-images/spm-by-pop/figure-6.png "Figure 6. Example of Measure 7 Destination Details")
+    
     _Figure 6. Example of Measure 7 Destination Details_
