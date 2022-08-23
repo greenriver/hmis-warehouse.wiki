@@ -16,5 +16,7 @@ Please contact Green River if you have any questions regarding the contents of t
   * [Project Pass/Fail](Project-Pass-Fail)
 * Operational
   * [System Performance Measures by Sub-Population](System-Performance-Measures-by-Sub-Population)
+* Performance
+  * [CoC Performance Measurement Dashboard](CoC-Performance-Measurement-Dashboard)
 * Population Overview
   * [Client Performance](Client-Performance)
