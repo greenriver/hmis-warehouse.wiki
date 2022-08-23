@@ -48,7 +48,7 @@ Included projects in the report are limited to those in the SPM (ES, SO, SH, TH,
 
 
     ![alt_text](report-guide-images/spm-by-pop/figure-1.png "Figure 1. Example of Toggled Demographics")
-    _Figure 1. Example of Toggled Demographics_
+      _Figure 1. Example of Toggled Demographics_
 
 3. **View Details**
 
