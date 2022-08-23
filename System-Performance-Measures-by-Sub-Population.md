@@ -57,7 +57,7 @@ Included projects in the report are limited to those in the SPM (ES, SO, SH, TH,
     Within the report’s details, there is also a link called **View related SPM report**, that directs you to the SPM reports from which the report is based.
 
     ![alt_text](report-guide-images/spm-by-pop/figure-2.png "Figure 2. Example of View Details")
-    _Figure 2. Example of View Details_
+      _Figure 2. Example of View Details_
 
 4. **Sub-Populations**
 
