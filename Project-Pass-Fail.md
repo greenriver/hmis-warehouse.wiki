@@ -35,8 +35,8 @@ _Figure 1. Example of selected universe_
 
     The list of thresholds configured for the report is listed for each measure.
 
-![alt_text](report-guide-images/pass-fail/figure-2.png "Figure 2. Example of thresholds displayed at the top of the report")
-_Figure 2. Example of thresholds displayed at the top of the report_
+    ![alt_text](report-guide-images/pass-fail/figure-2.png "Figure 2. Example of thresholds displayed at the top of the report")
+    _Figure 2. Example of thresholds displayed at the top of the report_
 
 4. **Pass/Fail Measures**
 
@@ -47,8 +47,8 @@ _Figure 2. Example of thresholds displayed at the top of the report_
     * **All Universal Data Element Error Rates Within Threshold?** - A yes/no calculation determines if any of the UDEs exceed the error rate threshold. This measure displays a red ‘X’ if there are any UDEs with an error rate greater than the threshold. The measure displays a green checkmark if all the UDEs with an error rate are below the threshold. To identify which UDEs have a high error rate, click on the **Details** dropdown.
     * **Average Days to Enter Enrollments** - The average time between EntryDate and DateCreated.
 
-![alt_text](report-guide-images/pass-fail/figure-3.png "Figure 3. Example of Pass/Fail Measures")
-_Figure 3. Example of Pass/Fail Measures_
+    ![alt_text](report-guide-images/pass-fail/figure-3.png "Figure 3. Example of Pass/Fail Measures")
+    _Figure 3. Example of Pass/Fail Measures_
 
 5. **Details**
     * **Clients Served** - The number of clients with an active enrollment during the time period.
@@ -70,12 +70,12 @@ _Figure 3. Example of Pass/Fail Measures_
     * **Minimum Days to Enter** - The minimum days to enter data for clients entering a project.
     * **Maximum Days to Enter** - The maximum days to enter data for clients entering a project.
 
-![alt_text](report-guide-images/pass-fail/figure-4.png "Figure 4. Example of Pass/Fail Details")
-_Figure 4. Example of Pass/Fail Details_
+    ![alt_text](report-guide-images/pass-fail/figure-4.png "Figure 4. Example of Pass/Fail Details")
+    _Figure 4. Example of Pass/Fail Details_
 
 6. **Client Details**
 
     Click on the **Client Details** within the Details section to access this section. In the Client Details, each client is listed as a row in the table view and includes the data points used within the report. The hyperlink on the client’s name will take you to their Client Dashboard in the warehouse. The Client Details can be used to identify information that is null, missing, or are outliers in the report.
 
-![alt_text](report-guide-images/pass-fail/figure-5.png "Figure 5. Example of Client Details")
-_Figure 5. Example of Client Details_
+    ![alt_text](report-guide-images/pass-fail/figure-5.png "Figure 5. Example of Client Details")
+    _Figure 5. Example of Client Details_
