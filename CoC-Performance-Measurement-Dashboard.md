@@ -36,28 +36,28 @@ _Figure 2. Expanded Table View_
 ### 5. **Project and System Details**
 Each measure has its own associated project and system details that can be viewed by clicking on the **View more details** in the expanded table view.  A new page will open for the measure and includes the Report Range, Comparison Range, Goal and Calculation at the top. The details are divided by System and Project Level; not all measures have Project Level details. 
 
-    System Level details include:
-    * A green check mark for **Passed** or a red x for **Failed**. 
-    * **Change Over Year** - The percentage change from the Comparison Range to the Report Range.
-    * **Result** - The outcome for the measure during the Report Range.
-    * **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar. 
+System Level details include:
+* A green check mark for **Passed** or a red x for **Failed**. 
+* **Change Over Year** - The percentage change from the Comparison Range to the Report Range.
+* **Result** - The outcome for the measure during the Report Range.
+* **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar. 
 
-    ![System Level Details for Average Bed Utilization Overall](report-guide-images/cocperformance/image3.png)
-    _Figure 3. System Level Details for Average Bed Utilization Overall_
+![System Level Details for Average Bed Utilization Overall](report-guide-images/cocperformance/image3.png)
+_Figure 3. System Level Details for Average Bed Utilization Overall_
 
-    Project Level details include:
-    * **Project Comparison Chart** - Displays each project as a single bar for the Report Period.
-    * **My Projects** - Displays each project with its own details and charts that are available to the user. The format of each project is the same as the System Level.
-    * **Other Projects** - Displays projects that are not assigned to the user. The format of each project is the same as the System Level.
+Project Level details include:
+* **Project Comparison Chart** - Displays each project as a single bar for the Report Period.
+* **My Projects** - Displays each project with its own details and charts that are available to the user. The format of each project is the same as the System Level.
+* **Other Projects** - Displays projects that are not assigned to the user. The format of each project is the same as the System Level.
 
-    ![Project Comparison Table](report-guide-images/cocperformance/image4.png)
-    _Figure 4. Project Comparison Table_
+![Project Comparison Table](report-guide-images/cocperformance/image4.png)
+_Figure 4. Project Comparison Table_
 
 ### 6. **Rare: Homelessness**
 The Rare Homelessness section includes three separate measures with a defined goal and calculation for each one.
-    * **Number of Homeless People Seen on Last Wednesday of January 27, 2021** 
-      * **Goal** - The CoC will reduce total homelessness by x% annually (as reported during a single Point in Time).
-      * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen by ES, TH and SO on the last Wednesday of January within the report range and the last Wednesday of January in the comparison range. This measure will be different from what is submitted during the PIT in HDX.
+* **Number of Homeless People Seen on Last Wednesday of January 27, 2021** 
+   * **Goal** - The CoC will reduce total homelessness by x% annually (as reported during a single Point in Time).
+   * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen by ES, TH and SO on the last Wednesday of January within the report range and the last Wednesday of January in the comparison range. This measure will be different from what is submitted during the PIT in HDX.
 
     ![Number of Homeless People Seen on Jan 29, 2020](report-guide-images/cocperformance/image5.png)
     _Figure 5. Number of Homeless People Seen on Jan 29, 2020_
