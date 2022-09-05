@@ -5,13 +5,16 @@ There are Goals added throughout sections of this report that can be configured 
 
 ## Universe
 Generating a Project Data Quality Report is a two-step process. The first step is to search for the project. The second step is to choose projects or project groups and queue the report.
-1. **Project Search** - Narrow down the set of projects used to run the report by Data Sources, Organizations, Projects, Project Groups and Project Types. Click **Find Projects**.
+
+### 1. **Project Search** 
+Narrow down the set of projects used to run the report by Data Sources, Organizations, Projects, Project Groups and Project Types. Click **Find Projects**.
 
 
 ![alt_text](report-guide-images/pdq/figure-1.png "Figure 1. Screenshot of the “Project Data Quality” report where “Blue Mountain” is selected under “Data Sources”")
 _Figure 1. Screenshot of the “Project Data Quality” report where “Blue Mountain” is selected under “Data Sources”_
 
-2. **Choose Projects/Project Groups and Queue the Report** - Based on the Project Search, a list of Organizations and Projects will populate on the screen. Select the desired projects by clicking on the check box next to individual projects or by clicking the check box next to an organization. Selecting the checkbox next to the organization will select all projects at the organization.
+### 2. **Choose Projects/Project Groups and Queue the Report**
+Based on the Project Search, a list of Organizations and Projects will populate on the screen. Select the desired projects by clicking on the check box next to individual projects or by clicking the check box next to an organization. Selecting the checkbox next to the organization will select all projects at the organization.
 
 ![alt_text](report-guide-images/pdq/figure-2.png "Figure 2. Screenshot of All projects Selected at an Organization")
 
@@ -30,7 +33,7 @@ _Figure 3. Screenshot of Generate and Email Actions Selected for a Timeframe_
 
 ## Results
 
-1. **Viewing Reports**
+### 1. **Viewing Reports**
 
     A report will be generated for each project selected with the filters. A list of generated reports can be found by clicking on **View Previous Reports** in the top right corner. To view the report click on the **Date Range** associated with the project. **Project Group** reports are located at the bottom of the screen.
 
@@ -42,21 +45,21 @@ Completed reports are also available through a direct link sent via email. This 
 ![alt_text](report-guide-images/pdq/figure-5.png "Figure 5.  Example of Email Sent for Completed Reports")
 _Figure 5.  Example of Email Sent for Completed Reports_
 
-2. **Report Parameters**
+### 2. **Report Parameters**
 
     The Report Parameters display the Reporting Period, Projects, Run Date and the Person completing the report.
 
 ![alt_text](report-guide-images/pdq/figure-6.png "Figure 6.  Example of Report Parameters")
 _Figure 6.  Example of Report Parameters_
 
-3. **Project Descriptor Completeness**
+### 3. **Project Descriptor Completeness**
 
     The Project Descriptors display the project’s Operating Start Date, CoC Code, Funder, Inventory Information Date, Geocode, Geography Type, Unit Inventory, Bed Inventory, Housing Type and Project Types.
 
 ![alt_text](report-guide-images/pdq/figure-7.png "Figure 7.  Example of Project Descriptor Completeness")
 _Figure 7.  Example of Project Descriptor Completeness_
 
-4. **Overview**
+### 4. **Overview**
 
     The Overview section includes the number of clients and households Enrolled, Active, Entering, and Exiting the project during the reporting period.
 
@@ -72,14 +75,14 @@ _Figure 7.  Example of Project Descriptor Completeness_
 ![alt_text](report-guide-images/pdq/figure-8.png "Figure 8.  Example of Client and Household Activity in the Project")
 _Figure 8.  Example of Client and Household Activity in the Project_
 
-5. **Data Quality Summary**
+### 5. **Data Quality Summary**
 
     The Data Quality Summary indicates areas where the data quality is not meeting established thresholds. Thresholds can be adjusted on the Admin Dashboard under Site Configuration. Users will need permission to access this feature. A detailed breakdown of most topics are available in separate sections of this report.
 
 ![alt_text](report-guide-images/pdq/figure-9.png "Figure 9.  Example of Data Quality Summary")
 _Figure 9.  Example of Data Quality Summary_
 
-6. **Bed Utilization**
+### 6. **Bed Utilization**
 
     The Bed Utilization is calculated from computed service records and does not include extrapolated Street Outreach data. The Bed Utilization displays the following:
 
@@ -91,7 +94,7 @@ _Figure 9.  Example of Data Quality Summary_
 ![alt_text](report-guide-images/pdq/figure-10.png "Figure 10.  Example of Bed Utilization")
 _Figure 10.  Example of Bed Utilization_
 
-7. **Unit Utilization**
+### 7. **Unit Utilization**
 
     The Bed Utilization is calculated from computed service records and does not include extrapolated Street Outreach data.The Bed Utilization displays the following:
 
@@ -103,7 +106,7 @@ _Figure 10.  Example of Bed Utilization_
 ![alt_text](report-guide-images/pdq/figure-11.png "Figure 11.  Example of Unit Utilization")
 _Figure 11.  Example of Unit Utilization_
 
-8. **Data Completeness**
+### 8. **Data Completeness**
 
     The Data Completeness section identifies the **Goal** and the total completeness percentage for **This Project.** The chart identifies the completeness percentage of each data element. Data is considered incomplete if information is Missing/Null, Don’t Know/Refused, Not Collected or Partial. Click on each bar in the chart to see the client detail by data element and response. Copies of the client details can also be downloaded to your local device.
 
@@ -141,7 +144,7 @@ _Figure 12.  Example of Data Completeness Bar Chart_
 ![alt_text](report-guide-images/pdq/figure-13.png "Figure 13.  Example of Client Detail by Name and Data Not Collected")
 _Figure 13.  Example of Client Detail by Name and Data Not Collected_
 
-9. **Timeliness**
+### 9. **Timeliness**
 
   The **Timeliness** section indicates how quickly it takes for users to enter and exit clients from a project. There are two separate charts to distinguish between **Time to Enter** and **Time to Exit**.
 
@@ -154,7 +157,7 @@ _Figure 13.  Example of Client Detail by Name and Data Not Collected_
 ![alt_text](report-guide-images/pdq/figure-14.png "Figure 14.  Example of Time to Enter and Time to Exit")
 _Figure 14.  Example of Time to Enter and Time to Exit_
 
-10. **Time in Project**
+### 10. **Time in Project**
 
   The time in project for an enrollment is calculated by one of the following methods:
 
@@ -170,7 +173,7 @@ _Figure 14.  Example of Time to Enter and Time to Exit_
 ![alt_text](report-guide-images/pdq/figure-15.png "Figure 15.  Example of the Number of Enrollments per Time in the Project.")
 _Figure 15.  Example of the Number of Enrollments per Time in the Project._
 
-11. **Percentage of Clients Increasing or Retaining Income**
+### 11. **Percentage of Clients Increasing or Retaining Income**
 
     Computed for clients that were adults at EntryDate or head of household, using the last two income assessments at or before the report end for each enrollment with _at least_ two.
 
@@ -179,7 +182,7 @@ _Figure 15.  Example of the Number of Enrollments per Time in the Project._
 ![alt_text](report-guide-images/pdq/figure-16.png "Figure 16. Percentage of Clients Increasing or Retaining Income")
 _Figure 16. Percentage of Clients Increasing or Retaining Income_
 
-12. **Percentage of Clients with No Income**
+### 12. **Percentage of Clients with No Income**
 
     Computed for clients that were adults at EntryDate or head of household, using the most recent available income assessment at or before the report end.
 
@@ -188,7 +191,7 @@ _Figure 16. Percentage of Clients Increasing or Retaining Income_
 ![alt_text](report-guide-images/pdq/figure-17.png "Figure 17. Percentage of Clients with No Income")
 _Figure 17. Percentage of Clients with No Income_
 
-13. **Percentage of Clients Exiting to Permanent Housing**
+### 13. **Percentage of Clients Exiting to Permanent Housing**
 
     The number of enrollments with an exit in the reporting period with a Destination of one of the HUD-defined permanent housing destinations divided by the number enrollments with an exit in the reporting period.
 
