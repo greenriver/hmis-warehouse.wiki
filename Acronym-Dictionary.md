@@ -9,6 +9,7 @@
 * HUD - U.S. Department of Housing Urban Development
 * LSA - Longitudinal System Analysis
 * PATH - Projects for Assistance in Transition from Homelessness
+* PEH - Persons Experiencing Homelessness
 * PIT - Point-in-Time Count
 * PSH - Permanent Supportive Housing
 * RHY - Runaway and Homeless Youth
