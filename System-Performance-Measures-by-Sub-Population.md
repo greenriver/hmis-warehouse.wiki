@@ -54,7 +54,7 @@ Below each subpopulation you have the option to **Toggle demographics** which ex
 
 The **View Details** dropdown is available at the top of the report and provides a table view of the SPM results configured by sub-population and specific demographics. Within the table you also have the ability to click on the Client Count that will take you to client level results for that field in the table. These results will allow you to easily identify any outliers that may be impacting the results. A link is also available for each client’s dashboard.
 
-    Within the report’s details, there is also a link called **View related SPM report**, that directs you to the SPM reports from which the report is based.
+Within the report’s details, there is also a link called **View related SPM report**, that directs you to the SPM reports from which the report is based.
 
     ![alt_text](report-guide-images/spm-by-pop/figure-2.png "Figure 2. Example of View Details")
       _Figure 2. Example of View Details_
