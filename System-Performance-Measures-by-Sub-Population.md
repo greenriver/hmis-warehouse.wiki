@@ -23,7 +23,6 @@ A report will be generated below the report prompts. After the report has comple
 ### 2. **Toggle Demographics**
 
 Below each subpopulation you have the option to **Toggle demographics** which expands the view of the chart to include various demographics and outcomes. The demographic and outcomes include:
-
 * All
 * Non-Hispanic/Non-Latin(a)(o)(x)
 * Hispanic/Non-Latin(a)(o)(x)
@@ -46,9 +45,8 @@ Below each subpopulation you have the option to **Toggle demographics** which ex
 * First Time Homeless in Past Two Years
 * Returned to Homelessness from Permanent Destination
 
-
-    ![alt_text](report-guide-images/spm-by-pop/figure-1.png "Figure 1. Example of Toggled Demographics")
-      _Figure 1. Example of Toggled Demographics_
+![alt_text](report-guide-images/spm-by-pop/figure-1.png "Figure 1. Example of Toggled Demographics")
+_Figure 1. Example of Toggled Demographics_
 
 ### 3. **View Details**
 
@@ -56,8 +54,8 @@ The **View Details** dropdown is available at the top of the report and provides
 
 Within the report’s details, there is also a link called **View related SPM report**, that directs you to the SPM reports from which the report is based.
 
-    ![alt_text](report-guide-images/spm-by-pop/figure-2.png "Figure 2. Example of View Details")
-      _Figure 2. Example of View Details_
+![alt_text](report-guide-images/spm-by-pop/figure-2.png "Figure 2. Example of View Details")
+_Figure 2. Example of View Details_
 
 ### 4. **Sub-Populations**
 Each measure in this report is broken down by sub-populations. The sub-populations include:
@@ -81,8 +79,8 @@ SPM 1 is the length of time clients remain homeless by median and average days. 
 The average and median days are displayed in bar charts for each cross-section of information. The limit on the y axis is the same on each chart and is extended to display the highest value without stretching beyond the chart itself.
 
 
-    ![alt_text](report-guide-images/spm-by-pop/figure-3.png "Figure 3. Example of Measure 1 Universe by All Client Sub-Population")
-    _Figure 3. Example of Measure 1 Universe by All Client Sub-Population_
+![alt_text](report-guide-images/spm-by-pop/figure-3.png "Figure 3. Example of Measure 1 Universe by All Client Sub-Population")
+_Figure 3. Example of Measure 1 Universe by All Client Sub-Population_
 
 ### 6. **Measure 2**
 
@@ -95,8 +93,8 @@ SPM 2 is the percentage of clients who exit homelessness to a permanent housing 
 
 Results are displayed as percentages in a bar chart for each cross-section of information.
 
-    ![alt_text](report-guide-images/spm-by-pop/figure-4.png "Figure 4. Example of Measure 2 Universe by All Client Sub-Population")
-    _Figure 4. Example of Measure 2 Universe by All Client Sub-Population_
+![alt_text](report-guide-images/spm-by-pop/figure-4.png "Figure 4. Example of Measure 2 Universe by All Client Sub-Population")
+_Figure 4. Example of Measure 2 Universe by All Client Sub-Population_
 
 ### 7. **Measure 7**
 
@@ -113,12 +111,12 @@ The destinations include:
 * Institutional Destinations
 * Unknown, doesn’t know, refused, or not collected
 
-    ![alt_text](report-guide-images/spm-by-pop/figure-5.png "Figure 5. Example of Measure 7 Universe by All Clients Sub-Population")
-    _Figure 5. Example of Measure 7 Universe by All Clients Sub-Population_
+![alt_text](report-guide-images/spm-by-pop/figure-5.png "Figure 5. Example of Measure 7 Universe by All Clients Sub-Population")
+_Figure 5. Example of Measure 7 Universe by All Clients Sub-Population_
 
 
 Destinations are displayed as percentages in a stacked bar chart for each cross-section of information. You can see the destination detail by hovering over the chart.
 
-    ![alt_text](report-guide-images/spm-by-pop/figure-6.png "Figure 6. Example of Measure 7 Destination Details")
+![alt_text](report-guide-images/spm-by-pop/figure-6.png "Figure 6. Example of Measure 7 Destination Details")
     
-    _Figure 6. Example of Measure 7 Destination Details_
+_Figure 6. Example of Measure 7 Destination Details_
