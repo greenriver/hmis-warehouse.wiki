@@ -96,13 +96,13 @@ The Prior Living Situation table includes a breakdown of prior living situations
 ### 11. **Household Types**
 The Household Types table includes a breakdown of households by count and percentage. Households are based on the count of Heads of Household for each type. The total number of households is calculated in the All household types row.
 
-    ![Household Types](report-guide-images/core-demographics/Figure12.png)
+![Household Types](report-guide-images/core-demographics/Figure12.png)
 
-    _Figure 12. Household Types_
+_Figure 12. Household Types_
 
 ### 12. **Clients in Projects**
 The Clients in Projects table includes a count of clients by project. Individuals may be counted in multiple projects.
 
-    ![Clients by Projects](report-guide-images/core-demographics/Figure13.png)
+![Clients by Projects](report-guide-images/core-demographics/Figure13.png)
 
-    _Figure 13. Clients by Projects_
+_Figure 13. Clients by Projects_
