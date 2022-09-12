@@ -14,9 +14,9 @@ The report runs with default prompts when first accessing the data. The universe
   * **Household**- Household Type and Only Head of Household.
   * **Demographics** - Sub-Population, Races, Ethnicities, Age Ranges, Genders, Veteran Statuses, Times Homeless in Last Three Years, Disability Type, Indefinite and Impairing, DV Status, and Chronically Homeless.
 
-    ![Universal Selection](report-guide-images/core-demographics/Figure1.png)
+![Universal Selection](report-guide-images/core-demographics/Figure1.png)
     
-    _Figure 1. Universe Selection_
+_Figure 1. Universe Selection_
 
 ## Results
 ### 1. **Viewing Reports**
@@ -30,16 +30,16 @@ The count in each of the tables also serves as a link to a list of clients and b
 ### 2. **Adults and Children by Gender and Average Age**
 There are two tables that count the number of individuals and average age by gender. The first table includes Adults over the age of 18; the second table includes Children under the age of 18. Individuals may be counted in multiple gender categories, but the All category includes an unduplicated count for each table. 
 
-    ![Children by Gender and Average Age](report-guide-images/core-demographics/Figure3.png)
+![Children by Gender and Average Age](report-guide-images/core-demographics/Figure3.png)
 
-    _Figure 3. Children by Gender and Average Age_
+_Figure 3. Children by Gender and Average Age_
 
 ### 3. **Age Breakdowns**
 The Age Breakdowns table includes a count and percentage for each age range. Age is determined by the age of the individual at entry or the start of the report range, whichever is greater. The age ranges under 24 vary to accommodate specific age requirements for youth projects. 
 
-    ![Age Breakdowns](report-guide-images/core-demographics/Figure4.png)
+![Age Breakdowns](report-guide-images/core-demographics/Figure4.png)
 
-    _Figure 4. Age Breakdowns_
+_Figure 4. Age Breakdowns_
 
 ### 4. **Gender Breakdowns**
 The Gender Breakdowns table includes a count and percentage for each gender. Individuals may be counted in multiple gender categories. This section includes an expanded view of gender breakdowns by Age Range. 
@@ -51,9 +51,9 @@ The Gender Breakdowns table includes a count and percentage for each gender. Ind
 ### 5. **Race and Ethnicity Breakdowns**
 Race and Ethnicity Breakdowns are included in two different tables. Each table includes the count and percentage by race or ethnicity. Individuals that have multiple race selections are captured under Multi-racial. 
 
-    ![Race Breakdowns](report-guide-images/core-demographics/Figure6.png)
+![Race Breakdowns](report-guide-images/core-demographics/Figure6.png)
 
-    _Figure 6. Race Breakdowns_
+_Figure 6. Race Breakdowns_
 
 ### 6. **Indefinite and Impairing Disabilities**
 The Indefinite and Impairing Disabilities table includes a breakdown of disability type by count and percentage. Disabilities are calculated from the entire client record, even if the data collection occurred outside the chosen date range and project set. An individual will be included in the disability table if they have a disability type that is recorded as indefinite and impairing and there are no subsequent ‘No’ responses for that disability. Individuals may be counted in multiple disability categories.
