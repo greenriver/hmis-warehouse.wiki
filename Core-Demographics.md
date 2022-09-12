@@ -44,9 +44,9 @@ _Figure 4. Age Breakdowns_
 ### 4. **Gender Breakdowns**
 The Gender Breakdowns table includes a count and percentage for each gender. Individuals may be counted in multiple gender categories. This section includes an expanded view of gender breakdowns by Age Range. 
 
-    ![Expanded View of Gender Breakdowns](report-guide-images/core-demographics/Figure5.png)
+![Expanded View of Gender Breakdowns](report-guide-images/core-demographics/Figure5.png)
 
-    _Figure 5. Expanded View of Gender Breakdowns_
+_Figure 5. Expanded View of Gender Breakdowns_
 
 ### 5. **Race and Ethnicity Breakdowns**
 Race and Ethnicity Breakdowns are included in two different tables. Each table includes the count and percentage by race or ethnicity. Individuals that have multiple race selections are captured under Multi-racial. 
