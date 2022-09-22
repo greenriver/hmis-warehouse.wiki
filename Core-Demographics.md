@@ -24,8 +24,8 @@ The report populates results upon navigation to the report. The total number of 
 
 The count in each of the tables also serves as a link to a list of clients and basic demographic information. If sections are loading slowly, click Section not loading? A new tab will open in the browser with the information from that section
 
-    ![Results from Core Demographics Report](report-guide-images/core-demographics/Figure2.png)
-    _Figure 2. Results from Core Demographics Report_
+![Results from Core Demographics Report](report-guide-images/core-demographics/Figure2.png)
+_Figure 2. Results from Core Demographics Report_
 
 ### 2. **Adults and Children by Gender and Average Age**
 There are two tables that count the number of individuals and average age by gender. The first table includes Adults over the age of 18; the second table includes Children under the age of 18. Individuals may be counted in multiple gender categories, but the All category includes an unduplicated count for each table. 
