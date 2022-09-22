@@ -35,8 +35,8 @@ _Figure 1. Example of selected universe_
 
 The list of thresholds configured for the report is listed for each measure.
 
-    ![alt_text](report-guide-images/pass-fail/figure-2.png "Figure 2. Example of thresholds displayed at the top of the report")
-    _Figure 2. Example of thresholds displayed at the top of the report_
+![alt_text](report-guide-images/pass-fail/figure-2.png "Figure 2. Example of thresholds displayed at the top of the report")
+_Figure 2. Example of thresholds displayed at the top of the report_
 
 ### 4. **Pass/Fail Measures**
 
@@ -47,8 +47,8 @@ The result of each measure is displayed by project and the overall universe sele
 * **All Universal Data Element Error Rates Within Threshold?** - A yes/no calculation determines if any of the UDEs exceed the error rate threshold. This measure displays a red ‘X’ if there are any UDEs with an error rate greater than the threshold. The measure displays a green checkmark if all the UDEs with an error rate are below the threshold. To identify which UDEs have a high error rate, click on the **Details** dropdown.
 * **Average Days to Enter Enrollments** - The average time between EntryDate and DateCreated.
 
-    ![alt_text](report-guide-images/pass-fail/figure-3.png "Figure 3. Example of Pass/Fail Measures")
-    _Figure 3. Example of Pass/Fail Measures_
+![alt_text](report-guide-images/pass-fail/figure-3.png "Figure 3. Example of Pass/Fail Measures")
+_Figure 3. Example of Pass/Fail Measures_
 
 ### 5. **Details**
 * **Clients Served** - The number of clients with an active enrollment during the time period.
