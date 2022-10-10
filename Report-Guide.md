@@ -15,6 +15,7 @@ Please contact Green River if you have any questions regarding the contents of t
   * [Project Data Quality Report](Project-Data-Quality-Report)
   * [Project Pass/Fail](Project-Pass-Fail)
 * Operational
+  * [Core Demographics](Core-Demographics)
   * [System Performance Measures by Sub-Population](System-Performance-Measures-by-Sub-Population)
 * Performance
   * [CoC Performance Measurement Dashboard](CoC-Performance-Measurement-Dashboard)
