@@ -15,6 +15,7 @@ The report runs with default prompts when first accessing the data. The universe
   * **Demographics** - Sub-Population, Races, Ethnicities, Age Ranges, Genders, Veteran Statuses, Times Homeless in Last Three Years, Disability Type, Indefinite and Impairing, DV Status, and Chronically Homeless.
 
 ![Universal Selection](report-guide-images/core-demographics/Figure1.png)
+
 _Figure 1. Universe Selection_
 
 ## Results
@@ -24,30 +25,35 @@ The report populates results upon navigation to the report. The total number of 
 The count in each of the tables also serves as a link to a list of clients and basic demographic information. If sections are loading slowly, click Section not loading? A new tab will open in the browser with the information from that section
 
 ![Results from Core Demographics Report](report-guide-images/core-demographics/Figure2.png)
+
 _Figure 2. Results from Core Demographics Report_
 
 ### 2. **Adults and Children by Gender and Average Age**
 There are two tables that count the number of individuals and average age by gender. The first table includes Adults over the age of 18; the second table includes Children under the age of 18. Individuals may be counted in multiple gender categories, but the All category includes an unduplicated count for each table. 
 
 ![Children by Gender and Average Age](report-guide-images/core-demographics/Figure3.png)
+
 _Figure 3. Children by Gender and Average Age_
 
 ### 3. **Age Breakdowns**
 The Age Breakdowns table includes a count and percentage for each age range. Age is determined by the age of the individual at entry or the start of the report range, whichever is greater. The age ranges under 24 vary to accommodate specific age requirements for youth projects. 
 
 ![Age Breakdowns](report-guide-images/core-demographics/Figure4.png)
+
 _Figure 4. Age Breakdowns_
 
 ### 4. **Gender Breakdowns**
 The Gender Breakdowns table includes a count and percentage for each gender. Individuals may be counted in multiple gender categories. This section includes an expanded view of gender breakdowns by Age Range. 
 
 ![Expanded View of Gender Breakdowns](report-guide-images/core-demographics/Figure5.png)
+
 _Figure 5. Expanded View of Gender Breakdowns_
 
 ### 5. **Race and Ethnicity Breakdowns**
 Race and Ethnicity Breakdowns are included in two different tables. Each table includes the count and percentage by race or ethnicity. Individuals that have multiple race selections are captured under Multi-racial. 
 
 ![Race Breakdowns](report-guide-images/core-demographics/Figure6.png)
+
 _Figure 6. Race Breakdowns_
 
 ### 6. **Indefinite and Impairing Disabilities**
@@ -56,30 +62,35 @@ The Indefinite and Impairing Disabilities table includes a breakdown of disabili
 A summary of total persons with a disability, identified as indefinite and impairing, is captured in the At Least One Disability row of the table.
 
 ![Indefinite and Impairing Disabilities](report-guide-images/core-demographics/Figure7.png)
+
 _Figure 7. Indefinite and Impairing Disabilities_
 
 ### 7. **Relationship Breakdowns**
 The Relationship Breakdowns table includes a count and percentage for each relationship to the head of household. 
 
 ![Relationship Breakdowns](report-guide-images/core-demographics/Figure8.png)
+
 _Figure 8. Relationship Breakdowns_
 
 ### 8. **DV Victim/Survivor**
 The DV Victim/Survivor table includes a count and percentage of domestic violence victims and survivors. The second table includes the time from which the most recent incident occurred. The percentages in this table are based on the total number of persons identified as a victim or survivor. 
 
 ![DV Victim/Survivor](report-guide-images/core-demographics/Figure9.png)
+
 _Figure 9. DV Victim/Survivor_
 
 ### 9. **Number of Times and Number of Months on the Streets, ES, or SH in the Past 3 Years**
 There are two tables that include the homeless history by the number of time and number of months on the streets, ES, or SH in the past 3 years. Both tables include the count and percentage of each breakdown. The results in this table come from the most recent enrollment within the date range for each client.  
 
 ![Number of Times on the Streets, ES or SH in the Past 3 Years](report-guide-images/core-demographics/Figure10.png)
+
 _Figure 10. Number of Times on the Streets, ES or SH in the Past 3 Years_
 
 ### 10. **Prior Living Situation**
 The Prior Living Situation table includes a breakdown of prior living situations by count and percentage. The results in this table come from the most recent enrollment within the date range for each client.  
 
 ![Prior Living Situation](report-guide-images/core-demographics/Figure11.png)
+
 _Figure 11. Prior Living Situation_
 
 ### 11. **Household Types**
