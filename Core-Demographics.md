@@ -61,14 +61,12 @@ The Indefinite and Impairing Disabilities table includes a breakdown of disabili
 A summary of total persons with a disability, identified as indefinite and impairing, is captured in the At Least One Disability row of the table.
 
 ![Indefinite and Impairing Disabilities](report-guide-images/core-demographics/Figure7.png)
-
 _Figure 7. Indefinite and Impairing Disabilities_
 
 ### 7. **Relationship Breakdowns**
 The Relationship Breakdowns table includes a count and percentage for each relationship to the head of household. 
 
 ![Relationship Breakdowns](report-guide-images/core-demographics/Figure8.png)
-
 _Figure 8. Relationship Breakdowns_
 
 ### 8. **DV Victim/Survivor**
