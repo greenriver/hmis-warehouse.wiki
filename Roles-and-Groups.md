@@ -32,7 +32,7 @@ Users are assigned to Groups from the Groups tab on the Admin Dashboard. It is r
 
 ### **Group Configuration**
 
-Group configurations determine** what a user can see **in the warehouse. Examples of groups:
+Group configurations determine **what a user can see** in the warehouse. Examples of groups:
 
 
 * **Warehouse Administrator** - All Data Sources
@@ -50,7 +50,7 @@ Default and custom user roles are available in Open Path for both the Warehouse 
 
 ### **Warehouse Default Roles and Groups**
 
-**Warehouse Access Administrator - ** An individual that manages the permissions/access to the warehouse, site configurations and data sources. Warehouse Access Administrators are not able to see client-level data.
+**Warehouse Access Administrator** - An individual that manages the permissions/access to the warehouse, site configurations and data sources. Warehouse Access Administrators are not able to see client-level data.
 
 
 
@@ -59,7 +59,7 @@ Default and custom user roles are available in Open Path for both the Warehouse 
 * Groups
     * Warehouse Administrator
 
-**Warehouse Data Administrator -** An individual that has full access to view and report on all data in the warehouse. Warehouse Administrators may be from a state-agency or entity responsible for the implementation of the Warehouse. They may also create and manage cohorts applicable for system-wide use.
+**Warehouse Data Administrator** - An individual that has full access to view and report on all data in the warehouse. Warehouse Administrators may be from a state-agency or entity responsible for the implementation of the Warehouse. They may also create and manage cohorts applicable for system-wide use.
 
 
 
