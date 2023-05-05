@@ -22,11 +22,9 @@ To add a new role follow these steps:
 
 ---
 
-
 ### **Adding New Roles in CAS**
 
 New roles can be added to CAS to include a specific set of permissions. Only users with** Can edit roles **access will be able to add a new role to CAS. Permissions can be filtered by using the search bar at the top of the permission table.
-
 
 
 1. Navigate to the **Roles** tab on the **Admin Dashboard**.

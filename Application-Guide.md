@@ -16,3 +16,4 @@ Please contact Green River if you have any questions regarding the contents of t
 * User Access
   * [Roles and Groups](Roles-and-Groups)
   * [Role Setup](Role-Setup)
+  * [Group Setup](Group-Setup)
