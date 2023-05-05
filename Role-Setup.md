@@ -20,7 +20,7 @@ To add a new role follow these steps:
 5. The checkmarks change from orange to green after the changes are saved.
 ![Permissions Saved](images/role-setup/image4.png "Saved Permissions")
 
-###
+---
 
 
 ### **Adding New Roles in CAS**

@@ -237,11 +237,9 @@ Add Funding Sources, Inventory, or Project CoC:
 3. Update applicable fields.
 4. Click add.
 
-
 ### **Deleting a Project**
 
 Projects and the associated enrollment data can be removed from the warehouse.
-
 
 
 1. Navigate to the **Project** within the **Data Source**.
