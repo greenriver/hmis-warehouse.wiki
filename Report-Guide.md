@@ -1,6 +1,6 @@
 **Please Note: This is a work in progress**
 
-The Green River Warehouse Report Guide highlights popular reports available in the Open Path Warehouse and serves as a comprehensive overview of each report’s description, universe, and results. Updates to this guide are made regularly to align with updates made to the reports themselves.
+The Open Path HMIS Warehouse Report Guide highlights popular reports available in the Open Path Warehouse and serves as a comprehensive overview of each report’s description, universe, and results. Updates to this guide are made regularly to align with updates made to the reports themselves.
 
 Images displayed in this document are examples from our staging site and do not include real client or project information.
 
