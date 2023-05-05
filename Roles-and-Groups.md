@@ -3,7 +3,7 @@
 Each role is associated with a set of permissions that allow specific visibility and functionality within Open Path. Roles are additive and a user can have as many roles as necessary to provide the access required to accomplish their jobs. Permissions are added by Green River upon requests from clients and as-needed in conjunction with new features. When two permissions, with conflicting visibility/functionality are added to the same role, the _less restrictive_ permission takes precedence.
 
 
-### **Role Configuration **
+### **Role Configuration**
 
 Role configurations determine **what a user can do** in the warehouse. Examples of roles:
 
