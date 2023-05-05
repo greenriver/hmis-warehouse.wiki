@@ -2,4 +2,4 @@
 
 The Open Path HMIS Warehouse Frequently Asked Questions section highlights items for which Green River receives support requests on a regular basis.
 
-* [Data Sources FAQ](Frequently-Asked-Questions/Data-Sources-FAQ)
+* [Data Sources FAQ](FAQ-Data-Sources)

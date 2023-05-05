@@ -2,3 +2,4 @@ Welcome to the documentation section of the Open Path HMIS Warehouse.  **Please 
 
 * [Report Guide](Report-Guide)
 * [Application Guide](Application-Guide)
+* [Frequently Asked Questions](Frequently-Asked-Questions)
