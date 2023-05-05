@@ -6,7 +6,7 @@ If your account becomes locked because of repeated sign-in failures or lengthy i
 
 If multiple emails are received to reset your password, be sure to use the most recent one. Using an old link to reset a password will also cause an error and prevent you from logging in.
 
-![Password change error](images/image1.png "Example of Error when an expired link is used to reset a password")
+![Password change error](images/faq/user-accounts/image1.png "Example of Error when an expired link is used to reset a password")
 _Example of Error when an expired link is used to reset a password_
 
 
