@@ -19,7 +19,7 @@ _Figure 1. Universe Selection_
 1. After selecting your Universe of client records, a series of charts and reports are generated on the right-hand side of the screen.
     1. The default Universe selection is “Only Homeless,” defined by Project Types classified as Homeless by HUD (Emergency Shelter, Safe Haven, Street Outreach, Transitional Housing).
 
-![alt_text](report-guide-images/client-performance/figure-30.png "Figure 2. Screenshot of the Client Performance report")
+![alt_text](report-guide-images/client-performance/figure-2.png "Figure 2. Screenshot of the Client Performance report")
 _Figure 2. Screenshot of the Client Performance report where the “Universe” selector is on the left-hand side. You can edit the universe by clicking on the “Edit” button, or by clicking on each section (e.g. “General,” “CoC & Funding,” etc.)._
 
 1. The report displays the total unique client count by _Actively Enrolled, Entering_, and _Exiting _at the top.
