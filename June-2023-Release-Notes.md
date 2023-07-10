@@ -45,4 +45,27 @@
 * _**Cohort Details**_: Exposed Required Permission and SQL Query on Edit screen.
 * _**Columns**_: Added a new column “Transfer V3 Assessment Date” which is the date a client received a Transfer assessment 
 * _**Add Clients**_: Fixed issue causing slow response when adding clients active within a date range. 
-* _**Client Dashboard**_: Updated the list of cohorts on a client profile to include cohorts where the client is inactive. The display now includes Active and Recent Homeless Activity columns. 
+* _**Client Dashboard**_: Updated the list of cohorts on a client profile to include cohorts where the client is inactive. The display now includes Active and Recent Homeless Activity columns.
+
+### Demographic Summary Report 
+A new report that includes summary data for client demographics with general outcome and recidivism. Results include:
+* Adults Gender
+* Children Gender
+* Age Breakdowns
+* Gender Breakdowns
+* Gender Age Breakdowns
+* Race Breakdowns
+* Household Types
+* Chronic at Entry
+* High Acuity
+* Unsheltered and Active in Street Outreach
+* Newly Entering Homelessness
+* Outcomes
+
+### HMIS Data Quality Tool Updates
+* Universe Selection: Fixed limited visibility of CoC selection on picker.
+* Results: Removed closed projects from the report that have no open enrollments and no open inventory.
+* Download: Added PDF and XLSX download option.
+
+Bug Fixes, Minor Updates, and Client-Specific Changes
+* Added warehouse installation for North Carolina Homeless Management Information System Governance Committee. 
