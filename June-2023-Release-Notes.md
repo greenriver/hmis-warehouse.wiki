@@ -23,7 +23,7 @@
   * _**Alignment with CoC/HUD**_: Added 6 points from Type of Housing. 
 
 ### CAS Updates
-* _**HAT Report**_: Fixed auto-population of question A6.
+* _**HAT Assessment**_: Fixed auto-population of question A6.
 * _**Chronic Status**_: Allow option for client's chronic status to be determined from start of CE enrollment. 
 * _**Site Configuration**_: Added Site Configuration “Date after which a self-report certification is required”, which only displays if Boston Pathways is selected under “Which method should be used to set CAS values”. Any date after the selected date will trigger the requirement. If the set date has passed and no certification has been uploaded, additional days homeless are capped at 548. The lookback for certification is limited to one year from the current date.
 
