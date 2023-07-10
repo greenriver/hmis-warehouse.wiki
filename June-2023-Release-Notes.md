@@ -28,8 +28,8 @@
 * _**Site Configuration**_: Added Site Configuration “Date after which a self-report certification is required”, which only displays if Boston Pathways is selected under “Which method should be used to set CAS values”. Any date after the selected date will trigger the requirement. If the set date has passed and no certification has been uploaded, additional days homeless are capped at 548. The lookback for certification is limited to one year from the current date.
    
   <img width="292" alt="Picture1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/9252df9f-2f33-495b-9091-798658a00829">
-  _Image of new site configuration_
 
+  _Image of new site configuration_
 
 ### CoC Performance Measurement Dashboard Updates
 * _**Configurator**_:
@@ -48,10 +48,12 @@
 * _**Cohort Tab Header**_: Added number of clients next to each tab header (Active Clients, Housed, Ineligible, Inactive, Removed).
 
   <img width="292" alt="Picture1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/349ae04b-4c5a-4412-97ba-1a0a8f68744b">
+  
   _Image of updated cohort tabs_
 
 * _**Cohort Details**_: Exposed Required Permission and SQL Query on Edit screen.
   <img width="470" alt="Picture3" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/369ea196-8a3e-401a-83a6-2a0b809fca47">
+  
   _Image of Required Permission SQL Query Table_
 
 * _**Columns**_: Added a new column “Transfer V3 Assessment Date” which is the date a client received a Transfer assessment. 
@@ -59,6 +61,7 @@
 * _**Client Dashboard**_: Updated the list of cohorts on a client profile to include cohorts where the client is inactive. The display now includes Active and Recent Homeless Activity columns.
 
   <img width="298" alt="Picture4" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/160be3c2-9e1b-4b00-83ac-f8072aedef35">
+  
   _Image of Required Permission SQL Query Table_
 
 ### Demographic Summary Report 
