@@ -67,5 +67,5 @@ A new report that includes summary data for client demographics with general out
 * _**Results**_: Removed closed projects from the report that have no open enrollments and no open inventory.
 * _**Download**_: Added PDF and XLSX download option.
 
-Bug Fixes, Minor Updates, and Client-Specific Changes
+### Bug Fixes, Minor Updates, and Client-Specific Changes
 * Added warehouse installation for North Carolina Homeless Management Information System Governance Committee. 
