@@ -103,3 +103,8 @@ The Clients in Projects table includes a count of clients by project. Individual
 ![Clients by Projects](report-guide-images/core-demographics/Figure13.png)
 
 _Figure 13. Clients by Projects_
+
+## History
+**10/11/2020** Initially developed in conjunction with MCAH
+**11/2/2020** Added a filter option to include 
+## Calculations
