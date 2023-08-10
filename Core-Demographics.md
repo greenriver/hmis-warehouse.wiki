@@ -114,4 +114,4 @@ _Figure 13. Clients by Projects_
 * **10/2020** - Initially developed in conjunction with MCAH
 
 ## Calculation Notes
-Calculations in the Core Demographics report do not significantly differ from standard reporting practices.  As noted, some metrics use the most-recent enrollment only.
+* Calculations in the Core Demographics report do not significantly differ from standard reporting practices.  As noted, some metrics use the most-recent enrollment only.
