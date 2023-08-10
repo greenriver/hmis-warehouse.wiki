@@ -105,6 +105,13 @@ The Clients in Projects table includes a count of clients by project. Individual
 _Figure 13. Clients by Projects_
 
 ## History
-* **10/11/2020** Initially developed in conjunction with MCAH
-* **11/2/2020** Added a filter option to include 
+* **4/2022** Added the ability to filter by cohort inclusion
+* **3/2022** Added additional gender breakdowns
+* **12/2021** Adjusted Chronic calculation to use chronic at entry instead of Chronic at PIT
+* **9/2021** Updated gender calculations for the FY 2022 HUD HMIS changes
+* **11/2020** Added a filter option to expand the chosen universe to include clients with a Coordinated Entry enrollment indicating they were homeless prior to entry, even if Coordinated Entry isn't included in the chosen universe
+* **11/202** Added detail drill-downs for various metrics
+* **10/2020** Initially developed in conjunction with MCAH
+
 ## Calculations
+Calculations in the Core Demographics report do not significantly differ from standard reporting practices.  As noted, some metrics use the most-recent enrollment only.
