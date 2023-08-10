@@ -39,3 +39,13 @@ _Figure 2. Screenshot of the Client Performance report where the “Universe” 
 _Figure 3. A partial screenshot of the Client Performance report. To determine the total number of unique clients entering enrollments, you should look at the number in the top right (2,528). You should not add up the disaggregated counts (e.g. Adult only Households, Adult and Child Households, etc.) because Household Type data are collected in HMIS per project enrollment, and a client may have multiple enrollments during the reporting date range._
 
 * In all cases, if data is limited in the universe selection (e.g. to Veterans only or Females only), the other section categories are not displayed (see Figure 4 for an example).
+
+## Revision History ##
+* **8/2022** Added ability to filter by Cohort inclusion 
+* **6/2021** Added Length of Time Homeless disaggregation
+* **8/2020** Added filters for prior living situation and exit destination
+* **5/2020** - Initially developed as part of an RFP response
+
+## Calculation Notes ## 
+* Calculations generally follow accepted HUD HMIS calculations, but clients may appear in multiple disaggregation categories.  
+* When looking for clients who are entering the universe a configurable 2-year look back is used to determine if the client has been seen before.
