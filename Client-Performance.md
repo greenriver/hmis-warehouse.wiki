@@ -44,7 +44,7 @@ _Figure 3. A partial screenshot of the Client Performance report. To determine t
 * **8/2022** Added ability to filter by Cohort inclusion 
 * **6/2021** Added Length of Time Homeless disaggregation
 * **8/2020** Added filters for prior living situation and exit destination
-* **5/2020** - Initially developed as part of an RFP response
+* **5/2020** Initially developed as part of an RFP response
 
 ## Calculation Notes ## 
 * Calculations generally follow accepted HUD HMIS calculations, but clients may appear in multiple disaggregation categories.  
