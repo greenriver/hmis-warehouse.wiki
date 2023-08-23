@@ -145,11 +145,11 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
 ## Revision History
 - **6/2023**
   - **Configurator**:
-    - **Active Checkmark** - Added function to mark a set of goals as active. Only one goal is Active per CoC. Others will default to inactive.
-    - **Label** - Added a field to include a label to a set of goals at a CoC. If a label is not added, it will default to the CoC name.
+    - **_Active Checkmark_** - Added function to mark a set of goals as active. Only one goal is Active per CoC. Others will default to inactive.
+    - **_Label_** - Added a field to include a label to a set of goals at a CoC. If a label is not added, it will default to the CoC name.
     - New report runs will keep goals that were active at the time of the run.
-  - **Brief - Length of Time Homeless**: Separated goals for the Length of Time Homeless measures ES, SH, and TH and Length of Time Homeless in ES, SH, TH, and PH.
-  - **Non-Recurring - Destination**: Separated goals for each Destination breakdown SO; ES, SH, TH, RRH, PH; and RRH or PH.
-  - **Non-Recurring - Return to Homelessness**:
+  - **_Brief - Length of Time Homeless_**: Separated goals for the Length of Time Homeless measures ES, SH, and TH and Length of Time Homeless in ES, SH, TH, and PH.
+  - **_Non-Recurring - Destination_**: Separated goals for each Destination breakdown SO; ES, SH, TH, RRH, PH; and RRH or PH.
+  - **_Non-Recurring - Return to Homelessness_**:
      - Added 12 Month Return to Homelessness.
      - Separated goals for the 12 Month return to homelessness.
