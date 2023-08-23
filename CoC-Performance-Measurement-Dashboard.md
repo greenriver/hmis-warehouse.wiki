@@ -143,6 +143,9 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
     _Figure 15. Number of Clients with Increased Income_
 
 ## Revision History
+- **7/2023**
+  - _**Filter**_
+    - _**Comparison Pattern**_ - Added a new filter to review results by Prior Period or Prior Fiscal Year. Prior Period includes the same timeframe for the year prior. Prior Federal Fiscal Year includes the last Fiscal Year (10/1 to 9/30).
 - **6/2023**
   - **_Configurator_**:
     - **_Active Checkmark_** - Added function to mark a set of goals as active. Only one goal is Active per CoC. Others will default to inactive.
