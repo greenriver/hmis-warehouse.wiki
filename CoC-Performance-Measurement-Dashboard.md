@@ -144,7 +144,7 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
 
 ## Revision History
 - **6/2023**
-  - **Configurator**:
+  - **_Configurator_**:
     - **_Active Checkmark_** - Added function to mark a set of goals as active. Only one goal is Active per CoC. Others will default to inactive.
     - **_Label_** - Added a field to include a label to a set of goals at a CoC. If a label is not added, it will default to the CoC name.
     - New report runs will keep goals that were active at the time of the run.
