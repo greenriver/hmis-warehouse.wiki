@@ -33,10 +33,10 @@
 * _**Demographic Breakdown**_: Updated dropdown so that a selection updates both “Clients by” and “Average Days by” results. 
 
 ### CAS Updates 
-* _**DEHV Navigation Route (Match Route 8)**_
+* _**EHV Navigation Route (Match Route 8)**_
   * Reordered step 4 and 5.
   * Removed decline and cancel/park reasons.
-* _**DEHV Case Management Route (Match Route 9)**_
+* _**EHV Case Management Route (Match Route 9)**_
   * Removed decline and cancel/park reasons.
 
 ### Bug Fixes, Minor Updates, and Client-Specific Changes
