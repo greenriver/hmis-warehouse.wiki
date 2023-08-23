@@ -1,0 +1,8 @@
+## Description
+
+## Revision History
+* **6/2023** 
+  * **_**Universe Selection**_**: Fixed limited visibility of CoC selection on picker.
+  * _**Results**_: Removed closed projects from the report that have no open enrollments and no open inventory.
+  * _**Download**_: Added PDF and XLSX download option
+## Calculation Notes
