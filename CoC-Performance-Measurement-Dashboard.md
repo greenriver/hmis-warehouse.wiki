@@ -141,3 +141,15 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
 
     ![Number of Clients with Increased Income](report-guide-images/cocperformance/image15.png)
     _Figure 15. Number of Clients with Increased Income_
+
+## Revision History
+- **6/2023**
+  - **Configurator**:
+    - **Active Checkmark** - Added function to mark a set of goals as active. Only one goal is Active per CoC. Others will default to inactive.
+    - **Label** - Added a field to include a label to a set of goals at a CoC. If a label is not added, it will default to the CoC name.
+    - New report runs will keep goals that were active at the time of the run.
+  - **Brief - Length of Time Homeless**: Separated goals for the Length of Time Homeless measures ES, SH, and TH and Length of Time Homeless in ES, SH, TH, and PH.
+  - **Non-Recurring - Destination**: Separated goals for each Destination breakdown SO; ES, SH, TH, RRH, PH; and RRH or PH.
+  - **Non-Recurring - Return to Homelessness**:
+     - Added 12 Month Return to Homelessness.
+     - Separated goals for the 12 Month return to homelessness.
