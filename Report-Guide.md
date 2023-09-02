@@ -31,4 +31,4 @@ Please contact Green River if you have any questions regarding the contents of t
 * Public
   * [Homeless Populations Report Generator](Homeless-Populations-Report-Generator)
   * [Number Homeless Report Generator](Number-Homeless-Report-Generator)
-  * [Number Housed Report Generator](Number-Housed-Report)
+  * [Number Housed Report Generator](Number-Housed-Report-Generator)
