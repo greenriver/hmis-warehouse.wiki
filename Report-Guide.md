@@ -27,3 +27,5 @@ Please contact Green River if you have any questions regarding the contents of t
   * [CoC Performance Measurement Dashboard](CoC-Performance-Measurement-Dashboard)
 * Population Overview
   * [Client Performance](Client-Performance)
+* Public
+  * [Homeless Populations Report Generator](Homeless-Populations-Report-Generator)
