@@ -1,4 +1,5 @@
 ## Description
+Differences between the client's self-reported date homelessness started (DateToStreetESSH) and the enrollment entry date.
 
 ## Revision History
 * **7/2023** 
