@@ -23,6 +23,7 @@ Please contact Green River if you have any questions regarding the contents of t
   * [Demographic Summary Report](Demographic-Summary-Report)
   * [First Time Homeless](First-Time-Homeless)
   * [HUD Chronic](HUD-Chronic)
+  * [Potentially Chronic Clients](Potentially-Chronic-Clients)
   * [System Performance Measures by Sub-Population](System-Performance-Measures-by-Sub-Population)
 * Performance
   * [CoC Performance Measurement Dashboard](CoC-Performance-Measurement-Dashboard)
