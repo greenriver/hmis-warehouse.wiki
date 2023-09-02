@@ -1,4 +1,5 @@
 ## Description
+A tool to track data quality across HMIS data used in HUD reports.
 
 ## Revision History
 * **7/2023** 
