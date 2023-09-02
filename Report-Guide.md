@@ -30,3 +30,4 @@ Please contact Green River if you have any questions regarding the contents of t
   * [Client Performance](Client-Performance)
 * Public
   * [Homeless Populations Report Generator](Homeless-Populations-Report-Generator)
+  * [Number Homeless Report Generator](Number-Homeless-Report-Generator)
