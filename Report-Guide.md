@@ -34,3 +34,4 @@ Please contact Green River if you have any questions regarding the contents of t
   * [Number Housed Report Generator](Number-Housed-Report-Generator)
   * [Percent Homeless Comparison Report Generator](Percent-Homeless-Comparison-Report-Generator)
   * [Point in Time by Month Report Generator](Point-in-Time-by-Month-Report-Generator)
+  * [Point in Time Report Generator](Point-in-Time-Report-Generator)
