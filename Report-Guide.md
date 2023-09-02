@@ -32,3 +32,4 @@ Please contact Green River if you have any questions regarding the contents of t
   * [Homeless Populations Report Generator](Homeless-Populations-Report-Generator)
   * [Number Homeless Report Generator](Number-Homeless-Report-Generator)
   * [Number Housed Report Generator](Number-Housed-Report-Generator)
+  * [Percent Homeless Comparison Report Generator](Percent-Homeless-Comparison-Report-Generator)
