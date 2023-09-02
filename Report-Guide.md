@@ -13,7 +13,7 @@ Please contact Green River if you have any questions regarding the contents of t
 ## Table of Contents
 * Data Quality
   * [Date Homelessness Started](Date-Homelessness-Started)
-  * [HMIS Data Quality Tool)[HMIS-Data-Quality-Tool)
+  * [HMIS Data Quality Tool](HMIS-Data-Quality-Tool)
   * [Project Data Quality Report](Project-Data-Quality-Report)
   * [Project Pass/Fail](Project-Pass-Fail)
 * Health
