@@ -19,6 +19,7 @@ Please contact Green River if you have any questions regarding the contents of t
 * Health
   * [Eligibility Determination and ACO Status Changes (270 and 271)](Eligibility-Determination-and-ACO-Status-Changes-(270-and-271))
 * Operational
+  * [Client Activity Report](Client-Activity-Report)
   * [Client Documents Report](Client-Documents-Report)
   * [Core Demographics](Core-Demographics)
   * [Demographic Summary Report](Demographic-Summary-Report)
