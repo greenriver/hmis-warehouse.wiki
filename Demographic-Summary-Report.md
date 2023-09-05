@@ -69,3 +69,13 @@ The report can be downloaded as a PDF or Excel file.
 * High Acuity is the count of clients and households that do not meet the chronic definition, but have two or more indefinite and impairing disabling conditions. 
 * Unsheltered and Active in Street Outreach is the count of clients and households that are enrolled in Street Outreach and have had at least one current living situation collected during the reporting period.
 * Newly Entering Homelessness is the count of clients and households that had no homeless activity in the selected Homeless History Lookback (ex. two years prior) prior to the report start and had an entry into the chosen universe during the report range.
+
+## FAQs
+1. **What is the difference between Child-Only and Youth-Only Households?**
+   * Child Only captures households under the age of 18. 
+   * Youth Only captures households between ages 18-24. 
+2. **What types of responses fall into the "Other" Exit Destination category?**
+   * The HUD Data Standards are used to define what responses fall into each category. Refer to the Standards for a complete list.
+3. **Is there is any duplication between the Chronic category and the High Acuity category?**
+   * The High Acuity category only captures non-Chronic individuals, so there should be no duplication. 
+
