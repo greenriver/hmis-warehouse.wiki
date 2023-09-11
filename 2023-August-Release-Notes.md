@@ -51,10 +51,11 @@ Redesigned the Service History Calendar:
 * _**Filter**_ - Added filter by Project Type, Project and Contact Type
 * _**Service History Key and Icons**_- Added key and icons to include Bed Night, Current Living Situation, Extrapolated, Custom, Service, Move-in Date, and CE Event.
 * _**View**_ - Updated calendar to month view with the default view set to the month with the most recent service. 
-*_ **Navigation**_ - Added option to navigate between months, first interaction, and to today’s date. 
+* _**Navigation**_ - Added option to navigate between months, first interaction, and to today’s date. 
 * _**Service Details**_ - Added tooltip to services on the calendar that includes details such as project name, entry date, exit date, current living situation number and date, etc. 
 
 <img width="470" alt="Picture1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/35bbe406-51d6-4414-a56e-a1f37fa41d70">
+
 _Example of updated Service History Calendar_
 
 
