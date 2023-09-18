@@ -62,6 +62,7 @@ _Figure 2. Example of Outcomes_
 The report can be downloaded as a PDF or Excel file.
 
 ## Revision History
+* **8/2023** - _**Universe Selection**_- Added a toggle to the Universe Selection called **Mask Small Populations**.
 * **6/2023** - Initially developed in conjunction with MA EOHLC.
 
 ## Calculation Notes
