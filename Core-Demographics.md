@@ -105,6 +105,9 @@ The Clients in Projects table includes a count of clients by project. Individual
 _Figure 13. Clients by Projects_
 
 ## Revision History
+* **8/2023**
+  * _**Download**_- Added Personal ID to Client Download.
+  * _**Disability**_ - Added client details to the disability table. 
 * **4/2022** - Added the ability to filter by cohort inclusion
 * **3/2022** - Added additional gender breakdowns
 * **12/2021** - Adjusted Chronic calculation to use chronic at entry instead of Chronic at PIT
