@@ -1,6 +1,6 @@
 Welcome to the documentation section of the Open Path HMIS Warehouse.  **Please Note: This is a work in progress** but we'll be adding documentation here on how to use the HMIS Warehouse.
 
 * [Report Guide](Report-Guide)
-* [Release Notes](Release-Notes)
+* [Release Notes](Open-Path-HMIS-Warehouse-and-CAS-Release-Notes)
 * [Application Guide](Application-Guide)
 * [Frequently Asked Questions](Frequently-Asked-Questions)
