@@ -2,7 +2,9 @@ Reports using the Additive Universe Selection use two sets of filters to run a r
 * **Date** - This may include a Start Date, End Date, and Comparison Period. 
 * **CoC Code(s)** - Limits results to specific CoC(s). The CoC filter may be hidden if the warehouse does not operate across CoCs.
 
+<img width="468" alt="1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/f3bdbb29-b4fe-43f9-9e30-3b2a6615f533">
 _Example of CoC on Additive Universe Selection_
+
 
 The second filterset is the **Projects to Include** which is limited by the CoC selection. This prevents projects from outside the CoC from being selected. The selection of Projects to Include are additive, meaning that if a single project and project type is selected, the report will run for all projects in the project type and the chosen project. The Projects to Include are filtered by:
 * Projects
@@ -15,9 +17,11 @@ The available projects, project types, and project groups may be limited by the 
 
 Based on the filter selections a list of Projects Included is displayed next to the Projects to Include filters. 
 
-
+<img width="468" alt="2" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/31b59f2f-8e97-4131-9be9-6d2b24b93ff9">
 _Example of Projects to Include on Additive Universe Selection _
 
 Some reports with the Additive Universe Selection can be further limited by Funding Source or Household. Selecting a limit such as Funding Source will also determine which Projects or clients are Included. 
+
+<img width="468" alt="3" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/40b37c5a-4266-47b5-8ed3-114ef12363cd">
 
 _Example of Limits on Additive Universe Selection_
