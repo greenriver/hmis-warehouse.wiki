@@ -2,20 +2,7 @@
 The Core Demographics Report provides a detailed breakdown of basic demographic and homeless information. The report can be run by specific projects, households, and demographics. 
 
 ## Universe
-The report runs with default prompts when first accessing the data. The universe can be updated by clicking the **Edit** button in the **Select Universe** menu on the right.  
-* **General**
-  * **Project Type** - Defaults to Only Homeless Projects: ES, SO, SH and TH. The list of project types can be updated by selecting Custom and adding/removing project types. 
-  * **Including CE Homeless at Entry?** - Including Coordinated Entry enrollments where the prior living situation is homeless (16, 1, and 18) will include these clients even if they do not have an enrollment in one of the chosen project types.
-  * **Including CE Current Living Situation Homeless** - Including Coordinated Entry enrollments where the client has at least two homeless current living situations (16, 1, and 18) within the report range. These clients will be included even if they do not have an enrollment in one of the chosen project types.
-  * **Require Service** - If checked, a client must have at least one service or contact during the chosen date range. If unchecked, an overlapping enrollment will suffice. The default selection of Require Service can be configured on the Admin Dashboard> Site config.
-  * **Reporting Period** - Defaults to a one year period, but can be adjusted to a specific time frame less than a year long.
-  * **Comparison Period** - Defaults to **None** but can be adjusted to include the **Same period**, **prior year** and **Prior Period**.  The **Same period, prior year** includes the same report range going back a year. The **Prior Period** takes the same range from the report and moves it back so the comparison period ends the day before the reporting period starts. 
-  * **Projects & Funding** - Funding Sources, Data Sources, Organizations, Projects, and Project Groups.  
-  * **Household**- Household Type and Only Head of Household.
-  * **Demographics** - Sub-Population, Races, Ethnicities, Age Ranges, Genders, Veteran Statuses, Times Homeless in Last Three Years, Disability Type, Indefinite and Impairing, DV Status, and Chronically Homeless.
-
-  ![Universal Selection](report-guide-images/core-demographics/Figure1.png)
-  _Figure 1. Universe Selection_
+The Core Demographics report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection). 
 
 ## Results
 ### 1. **Viewing Reports**
