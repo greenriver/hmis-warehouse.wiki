@@ -48,7 +48,8 @@ _Example of Clients Newly Homeless and Re-Entering Homelessness_
 
 _Example of Clients Housed by Month_
 
-5. Download
+**5. Download**
+
 There are two download options available at the bottom of the report:
 * Supporting Data - Downloads an Excel spreadsheet with clients captured in the report. 
 * Report as PDF - Downloads the report as a PDF. 
