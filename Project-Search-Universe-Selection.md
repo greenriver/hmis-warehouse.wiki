@@ -1,7 +1,7 @@
 The Project Search Universe Selection is a two-step process. The first step is to search for the project(s). The second step is to choose projects or project groups and queue the report
 
 **1. Project Search**
-Narrow down the set of projects used to run the report by Data Sources, Organizations, Projects, Project Groups, and Project Types. Click Find Projects.
+Narrow down the set of projects used to run the report by Data Sources, Organizations, Projects, Project Groups, and Project Types. Click **Find Projects**.
 
 <img width="635" alt="1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/66820d7c-9074-4965-8f23-b15403ae59de">
 
