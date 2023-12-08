@@ -99,4 +99,4 @@ Organization contacts will receive an email for each project report generated wi
 Contacts will not have access to the client-level details of the report unless they are logged in with a user account with the correct permissions.
 
 Add the desired Start and End date for the report and click **Run Selected Reports**.
- _Figure 3. Example of Generate and Email Actions Selected for a Timeframe_
+_Figure 3. Example of Generate and Email Actions Selected for a Timeframe_
