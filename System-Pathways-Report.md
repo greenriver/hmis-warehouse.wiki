@@ -5,7 +5,7 @@ The System Pathways Report includes the pathways of clients served by a homeless
 * The average days clients are enrolled in a project. 
 
 ## Universe
-The System Pathways Report uses the Additive Universe Selection. 
+The System Pathways Report uses the [Additive Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Additive-Universe-Selection). 
 
 ## Results
 **1. Live-Filter**
