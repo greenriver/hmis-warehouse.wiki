@@ -13,10 +13,10 @@ The Community of Origin report uses the [Live Universe Selection](https://github
 **1. Totals**
 
 The top of the report displays four counts:
-* **Enrolled** - Number of unique clients with an enrollment
-* **Enrolled with Community of Origin** - Number of unique clients with an enrollment and a Community of Origin
-* **Entering** - Number of unique clients with a start date during the reporting period
-* **Entering with Community of Origin** - Number of unique clients entering during the reporting period with a Community of Origin
+* **Enrolled** - Number of unique clients with an enrollment.
+* **Enrolled with Community of Origin** - Number of unique clients with an enrollment and a Community of Origin.
+* **Entering** - Number of unique clients with a start date during the reporting period.
+* **Entering with Community of Origin** - Number of unique clients entering during the reporting period with a Community of Origin.
 
 <img width="650" alt="1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/a8d2ed22-7334-4c93-9c04-540efecd6a8b">
 
