@@ -37,4 +37,6 @@ Prompts in the section limit results to selections that were made.
   * **DV Status** - Limits results to occurrences of DV in the chosen category that were reported during the chosen range, indicating they had occurred within the past year.
   * **Chronically Homeless** - Limits results to clients that were chronically homeless at entry as defined in the HUD HMIS Glossary.
 
+<img width="522" alt="1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/11be7d52-9be0-4a8d-8fd6-8cf9e4210d7d">
+
 _Example of Live Universe Selection_
