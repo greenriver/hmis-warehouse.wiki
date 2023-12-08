@@ -11,6 +11,8 @@ The System Pathways Report uses the [Additive Universe Selection](https://github
 **1. Live-Filter**
 Report results can be filtered by Race, Veteran Status, Household Type, Head of Household Only, and CE Involved. CE Involved limits the universe to clients who were enrolled in CE. 
 
+<img width="596" alt="1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/a578e7a7-7fb6-4211-aa0e-bb6ba389e10f">
+
 _Example of Live-Filter_
 
 **2. Sankey Chart**
@@ -22,13 +24,13 @@ The Sankey Chart displays clients with open homeless enrollments in the selected
 * PH - Rapid Rehousing (RRH)
 * PH - Permanent Supportive Housing (PSH), PH - Permanent Housing (PH), and PH - Other Permanent Housing (OPH)
 
-
+<img width="616" alt="2" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/a092ebb9-8335-46b6-af80-d62300b1d24c">
 
 _Example of Sankey Chart_
 
 Each pathway through the system displays the percentage of **Entering From** and **Exiting To**. Hovering over pathways also displays the percentages and client count for each pathway. Clicking on a specific pathway (e.g. SO to PH-PSH) opens a page with details of clients for that pathway. 
 
-
+<img width="134" alt="3" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/8db995b6-87fd-4808-ac90-c2d9a5020b92">
 
 _Example of Pathway Detail_
 
@@ -37,7 +39,7 @@ _Example of Pathway Detail_
 **3. Results Table**
 Pathway information is also displayed as tables below the Sankey Chart. The results are divided by project type and include the Clients, Average Days Pre-Move-In, and Average Days Post-Move-In. The tables include the Count and Percentage for clients Entering From and Exiting To.
 
-
+<img width="617" alt="4" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/62911645-dd7c-48ee-8a78-c832766b864f">
 
 _Example of Results Table_
 
@@ -48,15 +50,15 @@ Results can be further analyzed in the Client and Average Days charts. The chart
 
 The Demographic Breakdown dropdown can be used to filter the results on the associated bar chart and table. Breakdowns include: Race, Veteran Status, Disabling Condition, Household Chronic at Entry, and Participation in CE. The bar chart will only display results for categories where the client count is greater than one. 
 	
-
+<img width="412" alt="5" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/48173f32-6a42-4081-9e54-5aad160cbe35">
 
 _Example of Demographic Breakdown Chart_
 
-
+<img width="650" alt="6" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/ca4883f9-4307-4f27-9f9c-16b8d436a071">
 
 _Example of Demographic Breakdown Table_
 
-
+<img width="312" alt="7" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/5cd04583-5a1e-4bc0-95f9-5309e9a63e2c">
 
 _Example of Average Days Chart_
 
@@ -65,6 +67,7 @@ _Example of Average Days Chart_
 Client details are available by clicking the blue hyperlinks within the report. Details include: Personal IDs, First Name, Last Name, Race, Disabling Condition, Veteran Status, Stay Length, Days Before Move-In, Days to Return, Household Chronic at Entry, Participated in Coordinated Entry, and Coordinated Entry Assessment. 
 
 
+<img width="633" alt="8" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/b3ab8db3-5c05-487a-85e7-979011e0b7c2">
 
 _Example of Client Detail_
 
