@@ -1,11 +1,11 @@
 The Project Search Universe Selection is a two-step process. The first step is to search for the project(s). The second step is to choose projects or project groups and queue the report
 
-**1. Project Search **
+**1. Project Search**
 Narrow down the set of projects used to run the report by Data Sources, Organizations, Projects, Project Groups, and Project Types. Click Find Projects.
 
 _Figure 1. Example of “Project Data Quality” report where “Blue Mountain” is selected under “Data Sources”_
 
-**2. Choose Projects/Project Groups and Queue the Report **
+**2. Choose Projects/Project Groups and Queue the Report**
 Based on the Project Search, a list of Organizations and Projects will populate on the screen. Select the desired projects by clicking on the checkbox next to individual projects or by clicking the checkbox next to an organization. Selecting the checkbox next to the organization will select all projects at the organization.
 
 _Figure 2. Example of All projects Selected at an Organization_
