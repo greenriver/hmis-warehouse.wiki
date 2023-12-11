@@ -10,7 +10,15 @@ There are a few important considerations to keep in mind while running reports:
 
 Please contact Green River if you have any questions regarding the contents of this document or the reports available in Open Path.
 
-Universe Selection
+## Universe Selection
+The Universe Selection is a set of prompts that are configured by the user to run a report in the Warehouse. There are four commonly used versions of Universe Selection in the Warehouse, including Additive, Live, Simple, and Project Search. Note that additional filters may be visible on specific reports and are noted in individual report documentation. 
+
+* [Additive Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Additive-Universe-Selection)
+* [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection)
+* [Project Search Universe Selection ](https://github.com/greenriver/hmis-warehouse/wiki/Project-Search-Universe-Selection)
+* [Simple Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Simple-Universe-Selection)
+
+
 
 ## Table of Contents
 * Data Quality
@@ -32,6 +40,7 @@ Universe Selection
   * [System Performance Measures by Sub-Population](System-Performance-Measures-by-Sub-Population)
 * Performance
   * [CoC Performance Measurement Dashboard](CoC-Performance-Measurement-Dashboard)
+  * [Community of Origin](Community-of-Origin)
   * [Coordinated Entry Performance Report](Coordinated-Entry-Performance-Report)
   * [System Pathways Report](System-Pathways-Report)
 * Population Overview
