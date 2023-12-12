@@ -47,11 +47,11 @@ Documentation - Published information related to the Community of Origin Report 
 * _**Documentation**_ - Published information related to the System Pathways Report including Description, Universe, Results, Revision History, Calculation Notes, and FAQs. [Documentation is available here](https://github.com/greenriver/hmis-warehouse/wiki/System-Pathways-Report).
 
 ### Universe Selection
-* _**Documentation**_ - Published information related to the Universe Selection options for reports. [Documentation is available here](https://github.com/greenriver/hmis-warehouse/wiki/Universe-Selection).
+* _**Documentation**_ - Published information related to the Universe Selection options for reports. [Documentation is available here](https://github.com/greenriver/hmis-warehouse/wiki/Report-Guide).
 
 ### Bug Fixes, Minor Updates, and Client-Specific Changes
 * _**Boston Pathways/Transfer Assessment**_ - Added checkbox to certify self-reported days homeless. 
-* _**Cohorts **_
+* _**Cohorts**_
   * Fixed client search error on cohorts. 
   * Fixed issue causing the Excel Download to not populate correctly.  
 * _**Route 9 - PSH Voucher**_
