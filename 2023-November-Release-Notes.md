@@ -18,7 +18,7 @@ As noted in the September release notes, the warehouse has been updated with the
 ### Cohort
 * _**Cohort Columns**_ - Added description field for each column on the Edit Cohort Column Names page. Descriptions are visible on the Edit Visible Columns tab and as a tooltip on the column header in a cohort. 
 
-
+<img width="468" alt="Picture1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/9a6f2146-8c00-472e-88b0-06003f244546">
 
 _Example of Cohort Column Description_
 
