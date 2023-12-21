@@ -1,5 +1,8 @@
 ## Description
+Overview of RRH performance and data exploration.
 
+## Universe
+The Rapid Rehousing Dashboard uses the [Simple Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Simple-Universe-Selection).
 
 ## Revision History
 * **10/2023**
