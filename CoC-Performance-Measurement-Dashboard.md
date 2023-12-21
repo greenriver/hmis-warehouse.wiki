@@ -4,13 +4,7 @@ The CoC Performance Measurement Dashboard Report includes measures to track perf
 Goals are established for each measure of the report and can be adjusted per CoC. To update a goal, use the CoC Performance Measurement Goal Configurator found in Performance Reports. If a CoC does not have a goal configuration, the default option will be used. 
 
 ## Universe
-This report covers the full year prior to the selected **End date of period** and provides a comparison period a year prior to that full year. The report is intended to be run by a single CoC and the selection of projects to include are filtered by:  
-* Projects
-* Data Sources
-* Project Types
-* Project Groups
-
-Included projects are limited to those in the SPM (ES, SO, SH, TH, PH) and the selected CoC. Selections under **Projects to Include** are additive. If you choose a single project and a project type, the report will run for all projects in the project type and the chosen project. If you choose a data source and project type, the report will run for all projects in the chosen data source and chosen project type.
+The CoC Performance Measurement Dashboard uses the [Additive Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Additive-Universe-Selection).
 
 ## Results
 ### 1. **Viewing Reports**
