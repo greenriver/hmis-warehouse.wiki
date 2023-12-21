@@ -12,6 +12,12 @@ Prompts are categorized by section and include:
   * **Require Active Release of Information** - If checked, a client must have an active ROI to be included in the universe.
   * **Reporting Period** - Report periods are limited by the Maximum range for Live Reports included in the Admin Dashboard. 
   * **Comparison Period** - Includes results for the “Same Period, Prior Year,” “Prior Period,” and “Prior Federal Fiscal Year.” 
+  * **Mask Small Populations?**- Option to bucket results in order to mask small populations. Checkmarking this option removes client detail links from the results and download. Bucketing applied:
+    * 0- Stays 0
+    * 1 to 24 - Sets to 25
+    * 25 to 49 - Sets to 50
+    * 50 to 99 - Sets to 100
+    * 100+ - Rounds up to next multiple of 10 (ex. if 378 shows 380)
 
 
 * **Projects & Funding**
