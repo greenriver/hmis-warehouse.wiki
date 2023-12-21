@@ -1,5 +1,8 @@
 ## Description
+A tool to track performance and utilization of Coordinated Entry resources.
 
+## Universe
+The Coordinated Entry Performance Report uses the [Additive](https://github.com/greenriver/hmis-warehouse/wiki/Additive-Universe-Selection).
 
 ## Revision History
 * **10/2023**
