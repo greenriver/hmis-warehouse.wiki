@@ -7,16 +7,7 @@ Thresholds are established for each measure of this report and can be configured
 The thresholds will display at the top of the report. The name of the measure itself will display as green if the result passes and red if it fails.
 
 ## Universe
-
-This report can be run by:
-* Project Types
-* CoCs
-* Data Sources
-* Organizations
-* Projects
-* Project Groups 
-
-Results will display an overall summary of each measure; as well as a summary for each project selected based on the selected universe.
+The Project Pass Fail Report uses the [Simple Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Simple-Universe-Selection).
 
 ## Results
 
