@@ -2,7 +2,7 @@
 Differences between the client's self-reported date homelessness started (DateToStreetESSH) and the enrollment entry date.
 
 ## Universe
-The Date Homelessness Started report uses the [Simple Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Simple-Universe-Selection).
+The Date Homelessness Started Report uses the [Simple Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Simple-Universe-Selection).
 
 ## Revision History
 * **7/2023** 
