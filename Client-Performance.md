@@ -4,15 +4,7 @@ The Client Performance report allows you to examine the aggregated data within t
 
 ## Universe
 
-The report can be run by a variety prompts including:
-
-* **General** - Population by Project Type, Including CA homeless at entry?, Including CA Current Living Situation Homeless, Reporting Period, Comparison Period
-* **Projects & Funding** - Funding Sources, Data Sources, Organizations, Projects, Project Groups.
-* **Household** - Household Type, Only Heads of Household?
-* **Demographics** - Sub-Population, Races, Ethnicities, Age Ranges, Genders, Veteran Status, Time Homeless in the Last Three Years.
-
-![alt_text](report-guide-images/client-performance/figure-1.png "Figure 1. Universe Selection")
-_Figure 1. Universe Selection_
+The Client Performance Report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection).
 
 ## Results
 
