@@ -7,13 +7,7 @@ The Demographic Summary Report details client demographics, household types, chr
 Basic outcomes: Average length of stay, exit destination, and returns to homelessness. 
 
 ## Universe
-The report runs with default prompts when first accessing the data. The universe can be updated by clicking the **Edit** button in the **Select Universe** menu on the left. The **Reporting Period** and **Project Type** must be selected to populate results and can be further limited by additional universe selections. Clients are included in the report based on their enrollments in HMIS projects. 
-* **Mask Small Populations?**- Option to bucket results in order to mask small populations. Checkmarking this option removes client detail links from the results and download. Bucketing applied:
-  * **0**- Stays 0
-  * **1 to 24** -  Sets to 25 
-  * **25 to 49** - Sets to 50 
-  * **50 to 99** - Sets to 100 
-  * **100+** - Rounds up to next multiple of 10 (ex. if 378 shows 380)
+The Demographic Summary report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection).
 
 ## Results
 ### **1. Viewing Reports**
