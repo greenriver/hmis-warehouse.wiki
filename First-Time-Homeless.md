@@ -1,5 +1,10 @@
 ## Description
 Clients who first used residential services within a given date range.
+
+## Universe 
+The First Time Homeless Report uses the [Simple Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Simple-Universe-Selection).
+
+
 ## Revision History
 * **10/2020** - Limit drill-downs based on user access
 * **4/2020** - Added additional sub-population filters
