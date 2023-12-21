@@ -1,6 +1,8 @@
 ## Description
 Clients who meet the HUD definition of Chronically Homeless at a Point-in-Time as outlined in the HMIS Glossary.
 Calculated using self-report data from entry assessments.
+## Universe
+The HUD Chronic Report uses the [Simple Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Simple-Universe-Selection).
 ## Revision History
 * **11/2017** - Initially Developed
 ## Calculation Notes
