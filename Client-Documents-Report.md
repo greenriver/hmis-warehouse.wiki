@@ -5,7 +5,7 @@ This report can be used to track:
 * If a group of clients have or are missing documents that are current. 
 
 ## Universe
-The report runs when a document type is selected. The universe can be updated by clicking the **Edit** button in the **Select Universe** menu on the left. The **Reporting Period** and **Project Type** must be selected to populate results and can be further limited by additional universe selections. Clients are included in the report based on their enrollments in HMIS projects.  In addition to choosing the HMIS universe you can specify two sets of files or documents you would like to know more about: 
+The Client Documents Report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection). In addition to choosing the HMIS universe you can specify two sets of files or documents you would like to know more about: 
  * **Required Files** - Select the documents a client must have.
  * **Optional Files** - Select the documents a client should have. 
 
