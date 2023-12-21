@@ -1,6 +1,9 @@
 ## Description
 A tool to track data quality across HMIS data used in HUD reports.
 
+## Universe
+The HMIS Data Quality Tool Report uses the [Additive Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Additive-Universe-Selection).
+
 ## Revision History
 * **10/2023**
   * _**Filter**_ - Added filters for prior report runs to filter by who ran the report and date range. 
