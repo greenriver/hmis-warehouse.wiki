@@ -4,8 +4,7 @@ The Client Activity Report details a client’s recent interactions with project
 * A client’s recent activity. 
 
 ## Universe
-The report runs with default prompts when first accessing the data. The universe can be updated by clicking the **Edit** button in the **Select Universe** menu on the left. The **Report Date** and **Project Type** must be selected to populate results and can be further limited by additional universe selections. Clients are included in the report based on their enrollments in HMIS projects.
-* **Report Date** - The point-in-time used to determine HMIS activity. This differs from the standard date range filter. 
+The Core Demographics report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection). 
 
 ## Results
 ### **1. Viewing Reports**
