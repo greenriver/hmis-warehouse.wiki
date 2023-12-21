@@ -4,7 +4,7 @@ The Client Activity Report details a client’s recent interactions with project
 * A client’s recent activity. 
 
 ## Universe
-The Core Demographics report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection). 
+The Client Activity Report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection). 
 
 ## Results
 ### **1. Viewing Reports**
