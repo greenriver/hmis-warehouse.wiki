@@ -21,7 +21,7 @@ Public Embed - A new feature that allows you to embed the dashboard on a public 
 
 <img width="468" alt="Picture2" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/0e784380-75e2-4f47-acda-6f4fd4d54cff">
 
-_Example of Public Embed Links_ 
+_Example of public embed links_ 
 
 ### Bug Fixes, Minor Updates, and Client-Specific Changes
 * _**Core Demographics Report**_ - Fixed bug causing HoH selection in universe to deflate Adult and Child Household Count. 
