@@ -6,3 +6,4 @@
 - [September 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-September-Release-Notes)
 - [October 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-October-Release-Notes)
 - [November 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-November-Release-Notes)
+- [December 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-December-Release-Notes)
