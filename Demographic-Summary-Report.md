@@ -56,6 +56,22 @@ _Figure 2. Example of Outcomes_
 The report can be downloaded as a PDF or Excel file.
 
 ## Revision History
+* **1/2024** 
+  * _**High Acuity**_ 
+    * Added breakdown for 1 disability
+    * Added breakdown by Household Type
+    * Update High Acuity definition to include only clients with 2+ episodes of homelessness.
+  * _**Chronic at Entry**_ 
+    * Added breakdown by Household Type
+  * _**Unsheltered and Active in Street Outreach**_ 
+    * Added breakdown by Household Type
+  * _**CoC Breakdowns**_  
+    * Added breakdown by CoC as columns on each of the existing tables across the whole report. The breakdown by CoC is only be visible in the downloadable Excel version of the report. A CoC Code must be selected in the Universe Selection to display CoC breakdowns. 
+  * _**Download**_
+   * Update Excel and PDF download to align with new data fields.
+   * Add Client Count to Household Types in both Excel and PDF download.
+
+
 * **8/2023** - _**Universe Selection**_- Added a toggle to the Universe Selection called **Mask Small Populations**.
 * **6/2023** - Initially developed in conjunction with MA EOHLC.
 
