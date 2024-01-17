@@ -30,7 +30,7 @@ Household types are calculated by the count of Heads of Households in any enroll
 Count of clients and households that meet the HUD definition of chronically homeless at entry for their earliest enrollment in the chosen universe overlapping the reporting range. 
 
 ### **5. High Acuity**
-Count of clients and households that do not meet the chronic definition, but have two or more indefinite and impairing disabling conditions. 
+Count of clients and households that do not meet the chronic definition, but have two or more indefinite and impairing disabling conditions and have 2 or more episodes of homelessness (including the current episode) in the past 3 years.  
 
 ### **6. Unsheltered and Active in Street Outreach**
 Count of clients and households that are enrolled in Street Outreach and have had at least one current living situation collected during the reporting period.
@@ -77,7 +77,7 @@ The report can be downloaded as a PDF or Excel file.
 
 ## Calculation Notes
 * Household types are calculated by the count of Heads of Households in any enrollment overlapping the report range. Each HoH is only counted once per household type. 
-* High Acuity is the count of clients and households that do not meet the chronic definition, but have two or more indefinite and impairing disabling conditions and have 2+ episodes of homelessness (including the current episode) in the past 3 years. 
+* High Acuity is the count of clients and households that do not meet the chronic definition, but have two or more indefinite and impairing disabling conditions and have 2 or more episodes of homelessness (including the current episode) in the past 3 years. 
 * Unsheltered and Active in Street Outreach is the count of clients and households that are enrolled in Street Outreach and have had at least one current living situation collected during the reporting period.
 * Newly Entering Homelessness is the count of clients and households that had no homeless activity in the selected Homeless History Lookback (ex. two years prior) prior to the report start and had an entry into the chosen universe during the report range.
 
