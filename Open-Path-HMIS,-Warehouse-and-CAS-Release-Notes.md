@@ -5,4 +5,4 @@
 * [HMIS](https://github.com/greenriver/hmis-warehouse/wiki/HMIS-Release-Notes) 
 
 Prior Year Notes
-- [2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-Release-Notes)
+- [2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-Warehouse-and-CAS-Release-Notes)
