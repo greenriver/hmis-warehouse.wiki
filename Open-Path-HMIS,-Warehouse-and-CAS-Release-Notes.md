@@ -5,11 +5,4 @@
 - HMIS 
 
 Prior Year Notes
-- 2023
-- [June 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-June-Release-Notes)
-- [July 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-July-Release-Notes)
-- [August 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-August-Release-Notes)
-- [September 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-September-Release-Notes)
-- [October 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-October-Release-Notes)
-- [November 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-November-Release-Notes)
-- [December 2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-December-Release-Notes)
+- [2023](https://github.com/greenriver/hmis-warehouse/wiki/2023-Release-Notes)
