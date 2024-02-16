@@ -76,10 +76,10 @@ The report can be downloaded as a PDF or Excel file.
 * **6/2023** - Initially developed in conjunction with MA EOHLC.
 
 ## Calculation Notes
-* Household types are calculated by the count of Heads of Households in any enrollment overlapping the report range. Each HoH is only counted once per household type. 
-* High Acuity is the count of clients and households that do not meet the chronic definition, but have two or more indefinite and impairing disabling conditions and have 2 or more episodes of homelessness (including the current episode) in the past 3 years. 
-* Unsheltered and Active in Street Outreach is the count of clients and households that are enrolled in Street Outreach and have had at least one current living situation collected during the reporting period.
-* Newly Entering Homelessness is the count of clients and households that had no homeless activity in the selected Homeless History Lookback (ex. two years prior) prior to the report start and had an entry into the chosen universe during the report range.
+* **Household types** are calculated by the count of Heads of Households in any enrollment overlapping the report range. Each HoH is only counted once per household type. 
+* **High Acuity** is the count of clients and households that do not meet the chronic definition, but have two or more indefinite and impairing disabling conditions and have 2 or more episodes of homelessness (including the current episode) in the past 3 years. 
+* **Unsheltered and Active in Street Outreach** is the count of clients and households that are enrolled in Street Outreach and have had at least one current living situation collected during the reporting period.
+* **Newly Entering Homelessness** is the count of clients and households that had no homeless activity in the selected Homeless History Lookback (ex. two years prior) prior to the report start and had an entry into the chosen universe during the report range.
 
 ## FAQs
 1. **What is the difference between Child-Only and Youth-Only Households?**
