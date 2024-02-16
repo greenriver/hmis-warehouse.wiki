@@ -36,6 +36,7 @@ The Universe Selection is a set of prompts that are configured by the user to ru
   * [Potentially Chronic Clients](Potentially-Chronic-Clients)
   * [Rapid Rehousing Dashboard](Rapid-Rehousing-Dashboard)
   * [System Performance Measures by Sub-Population](System-Performance-Measures-by-Sub-Population)
+  * [Zip Code Report](Zip-Code-Report)
 ### Performance
   * [CoC Performance Measurement Dashboard](CoC-Performance-Measurement-Dashboard)
   * [Community of Origin](Community-of-Origin)
