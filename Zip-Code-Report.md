@@ -4,16 +4,16 @@ The Zip Code Report includes the count of clients and households by zip code. Th
 
 ## Universe
 The Zip Code Report uses the [Live Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Live-Universe-Selection).
-Results
 
-## Results Table 
+## Results
+### **1. Results Table** 
 Results are displayed as a table, detailing the count of clients and households by zip code. 
 
 <img width="468" alt="Picture1" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/b3358488-0768-407e-b1b8-62077a09b9c9">
 
 _Example of Results Table_
 
-## Download
+### **2. Download**
 The report can be downloaded as an Excel Document, by clicking on the Download button at the top of the report. 
 
 
