@@ -19,14 +19,14 @@ The Universe Selection is a set of prompts that are configured by the user to ru
 
 
 ## Table of Contents
-* Data Quality
+### Data Quality
   * [Date Homelessness Started](Date-Homelessness-Started)
   * [HMIS Data Quality Tool](HMIS-Data-Quality-Tool)
   * [Project Data Quality Report](Project-Data-Quality-Report)
   * [Project Pass/Fail](Project-Pass-Fail)
-* Health
+### Health
   * [Eligibility Determination and ACO Status Changes (270 and 271)](Eligibility-Determination-and-ACO-Status-Changes-(270-and-271))
-* Operational
+### Operational
   * [Client Activity Report](Client-Activity-Report)
   * [Client Documents Report](Client-Documents-Report)
   * [Core Demographics](Core-Demographics)
@@ -36,15 +36,15 @@ The Universe Selection is a set of prompts that are configured by the user to ru
   * [Potentially Chronic Clients](Potentially-Chronic-Clients)
   * [Rapid Rehousing Dashboard](Rapid-Rehousing-Dashboard)
   * [System Performance Measures by Sub-Population](System-Performance-Measures-by-Sub-Population)
-* Performance
+### Performance
   * [CoC Performance Measurement Dashboard](CoC-Performance-Measurement-Dashboard)
   * [Community of Origin](Community-of-Origin)
   * [Coordinated Entry Performance Report](Coordinated-Entry-Performance-Report)
   * [System Pathways Report](System-Pathways-Report)
 * [Population Dashboards](Population-Dashboards)
-* Population Overview
+### Population Overview
   * [Client Performance](Client-Performance)
-* Public
+### Public
   * [Homeless Populations Report Generator](Homeless-Populations-Report-Generator)
   * [Number Homeless Report Generator](Number-Homeless-Report-Generator)
   * [Number Housed Report Generator](Number-Housed-Report-Generator)
