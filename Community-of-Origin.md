@@ -42,6 +42,10 @@ This section includes a map and table of Percent of Clients by Zip Code. Percent
 The report can be downloaded as a PDF.
 
 ## Revision History 
+* **1/2024**
+  - _**Universe Selection**_
+    - **Reporting Period** - Expanded to be longer than one month. 
+
 * **11/2023** - Initially developed in conjunction with the City of Boston.
 
 ## Calculation Notes
