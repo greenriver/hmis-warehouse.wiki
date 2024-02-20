@@ -44,4 +44,4 @@ _**Documentation**_ - Published information related to the Zip Code Report inclu
   * Added Associated Enrollment and Data Source requirement.
 
 * _**Hashed CSV Export**_ - Fixed bug causing an error upon submission to the RHY Repository. 
-* HAT Assessment  - Updated HAT Assessment to include new questions (Tarrant).
+* _**HAT Assessment**_  - Updated HAT Assessment to include new questions (Tarrant).
