@@ -8,6 +8,7 @@ Ability to add and view alerts on a client record. Available via a permission in
 
 <img width="350" alt="Setting a client alert" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/5d1234a9-4585-4d29-8775-0ee14d4ecdc8">
 <img width="350" alt="Example of active client alert" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/bd07a4a1-2a12-4ad1-92ca-16b7de3767ec">
+
 _Example of client alert creation and alert on client record_
 
 ### Filter Audit Tables by Record Type
@@ -22,7 +23,8 @@ Ability to audit a user’s edit history in addition to their access history. Av
 ### Post-Exit Assessment for R20 Aftercare
 Ability to create a Post-Exit Assessment for an enrollment in order to collect HUD data element R20 Aftercare. Enabled for all RHY-funded projects except for Street Outreach. Contact Green River to turn this on for any additional projects.
 
-<img width="600" alt="Example of Post-Exit Assessment" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/aa44afe7-6c3e-4751-b67b-e13417a1566d">
+<img width="350" alt="Example of Post-Exit Assessment" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/aa44afe7-6c3e-4751-b67b-e13417a1566d">
+
 _Example of Post-Exit Assessment_
 
 ### Bug Fixes, Minor Updates, and Client-Specific Changes
