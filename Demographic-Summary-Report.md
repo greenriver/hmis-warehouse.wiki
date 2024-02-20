@@ -69,7 +69,7 @@ The report can be downloaded as a PDF or Excel file.
     * Added breakdown by CoC as columns on each of the existing tables across the whole report. The breakdown by CoC is only be visible in the downloadable Excel version of the report. A CoC Code must be selected in the Universe Selection to display CoC breakdowns. 
   * _**Download**_
      * Update Excel and PDF download to align with new data fields.
-     * Add Client Count to Household Types in both Excel and PDF download.
+     * Added Client Count to Household Types in both Excel and PDF download.
 
 
 * **8/2023** - _**Universe Selection**_- Added a toggle to the Universe Selection called **Mask Small Populations**.
