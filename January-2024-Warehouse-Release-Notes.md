@@ -35,7 +35,7 @@ A new report that includes the count of clients and households by zip code. The 
    * Count of unique clients with an open enrollment based on the Universe Selection.
    * Count of unique Heads of Household with an open enrollment based on the Universe Selection
 
-- _**Documentation**_ - Published information related to the Zip Code Report including Description, Universe, Results, Revision History, Calculation Notes, and FAQs. [Documentation is available here.](https://github.com/greenriver/hmis-warehouse/wiki/Zip-Code-Report)
+_**Documentation**_ - Published information related to the Zip Code Report including Description, Universe, Results, Revision History, Calculation Notes, and FAQs. [Documentation is available here.](https://github.com/greenriver/hmis-warehouse/wiki/Zip-Code-Report)
 
 ### Bug Fixes, Minor Updates, and Client-Specific Changes
 * _**CoC Performance Measurement Report**_ - Removed SPM button from published version of the report. 
