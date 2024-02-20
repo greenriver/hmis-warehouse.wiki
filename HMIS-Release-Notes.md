@@ -1,5 +1,3 @@
-# HMIS Release Notes
-
 ## January 2024
 
 ### Auto Exit
