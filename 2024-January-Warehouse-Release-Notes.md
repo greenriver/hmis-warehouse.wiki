@@ -18,9 +18,9 @@ The Warehouse has been updated with the FY 2024 HMIS changes. Please note, all r
   * Added breakdown for 1 disability.
   * Added breakdown by Household Type.
   * Updated High Acuity definition to include only clients with 2+ episodes of homelessness. The full definition of High Acuity is:
-   * The count of clients who did not meeting the chronic definition
-   * Have two or more indefinite and impairing disabling conditions
-   * Have 2+ episodes of homelessness (including the current episode) in the past 3 years.
+    * The count of clients who did not meeting the chronic definition
+    * Have two or more indefinite and impairing disabling conditions
+    * Have 2+ episodes of homelessness (including the current episode) in the past 3 years.
 * _**Unsheltered**_
   * Added breakdown by Household Type.
 * _**Download**_
