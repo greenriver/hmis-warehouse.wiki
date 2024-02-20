@@ -53,7 +53,7 @@ Outcomes include the Average Length of Stay in Homeless System, Exit Destination
 _Figure 2. Example of Outcomes_
 
 ### **9. Download**
-The report can be downloaded as a PDF or Excel file.
+The report can be downloaded as a PDF or Excel file. Breakdown by CoC is displayed as separate columns into existing tables in the report download, when CoCs are chosen in the Universe Selection.
 
 ## Revision History
 * **1/2024** 
