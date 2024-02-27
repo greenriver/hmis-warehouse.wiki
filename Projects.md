@@ -22,18 +22,18 @@ The Menu can be collapsed by clicking the **Close** at the top. The **Menu** can
 **3. Overview**
 The Project Overview is divided into three sections Project Name, Operating Period, and Project Details. These sections can be edited by clicking on the Edit Project Details button. 
 * **Project Name**
-* * **Project Name** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - This field is required for project creation. 
-* * **Description**  - An open field used to describe the organization. 
-* * **Contact Information** - An open field used to include any pertinent contact information, such as contact name, address, or phone number. Confirm with your CoC if specific contact information is required for your HMIS.
+  * **Project Name** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - This field is required for project creation. 
+  * **Description**  - An open field used to describe the organization. 
+  * **Contact Information** - An open field used to include any pertinent contact information, such as contact name, address, or phone number. Confirm with your CoC if specific contact information is required for your HMIS.
 * **Operating Period**
-* * **Start Date** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
-* * **End Date**  [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - An End Date should not be added while the project is still in operation. See the Closing Enrollment section for additional guidance. 
+  * **Start Date** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
+  * **End Date**  [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - An End Date should not be added while the project is still in operation. See the Closing Enrollment section for additional guidance. 
 * **Project Details**
-* * **Project Type** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - The display of available services are dependent upon the Project Type selection. Ex. Selecting a Project Type of Emergency Shelter displays Bed Night as an available service. 
-* * **Housing Type** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
-* * **Target Population** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
-* * **HOPWA Assisted Living Facility** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - Select Yes or No only if the project is HOPWA-funded. 
-* * **Continuum Project** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
+  * **Project Type** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - The display of available services are dependent upon the Project Type selection. Ex. Selecting a Project Type of Emergency Shelter displays Bed Night as an available service. 
+  * **Housing Type** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
+  * **Target Population** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
+  * **HOPWA Assisted Living Facility** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - Select Yes or No only if the project is HOPWA-funded. 
+  * **Continuum Project** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm))
 
 <img width="488" alt="Project Details page example" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/93b88ebb-5453-40f8-b772-4b4cfd8f372a">
 
@@ -43,9 +43,9 @@ The Enrollments page displays a table of clients with enrollments in the project
 * **Clients** - First Name, Last Name and age of the client. Use the link on the client name to access their enrollment. 
 * **Relationship to Head of Household** (3.15)
 * **Status** - The status of the enrollment. 
-* * **Open** - The client has an open enrollment and the Intake Assessment is marked Complete.
-* * **Incomplete** - The client has an open enrollment and the Intake Assessment is marked Incomplete.
-* * **Exited** - The client has a closed enrollment and the Exit Assessment is marked complete. 
+  * **Open** - The client has an open enrollment and the Intake Assessment is marked Complete.
+  * **Incomplete** - The client has an open enrollment and the Intake Assessment is marked Incomplete.
+  * **Exited** - The client has a closed enrollment and the Exit Assessment is marked complete. 
 * **Enrollment Period**  - The Start Date and End Date. If the client is still enrolled the period will be marked as Ongoing and there will be no end date.
 * **Household ID** (5.09) - Next to the ID, the number of persons in household is in brackets. 
 
@@ -77,9 +77,9 @@ Enrollments can be filtered by:
 * Units
 * Inventory
 * Funders
-* * Selection of funder determines which services are available to select
+  * Selection of funder determines which services are available to select
 * CoCs
-* * Must have a coc before creating an enrollment 
+  * Must have a coc before creating an enrollment 
 
 ### Adding a Project 
 1. Navigate to the Organization page where the Project operates.
