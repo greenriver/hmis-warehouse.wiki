@@ -30,8 +30,8 @@ Users must be assigned the correct permissions in order to access the delete opt
 
 2. Click **Delete Organization**. 
 
-<p align="center">![image2](https://github.com/greenriver/hmis-warehouse/assets/45369112/c5be1831-0b27-4ebf-ac6c-3f83d65fb10d)
+<p align="center">![image2](https://github.com/greenriver/hmis-warehouse/assets/45369112/c5be1831-0b27-4ebf-ac6c-3f83d65fb10d)</p>
 
-_Image of Delete Organization Button_</p>
+<p align="center">_Image of Delete Organization Button_</p>
 
 3. The Organization is now deleted from HMIS.
