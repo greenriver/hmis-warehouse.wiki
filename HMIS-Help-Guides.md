@@ -8,7 +8,11 @@ There are a few important considerations to keep in mind while using these guide
 
 * Access to features is be controlled by permission; you may not have access to all sections outlined in these guides.
 * Projects, project groups, organizations, CoCs, and data source filters may vary depending on your permission settings and user role.
-* Please contact Green River if you have any questions regarding the contents of this document or the reports available in Open Path.
+
+Please contact Green River if you have any questions regarding the contents of this document or the reports available in Open Path.
+
+
+***
 
 
 ### Organizations
