@@ -1,5 +1,3 @@
-## January 2024
-
 ### Auto Exit
 Ability to manage auto exit rules for a specific project enrollment. Contact Green River to turn this on for any project type, funder type, or specific project or organization.
 
