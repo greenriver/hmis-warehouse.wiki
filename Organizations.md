@@ -11,15 +11,15 @@ Organizations are accessed by clicking on the **Projects** tab in the top menu. 
 ### Adding an Organization 
 1. Navigate to the **Projects** page from the top menu and click **+ Add Organization**. 
 
-![image3](https://github.com/greenriver/hmis-warehouse/assets/45369112/f19eede0-625d-49cd-b683-7bcd7ef59694)
+<p align="center">![image3](https://github.com/greenriver/hmis-warehouse/assets/45369112/f19eede0-625d-49cd-b683-7bcd7ef59694)
 
-_Image of + Add Organization button_
+_Image of + Add Organization button_</p>
 
 2. Complete the **Create a new organization form** that now appears in the window and click **Create Organization** once complete
 
-<img width="396" alt="Image of completed new organization form" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/02999e63-50af-4d6e-86f3-4829c209693d">
+<p align="center"><img width="396" alt="Image of completed new organization form" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/02999e63-50af-4d6e-86f3-4829c209693d">
 
-_Image of completed new organization form_
+_Image of completed new organization form_</p>
 
 3. The organization is now created and is given a unique Organization Identifier. From the Organization page you have the option to **Edit Organization** and **Add Projects**.
 
@@ -30,8 +30,8 @@ Users must be assigned the correct permissions in order to access the delete opt
 
 2. Click **Delete Organization**. 
 
-![image2](https://github.com/greenriver/hmis-warehouse/assets/45369112/c5be1831-0b27-4ebf-ac6c-3f83d65fb10d)
+<p align="center">![image2](https://github.com/greenriver/hmis-warehouse/assets/45369112/c5be1831-0b27-4ebf-ac6c-3f83d65fb10d)
 
-_Image of Delete Organization Button_
+_Image of Delete Organization Button_</p>
 
 3. The Organization is now deleted from HMIS.
