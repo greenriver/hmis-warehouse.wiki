@@ -3,6 +3,7 @@ The purpose of this document is to provide instruction on managing Projects in H
 
 ### Projects Overview 
 Projects are accessed by clicking on the **Projects** tab in the top menu. 
+
 **1. Project Table**
 The Project Table includes the name of the Organization, Project Name, Project Type and Operating Period. Projects are displayed alphabetically and can be searched and filtered as needed. Project details are accessed by clicking on the Project Name.
 * **Search** - Projects can be searched by Project Name or ID.
