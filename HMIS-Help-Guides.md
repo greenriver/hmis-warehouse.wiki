@@ -12,51 +12,53 @@ There are a few important considerations to keep in mind while using these guide
 
 
 ### Organizations
-Organization Overview
-Adding an Organization
-Closing an Organization 
-Deleting an Organization
+* Organization Overview
+* Adding an Organization
+* Closing an Organization 
+* Deleting an Organization
 
 ### Projects
-Project Overview
-Adding a Project - Including Funding Source, CoC, Inventory 
-Closing a Project (and Components)
-Deleting a Project (and Components)
+* Project Overview
+* Adding a Project - Including Funding Source, CoC, Inventory 
+* Closing a Project (and Components)
+* Deleting a Project (and Components)
 
 ### Client Search
-Client Search - General Search; Advanced Search; Card View vs. List View
+* General Search
+* Advanced Search
+* Card View vs. List View
 
 ### Client Management
-Adding a New Client
-Deleting a Client
-Merging Client Records 
+* Adding a New Client
+* Deleting a Client
+* Merging Client Records 
 
 ### Client Profile
-Client Profile Overview 
-Adding/Replacing Photo 
-How to upload a file
+* Client Profile Overview 
+* Adding/Replacing Photo 
+* How to upload a file
 
 ### Enrollments
-Adding an Enrollment
-Adding a client through this
-Editing an Enrollment
-Deleting an Enrollment
+* Adding an Enrollment
+* Adding a client via enrollment
+* Editing an Enrollment
+* Deleting an Enrollment
 
 ### Household Management
-Household Table Overview
-Household Management
-Add/Remove Household Members
-Changing the HoH
+* Household Table Overview
+* Household Management
+* Add/Remove Household Members
+* Changing the HoH
 
 ### Assessments
-Assessment Table Overview
-Assessment Overview - Components of the assessment (ex. Income)
-Auto-filling Assessments
-HUD Assessment Sections (ex. Income, Disability)
-Intake Assessment Workflow (Including HH members)
-Update Assessment Workflow
-Annual Assessment Workflow
-Doing annuals for a household
-Exit Assessment Workflow  (Including HH members)
-Only exiting one person versus exiting everyone
-Updating Information on an Assessment
+* Assessment Table Overview
+* Assessment Overview - Components of the assessment (ex. Income)
+* Auto-filling Assessments
+* HUD Assessment Sections (ex. Income, Disability)
+* Intake Assessment Workflow (Including HH members)
+* Update Assessment Workflow
+* Annual Assessment Workflow
+* Doing annuals for a household
+* Exit Assessment Workflow  (Including HH members)
+* Only exiting one person versus exiting everyone
+* Updating Information on an Assessment
