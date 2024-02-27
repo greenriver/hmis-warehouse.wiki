@@ -5,6 +5,7 @@ The purpose of this document is to provide instruction on managing Projects in H
 Projects are accessed by clicking on the **Projects** tab in the top menu. 
 
 **1. Project Table**
+
 The Project Table includes the name of the Organization, Project Name, Project Type and Operating Period. Projects are displayed alphabetically and can be searched and filtered as needed. Project details are accessed by clicking on the Project Name.
 * **Search** - Projects can be searched by Project Name or ID.
 * **Filters** - Projects can be filtered by Funder, Organization, Project Type, and Status. 
@@ -14,6 +15,7 @@ The Project Table includes the name of the Organization, Project Name, Project T
 _Example of Project Table_
 
 **2. Project Menu**
+
 The **Project Menu** displays the Project Name, Project Type, Organization, Project ID and Organization. The Menu is also used to access other Project details such as an Overview, Enrollments, Services, and Configuration. 
 
 The Menu can be collapsed by clicking the **Close** at the top. The **Menu** can be opened by clicking Menu at the top.
@@ -21,6 +23,7 @@ The Menu can be collapsed by clicking the **Close** at the top. The **Menu** can
 <img width="222" alt="Sample project menu" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/ba76d65c-ee80-482b-bdbf-c4b571c0837a">
 
 **3. Overview**
+
 The Project Overview is divided into three sections Project Name, Operating Period, and Project Details. These sections can be edited by clicking on the Edit Project Details button. 
 * **Project Name**
   * **Project Name** [(2.02](https://www.hudexchange.info/programs/hmis/hmis-data-standards/standards/#t=Project_Descriptor_Data_Elements_(PDDE).htm)) - This field is required for project creation. 
@@ -39,6 +42,7 @@ The Project Overview is divided into three sections Project Name, Operating Peri
 <img width="488" alt="Project Details page example" src="https://github.com/greenriver/hmis-warehouse/assets/45369112/93b88ebb-5453-40f8-b772-4b4cfd8f372a">
 
 **4. Enrollments**
+
 The Enrollments page displays a table of clients with enrollments in the project. Enrollments can be added directly from this page or through the client’s profile. The table includes:
 * **HoH** - Visible if the client is the designated HoH.
 * **Clients** - First Name, Last Name and age of the client. Use the link on the client name to access their enrollment. 
@@ -62,6 +66,7 @@ Enrollments can be sorted by:
 * **Most Recent** - The most recent start date. 
 
 **5. Services **
+
 The Services page displays a table of clients with services in the project. Enrollments can be added directly from this page or through the client’s profile. The table includes:
 * **Client** - First and Last Name. Use the link on the client name to access their enrollment. 
 * **Date Provided**
@@ -74,7 +79,8 @@ Enrollments can be filtered by:
 * **Service Category**
 * **Service Type**
 
-6. Configuration
+**6. Configuration**
+
 * Units
 * Inventory
 * Funders
