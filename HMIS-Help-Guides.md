@@ -15,7 +15,7 @@ Please contact Green River if you have any questions regarding the contents of t
 ***
 
 
-### Organizations
+### [Organizations](https://github.com/greenriver/hmis-warehouse/wiki/Organizations)
 * Organization Overview
 * Adding an Organization
 * Closing an Organization 
