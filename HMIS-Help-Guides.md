@@ -21,7 +21,7 @@ Please contact Green River if you have any questions regarding the contents of t
 * Closing an Organization 
 * Deleting an Organization
 
-### Projects
+### [Projects](https://github.com/greenriver/hmis-warehouse/wiki/Projects)
 * Project Overview
 * Adding a Project - Including Funding Source, CoC, Inventory 
 * Closing a Project (and Components)
