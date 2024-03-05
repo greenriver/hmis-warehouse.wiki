@@ -17,5 +17,3 @@ Administrative Permissions can also be hidden or shown. These permissions are ma
 When changes are being made, checkboxes are highlighted in orange and text within the permission to indicate “change pending”. There is also a “Save Changes” button at the top of the table along with the number of changes pending. 
 <img width="470" alt="Picture4" src="https://github.com/greenriver/hmis-warehouse/assets/100704113/cbc91e0d-fdbb-4b2b-bdae-5a4120c5dc5b">
 
-
-These updates are available on your Staging environment if you’d like a sneak peek! 
