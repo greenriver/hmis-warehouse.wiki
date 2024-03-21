@@ -10,8 +10,8 @@
   - _**Client Note**_: Exposed date of note. 
   - _**Sorting**_: Fixed bug causing sorting issue. Note - Sorting only works with the down arrow with some browsers. 
 - _**Matched Tab**_: Updated logic in tab
-  1. Cohort Client must be "active"
-  2. Cohort Client must have a value in "Referral Program Youth"
-  3. Cohort Client must have a value in "Match Date"
+  * Cohort Client must be "active"
+  * Cohort Client must have a value in "Referral Program Youth"
+  * Cohort Client must have a value in "Match Date"
 
 ### FAQs
