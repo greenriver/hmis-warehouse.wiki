@@ -5,7 +5,7 @@
 
   _Example of Cohort Column Description_
 
-Cohort Updates
+**7/2023**
 - _**Cohort Columns**_
   - _**Client Note**_: Exposed date of note. 
   - _**Sorting**_: Fixed bug causing sorting issue. Note - Sorting only works with the down arrow with some browsers. 
