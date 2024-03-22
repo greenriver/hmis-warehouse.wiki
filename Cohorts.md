@@ -37,4 +37,22 @@
 
   _Image of cohort table on Client Dashboard_
 
+**2/2023**
+
+* _**Cohort Permissions:**_ New cohort permissions have been added to the warehouse to distinguish specific cohort functions and access. These permissions are assigned by role and include:
+  * _**Can configure cohorts**_ - Ability to create, configure, and remove cohorts
+  * _**Can add cohort clients**_ - Ability to add, remove, and import cohort clients
+  * _**Can manage cohort data**_ - Ability to modify all visible cohort client data (except for 'Active')
+  * _**Can view cohorts**_ - Ability to view, but not modify, cohorts
+  * _**Can participate in cohorts**_ - Ability to modify editable visible cohort client data
+  * _**Can view inactive cohort clients**_ - Ability to view inactive cohort clients
+  * _**Can manage inactive cohort clients**_ - Ability to update if client cohorts are active (grants the ability to see inactive clients)
+  * _**Can download cohorts**_ - Ability to download the contents of a cohort
+  * _**Can view deleted cohort clients**_ - Ability to view the clients removed from a cohort
+  * _**Can view cohort client changes report**_ - Ability to view the history of clients added and removed from a cohort
+
+_**1/2023**_
+  * _**Cohort based on Project Group**_ - Added a new function that allows cohorts to be based on a project group. The cohort includes clients with an open enrollment at a project contained in the group. Clients cannot be added or removed manually.  To use this function, navigate to the Edit tab on the cohort and select a project group under Automation.
+
+
 ### FAQs
