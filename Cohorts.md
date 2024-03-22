@@ -41,6 +41,16 @@
 * _**Cohort Columns**_
   * _**Last Intentional Contact**_ - Updated cohort column to list projects in reverse chronological order and include confidential projects without their name.
 
+**4/2023**
+* _**Cohort Columns**_
+  * _**Current Living Situation**_ - Added a new cohort column that shows the most recent current living situation.
+  * _**Number of Days Homeless (Pathways)**_ - Added a new cohort column that shows the days from the Pathways or Transfer assessment. If the client does not have a Pathways assessment, the field will be blank. 
+
+**3/2023**
+* _**Enforce Project Visibility in Cohorts **_- A new option on cohorts that limits the details a user can see to just those projects to which they are assigned.
+* _**Cohort Columns**_
+  * _**Last Intentional Contact**_  - New cohort column that includes  HUD Service, CE Events, Currently Living Situations, and Custom Services if available.
+
 **2/2023**
 
 * _**Cohort Permissions**_ - New cohort permissions have been added to the warehouse to distinguish specific cohort functions and access. These permissions are assigned by role and include:
