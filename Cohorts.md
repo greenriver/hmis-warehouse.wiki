@@ -53,6 +53,8 @@
 
 _**1/2023**_
   * _**Cohort based on Project Group**_ - Added a new function that allows cohorts to be based on a project group. The cohort includes clients with an open enrollment at a project contained in the group. Clients cannot be added or removed manually.  To use this function, navigate to the Edit tab on the cohort and select a project group under Automation.
+  * _**Cohort Columns:**_
+    * _**Client Notes**_: Added ability to send a notification from Client Notes.
 
 
 ### FAQs
