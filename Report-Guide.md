@@ -53,3 +53,4 @@ The Universe Selection is a set of prompts that are configured by the user to ru
   * [Point in Time by Month Report Generator](Point-in-Time-by-Month-Report-Generator)
   * [Point in Time Report Generator](Point-in-Time-Report-Generator)
   * [State Level Homelessness Report Generator](State-Level-Homelessness-Report-Generator)
+  * [Publishing and Un-Publishing Public Reports](Publishing-and-Un%E2%80%90Publishing-Public-Reports)
