@@ -1,7 +1,7 @@
 ## Description
-The CoC Performance Measurement Dashboard Report includes measures to track performance toward rare, brief, and non-recurring homelessness system-wide. 
+The CoC Performance Measurement Dashboard Report includes measures to track performance toward rare, brief, and non-recurring homelessness system-wide.
 
-Goals are established for each measure of the report and can be adjusted per CoC. To update a goal, use the CoC Performance Measurement Goal Configurator found in Performance Reports. If a CoC does not have a goal configuration, the default option will be used. 
+Goals are established for each measure of the report and can be adjusted per CoC. To update a goal, use the CoC Performance Measurement Goal Configurator found in Performance Reports. If a CoC does not have a goal configuration, the default option will be used.
 
 ## Universe
 The CoC Performance Measurement Dashboard uses the [Additive Universe Selection](https://github.com/greenriver/hmis-warehouse/wiki/Additive-Universe-Selection).
@@ -14,7 +14,7 @@ The CoC Performance Measurement Dashboard uses the [Additive Universe Selection]
 The chosen universe displays the results of the selected projects and timeframe. The **Comparison Period** will automatically be included based on the End Date selection. Additional details can be seen by clicking **Show Details** and **View Universe Details**.
 
 ### 3. **Summary**
-The top of the CoC Performance Measurement Dashboard displays a table summarizing the targets, results, and outcomes for each measure. The target is displayed at the top of the chart and will vary depending on the measure and configured goal. The result is displayed below the chart and includes either a green check mark for **Passed** or a red x for **Failed**. Each measure also displays whether it applies to the system or project level, and if it references a specific SPM. To see an expanded view of each measure, click on the desired measure. 
+The top of the CoC Performance Measurement Dashboard displays a table summarizing the targets, results, and outcomes for each measure. The target is displayed at the top of the chart and will vary depending on the measure and configured goal. The result is displayed below the chart and includes either a green check mark for **Passed** or a red x for **Failed**. Each measure also displays whether it applies to the system or project level, and if it references a specific SPM. To see an expanded view of each measure, click on the desired measure.
 
 ![Expanded Table View](report-guide-images/cocperformance/image1.png)
 _Figure 1. Summary Table View_
@@ -28,13 +28,13 @@ Additional subset measures can be found by clicking on **Show Breakdowns**. Calc
 _Figure 2. Expanded Table View_
 
 ### 5. **Project and System Details**
-Each measure has its own associated project and system details that can be viewed by clicking on the **View more details** in the expanded table view.  A new page will open for the measure and includes the Report Range, Comparison Range, Goal and Calculation at the top. The details are divided by System and Project Level; not all measures have Project Level details. 
+Each measure has its own associated project and system details that can be viewed by clicking on the **View more details** in the expanded table view.  A new page will open for the measure and includes the Report Range, Comparison Range, Goal and Calculation at the top. The details are divided by System and Project Level; not all measures have Project Level details.
 
 System Level details include:
-* A green check mark for **Passed** or a red x for **Failed**. 
+* A green check mark for **Passed** or a red x for **Failed**.
 * **Change Over Year** - The percentage change from the Comparison Range to the Report Range.
 * **Result** - The outcome for the measure during the Report Range.
-* **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar. 
+* **Chart** - Displays the results from the Comparison Range and Report Range. The chart is displayed as vertical bars for whole numbers and as horizontal bars for percentages. The value is also visible by hovering over each bar.
 
 ![System Level Details for Average Bed Utilization Overall](report-guide-images/cocperformance/image3.png)
 _Figure 3. System Level Details for Average Bed Utilization Overall_
@@ -49,7 +49,7 @@ _Figure 4. Project Comparison Table_
 
 ### 6. **Rare: Homelessness**
 The Rare Homelessness section includes three separate measures with a defined goal and calculation for each one.
-* **Number of Homeless People Seen on Last Wednesday of January 27, 2021** 
+* **Number of Homeless People Seen on Last Wednesday of January 27, 2021**
    * **Goal** - The CoC will reduce total homelessness by x% annually (as reported during a single Point in Time).
    * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen by ES, TH and SO on the last Wednesday of January within the report range and the last Wednesday of January in the comparison range. This measure will be different from what is submitted during the PIT in HDX.
 
@@ -58,7 +58,7 @@ The Rare Homelessness section includes three separate measures with a defined go
 
 * **Number of Homeless People Seen Throughout the Year**
    * **Goal** - The CoC will reduce total homelessness by x% annually.
-   * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen within the report range and comparison range. Subsets of this measure include the number of sheltered homeless people as reported in HMIS (in ES and TH) and number of unsheltered homeless people as reported in HMIS (in SO).  
+   * **Calculation** - The difference (as a percentage) between the total number of persons who are sheltered and unsheltered homeless and seen within the report range and comparison range. Subsets of this measure include the number of sheltered homeless people as reported in HMIS (in ES and TH) and number of unsheltered homeless people as reported in HMIS (in SO).
 
     ![Number of Homeless People Seen Throughout the Year](report-guide-images/cocperformance/image6.png)
      _Figure 6. Number of Homeless People Seen Throughout the Year_
@@ -90,14 +90,14 @@ The Brief Time section includes four separate measures with a defined goal and c
 
 * **Length of Time Homeless in ES, SH, TH and PH (Average Days)**
   * **Goal**- Persons in the CoC will have an average combined length of time homeless in ES, SH, TH and PH prior to move-in of no more than x days.
-  * **Calculation** - The average number of days persons report being homeless prior to entering ES, SH, TH and PH projects, plus the time spent in those projects prior to Housing Move-In Date (as applicable). A subset of this measure includes the median number of days persons report being homeless. 
+  * **Calculation** - The average number of days persons report being homeless prior to entering ES, SH, TH and PH projects, plus the time spent in those projects prior to Housing Move-In Date (as applicable). A subset of this measure includes the median number of days persons report being homeless.
 
     ![Length of Time Homeless in ES, SH, TH, and PH (Average Days)](report-guide-images/cocperformance/image10.png)
     _Figure 10. Length of Time Homeless in ES, SH, TH, and PH (Average Days)_
 
 * **Length of Homeless Stay (Average Days)**
   * **Goal** - Persons in the CoC will have an average combined length of stay of no more than x days in a homeless project (SO, ES, SH, or TH).
-  * **Calculation** - The average count of unique dates persons are homeless per enrollment. A subset of this measure includes the median count of unique dates persons are homeless per enrollment. 
+  * **Calculation** - The average count of unique dates persons are homeless per enrollment. A subset of this measure includes the median count of unique dates persons are homeless per enrollment.
 
     ![Length of Homeless Stay (Average Days)](report-guide-images/cocperformance/image11.png)
     _Figure 11. Length of Homeless Stay (Average Days)_
@@ -122,7 +122,7 @@ The Non-Recurring Destination section includes one measure with a defined goal a
 The No-Recurring Recidivism section includes one measure with a defined goal and calculation.
 * **Number of People Who Returned to Homelessness Within Two Years**
   * **Goal** - The CoC will have no more than x% of adults who exited to permanent destinations return to ES, SH, TH, or SO within two years of exit.
-  * **Calculation** - The number of persons who returned to homelessness within two years of exit divided by the number of persons who exited SO, ES, TH, SH, or PH to permanent destinations within two years prior to the report end date.  A subset of this measure includes returns within six months. 
+  * **Calculation** - The number of persons who returned to homelessness within two years of exit divided by the number of persons who exited SO, ES, TH, SH, or PH to permanent destinations within two years prior to the report end date.  A subset of this measure includes returns within six months.
 
     ![Number of People Who Returned to Homelessness Within Two Years](report-guide-images/cocperformance/image14.png)
     _Figure 14. Number of People Who Returned to Homelessness Within Two Years_
@@ -131,12 +131,16 @@ The No-Recurring Recidivism section includes one measure with a defined goal and
 The Non-Recurring Income section includes one measure with a defined goal and calculation.
 * **Number of Clients with Increased Income**
   * **Goal** - CoC-funded projects will increase the percentage of adults who increase total income by x% annually
-  * **Calculation** - The number of adults in CoC-funded projects with an increased total income divided by the number of adults in CoC-funded projects. Subsets of this measure include stayer with increased income; stayer with increased earned income; stayer with increased non-employment income; leaver with increased income; leaver with increased earned income; and leaver with increased non-employment income. 
+  * **Calculation** - The number of adults in CoC-funded projects with an increased total income divided by the number of adults in CoC-funded projects. Subsets of this measure include stayer with increased income; stayer with increased earned income; stayer with increased non-employment income; leaver with increased income; leaver with increased earned income; and leaver with increased non-employment income.
 
     ![Number of Clients with Increased Income](report-guide-images/cocperformance/image15.png)
     _Figure 15. Number of Clients with Increased Income_
 
 ## Revision History
+- **9/2024**
+  - Added the ability to add static SPM data for comparison values
+- **1/2024**
+  - Added Equity Analysis tab
 - **7/2023**
   - _**Filter**_
     - _**Comparison Pattern**_ - Added a new filter to review results by Prior Period or Prior Fiscal Year. Prior Period includes the same timeframe for the year prior. Prior Federal Fiscal Year includes the last Fiscal Year (10/1 to 9/30).
@@ -150,3 +154,9 @@ The Non-Recurring Income section includes one measure with a defined goal and ca
   - **_Non-Recurring - Return to Homelessness_**:
      - Added 12 Month Return to Homelessness.
      - Separated goals for the 12 Month return to homelessness.
+- **10/2022**
+  - Added the ability to add PIT data for comparision
+- **1/2022**
+  - Added PDF download
+- **11/2021**
+  - Initially developed in conjunction with The Planning Council (VA)
