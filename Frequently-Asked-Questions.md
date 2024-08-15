@@ -2,5 +2,6 @@
 
 The Open Path HMIS Warehouse Frequently Asked Questions section highlights items for which Green River receives support requests on a regular basis.
 
+* [Client Record De-Duplication FAQ] (Client-Record-De-Duplication-FAQ)
 * [Data Sources FAQ](FAQ-Data-Sources)
 * [User Account FAQ](FAQ-User-Accounts)
