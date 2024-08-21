@@ -47,7 +47,7 @@
   * _**Number of Days Homeless (Pathways)**_ - Added a new cohort column that shows the days from the Pathways or Transfer assessment. If the client does not have a Pathways assessment, the field will be blank. 
 
 **3/2023**
-* _**Enforce Project Visibility in Cohorts **_- A new option on cohorts that limits the details a user can see to just those projects to which they are assigned.
+* _**Enforce Project Visibility in Cohorts**_- A new option on cohorts that limits the details a user can see to just those projects to which they are assigned.
 * _**Cohort Columns**_
   * _**Last Intentional Contact**_  - New cohort column that includes  HUD Service, CE Events, Currently Living Situations, and Custom Services if available.
 
