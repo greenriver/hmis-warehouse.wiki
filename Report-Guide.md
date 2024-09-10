@@ -39,6 +39,7 @@ The Universe Selection is a set of prompts that are configured by the user to ru
   * [Client Documents Report](Client-Documents-Report)
   * [Client Entry Detail](Client-Entry-Detail)
   * [Client Exit Detail](Client-Exit-Detail)
+  * [Clients in a project for a given date range](Clients-in-a-project-for-a-given-date-range)
   * [Core Demographics](Core-Demographics)
   * [Demographic Summary Report](Demographic-Summary-Report)
   * [First Time Homeless](First-Time-Homeless)
