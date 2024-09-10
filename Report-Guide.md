@@ -19,6 +19,8 @@ The Universe Selection is a set of prompts that are configured by the user to ru
 
 
 ## Table of Contents
+### Audit
+  * [Agency User Audit Report](Agency-User-Audit-Report)
 ### Data Quality
   * [Date Homelessness Started](Date-Homelessness-Started)
   * [HMIS Data Quality Tool](HMIS-Data-Quality-Tool)
