@@ -27,6 +27,7 @@ The Universe Selection is a set of prompts that are configured by the user to ru
 ### Health
   * [Eligibility Determination and ACO Status Changes (270 and 271)](Eligibility-Determination-and-ACO-Status-Changes-(270-and-271))
 ### Operational
+  * [Active Client Detail](Active-Client-Detail)
   * [Client Activity Report](Client-Activity-Report)
   * [Client Documents Report](Client-Documents-Report)
   * [Core Demographics](Core-Demographics)
