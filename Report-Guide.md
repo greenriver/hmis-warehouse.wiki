@@ -24,6 +24,9 @@ The Universe Selection is a set of prompts that are configured by the user to ru
   * [HMIS Data Quality Tool](HMIS-Data-Quality-Tool)
   * [Project Data Quality Report](Project-Data-Quality-Report)
   * [Project Pass/Fail](Project-Pass-Fail)
+### Exports
+  * [Ad Hoc Analysis Export](Ad-Hoc-Analysis-Export)
+  * [Ad Hoc Analysis Export De identified](Ad-Hoc-Analysis-Export-De-identified-)
 ### Health
   * [Eligibility Determination and ACO Status Changes (270 and 271)](Eligibility-Determination-and-ACO-Status-Changes-(270-and-271))
 ### Operational
