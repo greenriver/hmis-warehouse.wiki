@@ -34,6 +34,7 @@ The Universe Selection is a set of prompts that are configured by the user to ru
 ### Operational
   * [Active Client Detail](Active-Client-Detail)
   * [Active Veterans for a given date range](Active-Veterans-for-a-given-date-range)
+  * [Built for Zero Monthly Report](Built-For-Zero-Monthly-Report)
   * [Client Activity Report](Client-Activity-Report)
   * [Client Documents Report](Client-Documents-Report)
   * [Core Demographics](Core-Demographics)
