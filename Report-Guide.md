@@ -59,6 +59,7 @@ The Universe Selection is a set of prompts that are configured by the user to ru
 ### Population Overview
   * [Client Performance](Client-Performance)
 ### Public
+Additional documentation regarding publish and unpublishing public reports can be found [here](Publishing-and-Un‐Publishing-Public-Reports). 
   * [Homeless Populations Report Generator](Homeless-Populations-Report-Generator)
   * [Number Homeless Report Generator](Number-Homeless-Report-Generator)
   * [Number Housed Report Generator](Number-Housed-Report-Generator)
