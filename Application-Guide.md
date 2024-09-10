@@ -12,6 +12,7 @@ Please contact Green River if you have any questions regarding the contents of t
 
 ## Table of Contents
 * [Client Record De-Duplication FAQ](Client-Record-De‐Duplication-FAQ)
+* [Cohorts](Cohorts)
 * Data Sources and inventory related items
   * [Data Sources](Data-Sources)
 * User Access
