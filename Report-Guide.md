@@ -42,6 +42,7 @@ The Universe Selection is a set of prompts that are configured by the user to ru
   * [Clients in a project for a given date range](Clients-in-a-project-for-a-given-date-range)
   * [Core Demographics](Core-Demographics)
   * [Demographic Summary Report](Demographic-Summary-Report)
+  * [Enrollments per project type](Enrollments-per-project-type)
   * [First Time Homeless](First-Time-Homeless)
   * [HUD Chronic](HUD-Chronic)
   * [Potentially Chronic Clients](Potentially-Chronic-Clients)
