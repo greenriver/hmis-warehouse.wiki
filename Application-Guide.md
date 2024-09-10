@@ -17,7 +17,7 @@ Please contact Green River if you have any questions regarding the contents of t
   * [Data Sources](Data-Sources)
   * [FAQ Data Sources](FAQ-Data-Sources)
 * User Accounts
-  * User Access
+  * Role-Based Access
     * [Roles and Groups](Roles-and-Groups)
     * [Role Setup](Role-Setup)
     * [Group Setup](Group-Setup)
