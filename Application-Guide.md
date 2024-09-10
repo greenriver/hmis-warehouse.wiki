@@ -11,9 +11,11 @@ There are a few important considerations to keep in mind while using these guide
 Please contact Green River if you have any questions regarding the contents of this document or the reports available in Open Path.
 
 ## Table of Contents
+* [Client Record De-Duplication FAQ](Client-Record-De‐Duplication-FAQ)
 * Data Sources and inventory related items
   * [Data Sources](Data-Sources)
 * User Access
   * [Roles and Groups](Roles-and-Groups)
   * [Role Setup](Role-Setup)
   * [Group Setup](Group-Setup)
+
