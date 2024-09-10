@@ -15,6 +15,7 @@ Please contact Green River if you have any questions regarding the contents of t
 * [Cohorts](Cohorts)
 * Data Sources and inventory related items
   * [Data Sources](Data-Sources)
+  * [FAQ Data Sources](FAQ-Data-Sources)
 * User Access
   * [Roles and Groups](Roles-and-Groups)
   * [Role Setup](Role-Setup)
