@@ -37,6 +37,7 @@ The Universe Selection is a set of prompts that are configured by the user to ru
   * [Built for Zero Monthly Report](Built-For-Zero-Monthly-Report)
   * [Client Activity Report](Client-Activity-Report)
   * [Client Documents Report](Client-Documents-Report)
+  * [Client Entry Detail](Client-Entry-Detail)
   * [Core Demographics](Core-Demographics)
   * [Demographic Summary Report](Demographic-Summary-Report)
   * [First Time Homeless](First-Time-Homeless)
