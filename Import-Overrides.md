@@ -5,7 +5,9 @@ Import Overrides are used to modify data imported into the Warehouse. Overrides 
 * Override specified values in a column.
 
 Overrides are applied to a single data source and can be found under each data source under Import Overrides.   
-<img width="500" alt="Picture1" src="https://github.com/user-attachments/assets/bf6a41d5-2d53-4d14-8e84-7cb47edca615">
+
+<img width="470" alt="Picture1 1" src="https://github.com/user-attachments/assets/5d21b084-54df-41fb-86e9-e25b4765c270">
+
 
 Import Overrides are organized in tabs by file name, with tabs visible only for files that have associated overrides. Each tab contains the following information:
 * **Files** - The csv file that’s overridden and if applicable, the associated project.  
@@ -15,10 +17,15 @@ Import Overrides are organized in tabs by file name, with tabs visible only for 
 * **Apply to Warehouse** - Immediately applies the change to existing matching data, instead of just on new imports. 
 * **Delete button** - Allows the override to be deleted from the override table. Note that once the override is applied to the Warehouse, it cannot be undone. See Removing Overrides for more information. 
 
+<img width="468" alt="Picture2" src="https://github.com/user-attachments/assets/f47e7153-6096-4d6c-8b80-643a031526c4">
+
 
 ## Adding an Override 
 1. Identify what data needs to be overridden.
 2. When working directly in the app, hover over the applicable value and click the Add Override button when it appears.  Alternatively, navigate to the applicable Data Source > Import Overrides and click Add Override. 
+
+   <img width="470" alt="Picture3" src="https://github.com/user-attachments/assets/bff3073d-2475-4ffb-81c8-885582eb71ed">
+
 
 3. Complete the override information. If adding an Override directly from the project, some of this information will be prepopulated.  
 * **File** - List of all HMIS csv files. Only one File can be selected per override. 
@@ -27,19 +34,30 @@ Import Overrides are organized in tabs by file name, with tabs visible only for 
 * **Value to Replace** - The specified value in a column that will replace data across matched rows.  
 * **Replacement Value** - The new value that will replace the old value. Entering a value of :NULL: will remove the matching values, leaving the field blank.
 
-The fields File, Column to replace, and Replacement value are required and must be provided to add an override. 
+   The fields File, Column to replace, and Replacement value are required and must be provided to add an override. 
 
-If Matched ID and Value to Replace are left blank, all values in the selected column will be changed to the Replacement Value.
+   If Matched ID and Value to Replace are left blank, all values in the selected column will be changed to the Replacement Value.
 
+   <img width="370" alt="Picture4" src="https://github.com/user-attachments/assets/c6e3cabd-0f10-425d-97ad-80b4b045fb41">
 
 
 4. After the override is created it will appear in the Override Table. If the override needs to be applied to data already imported, click Apply to Warehouse. 
+   
+   <img width="470" alt="Picture15" src="https://github.com/user-attachments/assets/62e49392-0877-40a1-a19f-90f932c29033">
 
-A notification will pop up at the top of the screen indicating the override has been applied.
+
+   A notification will pop up at the top of the screen indicating the override has been applied.
+
+   <img width="470" alt="Picture6" src="https://github.com/user-attachments/assets/0e5bc721-5671-480b-88e1-9061a4b322c3">
+
 
 5. After the override is applied, the new information will be visible in the Warehouse and denoted by the information icon located by the HMIS button. If the override is not Applied to the Warehouse, a new import will need to be added to see the new data. 
 
-Override information will also be displayed on the HMIS Source Data Page.
+   <img width="470" alt="Picture6" src="https://github.com/user-attachments/assets/57d150cb-5840-43d5-a611-f7e3901b0b19">
+
+   Override information will also be displayed on the HMIS Source Data Page.
+
+   <img width="470" alt="Picture7" src="https://github.com/user-attachments/assets/029bd5c0-e235-408f-bebf-96832ee88a53">
 
 
 ## Examples of Overrides
@@ -114,7 +132,7 @@ Overrides cannot be edited once created. Use the following steps to make updates
 ## Removing Overrides
 Overrides can be deleted by using the delete button on the Overrides Table.
 
-Example of Delete Button on Import Overrides
+<img width="470" alt="Picture8" src="https://github.com/user-attachments/assets/257ed295-8e9a-49e6-885b-94cb3b49d425">
 
 When an override is deleted, after it’s been Applied to the Warehouse, the data will not revert back to its original value. To revert a change to its original value, use one of the following options:
 
@@ -125,3 +143,7 @@ When an override is deleted, after it’s been Applied to the Warehouse, the dat
 ### Re-Import Data to Replace the Override
 1. Navigate to the Overrides Table and use the delete button to remove the override.
 2. Re-Import the data into the Warehouse.
+
+
+
+
