@@ -5,7 +5,7 @@ Import Overrides are used to modify data imported into the Warehouse. Overrides 
 * Override specified values in a column.
 
 Overrides are applied to a single data source and can be found under each data source under Import Overrides.   
-
+<img width="500" alt="Picture1" src="https://github.com/user-attachments/assets/bf6a41d5-2d53-4d14-8e84-7cb47edca615">
 
 Import Overrides are organized in tabs by file name, with tabs visible only for files that have associated overrides. Each tab contains the following information:
 * **Files** - The csv file that’s overridden and if applicable, the associated project.  
