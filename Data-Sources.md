@@ -55,7 +55,7 @@ Actions available on the data source are listed below. Availability of actions w
 
 ### **Importer Extensions**
 
-Importer extensions are applied to imports as a way to fix consistent issues. Updates to importer extensions will only impact data moving forward, not historic imports. Extensions are applied to specific pieces of the data. Ex. Project - Prepend the HMIS Project ID to the ProjectName field.
+Importer extensions are applied to imports as a way to fix consistent issues. Updates to importer extensions will only impact data moving forward, not historic imports. Extensions are applied to specific pieces of the data. Ex. Project - Prepend the HMIS Project ID to the ProjectName field. If the data falls outside the regular import timeframe, consider re-importing information that encompasses the timeframe for that specific data.
 
 
 ###
