@@ -22,7 +22,7 @@ Import Overrides are organized in tabs by file name, with tabs visible only for 
 
 ## Adding an Override 
 1. Identify what data needs to be overridden.
-2. When working directly in the app, hover over the applicable value and click the Add Override button when it appears.  Alternatively, navigate to the applicable Data Source > Import Overrides and click Add Override. 
+2. When working directly in the project page, hover over the applicable value and click the Add Override button when it appears.  Alternatively, navigate to the applicable Data Source > Import Overrides and click Add Override. 
 
    <img width="470" alt="Picture3" src="https://github.com/user-attachments/assets/bff3073d-2475-4ffb-81c8-885582eb71ed">
 
