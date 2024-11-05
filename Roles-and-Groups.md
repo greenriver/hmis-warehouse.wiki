@@ -45,7 +45,7 @@ Group configurations determine **what a user can see** in the warehouse. Example
 
 ## **Default User Roles and Groups**
 
-Default and custom user roles are available in Open Path for both the Warehouse and CAS. A description of each type of user and associated roles and groups are provided in this section. Roles and Groups can be updated and new roles can be created as needed. _Note: _Visibility into client records is also determined by local sharing and ROI configuration.
+Default and custom user roles are available in Open Path for both the Warehouse and CAS. A description of each type of user and associated roles and groups are provided in this section. Roles and Groups can be updated and new roles can be created as needed. _Note:_ Visibility into client records is also determined by local sharing and ROI configuration.
 
 
 ### **Warehouse Default Roles and Groups**
